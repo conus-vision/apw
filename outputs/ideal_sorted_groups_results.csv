@@ -1,0 +1,43 @@
+dataset,kind,block,groups,bytes,bpw,compression_ratio
+"Llama Q4_K-derived FP16, full attention matrix",fixed_numeric,16,1048576,4239650,2.021622657775879,7.914434446239666
+"Llama Q4_K-derived FP16, full attention matrix",fixed_numeric,32,524288,2188876,1.0437374114990234,15.329526204316736
+"Llama Q4_K-derived FP16, full attention matrix",fixed_numeric,64,262144,1228948,0.5860080718994141,27.30337817385276
+"Llama Q4_K-derived FP16, full attention matrix",fixed_numeric,128,131072,868396,0.41408348083496094,38.63955154100203
+"Llama Q4_K-derived FP16, full attention matrix",fixed_numeric,256,65536,896284,0.4273815155029297,37.43727657751338
+"Llama Q4_K-derived FP16, full attention matrix",fixed_numeric,512,32768,1265244,0.6033153533935547,26.520127343026324
+"Llama Q4_K-derived FP16, full attention matrix",fixed_numeric,1024,16384,2041756,0.9735851287841797,16.434104760803937
+"Llama Q4_K-derived FP16, full attention matrix",fixed_numeric,2048,8192,3348252,1.5965709686279297,10.02147747541105
+"Llama Q4_K-derived FP16, full attention matrix",fixed_numeric,4096,4096,5072412,2.4187145233154297,6.615084105944075
+"Llama Q4_K-derived FP16, full attention matrix",fixed_numeric,8192,2048,6944796,3.3115367889404297,4.831593613404915
+"Llama Q4_K-derived FP16, full attention matrix",fixed_numeric,16384,1024,8917020,4.25196647644043,3.7629647572843843
+"Llama Q4_K-derived FP16, full attention matrix",fixed_numeric,65536,256,13116444,6.25440788269043,2.558195803679717
+"Llama Q4_K-derived FP16, full attention matrix",adaptive_numeric,,21487,160238,0.07640743255615234,209.40371197843209
+"Llama Q4_K-derived FP16, full attention matrix",constant_runs,,24781,89749,0.042795658111572266,373.86970328360206
+MiniLM original FP32 checkpoint rounded to FP16,fixed_numeric,16,110592,484212,2.189181857638889,7.3086664518847115
+MiniLM original FP32 checkpoint rounded to FP16,fixed_numeric,32,55296,298176,1.3480902777777777,11.868641339343206
+MiniLM original FP32 checkpoint rounded to FP16,fixed_numeric,64,27648,247788,1.1202799479166667,14.282144413773064
+MiniLM original FP32 checkpoint rounded to FP16,fixed_numeric,128,13824,291740,1.3189923321759258,12.130472338383493
+MiniLM original FP32 checkpoint rounded to FP16,fixed_numeric,256,6912,415036,1.8764286747685186,8.526836226255071
+MiniLM original FP32 checkpoint rounded to FP16,fixed_numeric,512,3456,587420,2.6557978877314814,6.024554832998536
+MiniLM original FP32 checkpoint rounded to FP16,fixed_numeric,1024,1728,787100,3.558575665509259,4.496180917291323
+MiniLM original FP32 checkpoint rounded to FP16,fixed_numeric,2048,864,994460,4.4960756655092595,3.5586589706976652
+MiniLM original FP32 checkpoint rounded to FP16,fixed_numeric,4096,432,1212636,5.482476128472222,2.9183893600387916
+MiniLM original FP32 checkpoint rounded to FP16,fixed_numeric,8192,216,1441660,6.517921730324074,2.454770195469112
+MiniLM original FP32 checkpoint rounded to FP16,fixed_numeric,16384,108,1685964,7.622450086805555,2.099062613436586
+MiniLM original FP32 checkpoint rounded to FP16,fixed_numeric,65536,27,2220168,10.037651909722221,1.5939982920211444
+MiniLM original FP32 checkpoint rounded to FP16,adaptive_numeric,,14633,127664,0.5771846064814815,27.720767013410203
+MiniLM original FP32 checkpoint rounded to FP16,constant_runs,,25751,82716,0.3739691840277778,42.784273901059045
+Synthetic Gaussian FP16 control,fixed_numeric,16,65536,297008,2.2659912109375,7.060927651780424
+Synthetic Gaussian FP16 control,fixed_numeric,32,32768,194448,1.4835205078125,10.785155928577305
+Synthetic Gaussian FP16 control,fixed_numeric,64,16384,175940,1.342315673828125,11.919699897692395
+Synthetic Gaussian FP16 control,fixed_numeric,128,8192,217644,1.660491943359375,9.635698663873114
+Synthetic Gaussian FP16 control,fixed_numeric,256,4096,307324,2.344696044921875,6.823912222930848
+Synthetic Gaussian FP16 control,fixed_numeric,512,2048,409052,3.120819091796875,5.126859176828374
+Synthetic Gaussian FP16 control,fixed_numeric,1024,1024,526364,4.015838623046875,3.9842238450957894
+Synthetic Gaussian FP16 control,fixed_numeric,2048,512,652060,4.974822998046875,3.2161948286967457
+Synthetic Gaussian FP16 control,fixed_numeric,4096,256,783388,5.976776123046875,2.677028496734696
+Synthetic Gaussian FP16 control,fixed_numeric,8192,128,920092,7.019744873046875,2.2792851149667643
+Synthetic Gaussian FP16 control,fixed_numeric,16384,64,1065244,8.127166748046875,1.968705761309146
+Synthetic Gaussian FP16 control,fixed_numeric,65536,16,1425500,10.875701904296875,1.4711694142406173
+Synthetic Gaussian FP16 control,adaptive_numeric,,11861,104913,0.8004226684570312,19.98943886839572
+Synthetic Gaussian FP16 control,constant_runs,,21716,68309,0.5211563110351562,30.700961805911373

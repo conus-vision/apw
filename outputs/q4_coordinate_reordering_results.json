@@ -1,0 +1,276 @@
+{
+  "status": "completed",
+  "scope": "Full native Q4 matrices. Formula parameters, class maps, real row permutations, metadata, and exact coded residues all serialized. Self-fit is allowed for a known file; no claim of independent prediction generalization.",
+  "matrices": [
+    {
+      "name": "blk.15.ffn_down.weight",
+      "source_bytes": 33030144,
+      "weights": 58720256,
+      "results": [
+        {
+          "bytes": 30895727,
+          "source_bytes": 33030144,
+          "saving_pct": 6.462027534605963,
+          "layout_bytes": 113,
+          "model_bytes": 5199,
+          "header_offsets_bytes": 140,
+          "parts_bytes": 30890275,
+          "bit_exact": true,
+          "name": "geometric_tile4",
+          "seconds": 7.7608421000004455
+        },
+        {
+          "bytes": 30900933,
+          "source_bytes": 33030144,
+          "saving_pct": 6.446266174316406,
+          "layout_bytes": 113,
+          "model_bytes": 11979,
+          "header_offsets_bytes": 140,
+          "parts_bytes": 30888701,
+          "bit_exact": true,
+          "name": "grouped_mean4",
+          "seconds": 8.496176099999502
+        },
+        {
+          "bytes": 30911889,
+          "source_bytes": 33030144,
+          "saving_pct": 6.413096473330548,
+          "layout_bytes": 113,
+          "model_bytes": 23745,
+          "header_offsets_bytes": 140,
+          "parts_bytes": 30887891,
+          "bit_exact": true,
+          "name": "grouped_mean16",
+          "seconds": 10.109402000000046
+        },
+        {
+          "bytes": 30873858,
+          "source_bytes": 33030144,
+          "saving_pct": 6.528236752464656,
+          "layout_bytes": 113,
+          "model_bytes": 12026,
+          "header_offsets_bytes": 140,
+          "parts_bytes": 30861579,
+          "bit_exact": true,
+          "name": "grouped_variance4",
+          "seconds": 9.234430599999541
+        },
+        {
+          "bytes": 30868555,
+          "source_bytes": 33030144,
+          "saving_pct": 6.54429178389292,
+          "layout_bytes": 113,
+          "model_bytes": 24932,
+          "header_offsets_bytes": 140,
+          "parts_bytes": 30843370,
+          "bit_exact": true,
+          "name": "grouped_variance16",
+          "seconds": 9.962764799998695
+        },
+        {
+          "bytes": 30884337,
+          "source_bytes": 33030144,
+          "saving_pct": 6.496511186872212,
+          "layout_bytes": 113,
+          "model_bytes": 25029,
+          "header_offsets_bytes": 140,
+          "parts_bytes": 30859055,
+          "bit_exact": true,
+          "name": "grouped_mean_variance16",
+          "seconds": 9.335803599999053
+        },
+        {
+          "bytes": 30906594,
+          "source_bytes": 33030144,
+          "saving_pct": 6.429127284458702,
+          "layout_bytes": 113,
+          "model_bytes": 17596,
+          "header_offsets_bytes": 140,
+          "parts_bytes": 30888745,
+          "bit_exact": true,
+          "name": "grouped_mean_smooth1",
+          "seconds": 9.267610599999898
+        },
+        {
+          "bytes": 30906355,
+          "source_bytes": 33030144,
+          "saving_pct": 6.42985086592417,
+          "layout_bytes": 113,
+          "model_bytes": 17686,
+          "header_offsets_bytes": 140,
+          "parts_bytes": 30888416,
+          "bit_exact": true,
+          "name": "grouped_mean_smooth2",
+          "seconds": 8.90259100000003
+        },
+        {
+          "bytes": 30876213,
+          "source_bytes": 33030144,
+          "saving_pct": 6.521106901622953,
+          "layout_bytes": 113,
+          "model_bytes": 17525,
+          "header_offsets_bytes": 140,
+          "parts_bytes": 30858435,
+          "bit_exact": true,
+          "name": "grouped_variance_smooth1",
+          "seconds": 9.11853069999961
+        },
+        {
+          "bytes": 30874064,
+          "source_bytes": 33030144,
+          "saving_pct": 6.527613079737105,
+          "layout_bytes": 113,
+          "model_bytes": 17618,
+          "header_offsets_bytes": 140,
+          "parts_bytes": 30856193,
+          "bit_exact": true,
+          "name": "grouped_variance_smooth2",
+          "seconds": 9.517002500000672
+        },
+        {
+          "bytes": 30895207,
+          "source_bytes": 33030144,
+          "saving_pct": 6.463601854112411,
+          "layout_bytes": 113,
+          "model_bytes": 4730,
+          "header_offsets_bytes": 140,
+          "parts_bytes": 30890224,
+          "bit_exact": true,
+          "name": "baseline_self_fit",
+          "seconds": 5.338687900000878
+        },
+        {
+          "bytes": 30901324,
+          "source_bytes": 33030144,
+          "saving_pct": 6.44508240714906,
+          "layout_bytes": 8535,
+          "model_bytes": 4730,
+          "header_offsets_bytes": 140,
+          "parts_bytes": 30887919,
+          "bit_exact": true,
+          "name": "row_sort_mean_baseline"
+        },
+        {
+          "bytes": 30924973,
+          "source_bytes": 33030144,
+          "saving_pct": 6.373484172518296,
+          "layout_bytes": 8535,
+          "model_bytes": 7794,
+          "header_offsets_bytes": 140,
+          "parts_bytes": 30908504,
+          "bit_exact": true,
+          "name": "row_sort_mean_point_linear"
+        },
+        {
+          "bytes": 30924986,
+          "source_bytes": 33030144,
+          "saving_pct": 6.373444814530627,
+          "layout_bytes": 8535,
+          "model_bytes": 7807,
+          "header_offsets_bytes": 140,
+          "parts_bytes": 30908504,
+          "bit_exact": true,
+          "name": "row_sort_mean_point_quadratic"
+        },
+        {
+          "bytes": 30888092,
+          "source_bytes": 33030144,
+          "saving_pct": 6.485142783513142,
+          "layout_bytes": 8532,
+          "model_bytes": 4730,
+          "header_offsets_bytes": 140,
+          "parts_bytes": 30874690,
+          "bit_exact": true,
+          "name": "row_sort_variance_baseline"
+        }
+      ]
+    },
+    {
+      "name": "blk.0.ffn_gate.weight",
+      "source_bytes": 33030144,
+      "weights": 58720256,
+      "results": [
+        {
+          "bytes": 30884672,
+          "source_bytes": 33030144,
+          "saving_pct": 6.495496961805558,
+          "layout_bytes": 112,
+          "model_bytes": 4327,
+          "header_offsets_bytes": 140,
+          "parts_bytes": 30880093,
+          "bit_exact": true,
+          "name": "baseline_self_fit",
+          "seconds": 5.215373200000613
+        },
+        {
+          "bytes": 30871991,
+          "source_bytes": 33030144,
+          "saving_pct": 6.533889165000306,
+          "layout_bytes": 112,
+          "model_bytes": 24136,
+          "header_offsets_bytes": 140,
+          "parts_bytes": 30847603,
+          "bit_exact": true,
+          "name": "grouped_variance16",
+          "seconds": 9.338795499999833
+        },
+        {
+          "bytes": 30885196,
+          "source_bytes": 33030144,
+          "saving_pct": 6.49391053214906,
+          "layout_bytes": 112,
+          "model_bytes": 4820,
+          "header_offsets_bytes": 140,
+          "parts_bytes": 30880124,
+          "bit_exact": true,
+          "name": "geometric_tile4",
+          "seconds": 7.221366600000692
+        }
+      ]
+    },
+    {
+      "name": "blk.31.ffn_gate.weight",
+      "source_bytes": 33030144,
+      "weights": 58720256,
+      "results": [
+        {
+          "bytes": 30970068,
+          "source_bytes": 33030144,
+          "saving_pct": 6.236957368396578,
+          "layout_bytes": 111,
+          "model_bytes": 4237,
+          "header_offsets_bytes": 140,
+          "parts_bytes": 30965580,
+          "bit_exact": true,
+          "name": "baseline_self_fit",
+          "seconds": 5.042331999999078
+        },
+        {
+          "bytes": 30946348,
+          "source_bytes": 33030144,
+          "saving_pct": 6.308770558190724,
+          "layout_bytes": 111,
+          "model_bytes": 24399,
+          "header_offsets_bytes": 140,
+          "parts_bytes": 30921698,
+          "bit_exact": true,
+          "name": "grouped_variance16",
+          "seconds": 8.781112900000153
+        },
+        {
+          "bytes": 30970598,
+          "source_bytes": 33030144,
+          "saving_pct": 6.235352773515002,
+          "layout_bytes": 111,
+          "model_bytes": 4748,
+          "header_offsets_bytes": 140,
+          "parts_bytes": 30965599,
+          "bit_exact": true,
+          "name": "geometric_tile4",
+          "seconds": 7.1106578999988415
+        }
+      ]
+    }
+  ],
+  "selected": "grouped_variance16"
+}

@@ -1,0 +1,111 @@
+{
+  "status": "completed",
+  "description": "Actual per-chunk choice of different formula families. All offered model parameters and one-byte selectors charged.",
+  "results": [
+    {
+      "bytes": 30869389,
+      "source_bytes": 33030144,
+      "saving_pct": 6.541766817607575,
+      "layout_bytes": 113,
+      "model_bytes": 25752,
+      "header_offsets_bytes": 140,
+      "parts_bytes": 30843384,
+      "selected_per_chunk": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "selection_bytes": 14,
+      "bit_exact": true,
+      "name": "blk.15.ffn_down.weight",
+      "offered": [
+        "baseline_self_fit",
+        "geometric_tile4",
+        "grouped_variance16",
+        "grouped_variance_smooth1",
+        "grouped_variance_smooth2"
+      ]
+    },
+    {
+      "bytes": 30872777,
+      "source_bytes": 33030144,
+      "saving_pct": 6.531509520515566,
+      "layout_bytes": 112,
+      "model_bytes": 24908,
+      "header_offsets_bytes": 140,
+      "parts_bytes": 30847617,
+      "selected_per_chunk": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "selection_bytes": 14,
+      "bit_exact": true,
+      "name": "blk.0.ffn_gate.weight",
+      "offered": [
+        "baseline_self_fit",
+        "geometric_tile4",
+        "grouped_variance16",
+        "grouped_variance_smooth1",
+        "grouped_variance_smooth2"
+      ]
+    },
+    {
+      "bytes": 30947073,
+      "source_bytes": 33030144,
+      "saving_pct": 6.306575593494235,
+      "layout_bytes": 111,
+      "model_bytes": 25110,
+      "header_offsets_bytes": 140,
+      "parts_bytes": 30921712,
+      "selected_per_chunk": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "selection_bytes": 14,
+      "bit_exact": true,
+      "name": "blk.31.ffn_gate.weight",
+      "offered": [
+        "baseline_self_fit",
+        "geometric_tile4",
+        "grouped_variance16",
+        "grouped_variance_smooth1",
+        "grouped_variance_smooth2"
+      ]
+    }
+  ]
+}

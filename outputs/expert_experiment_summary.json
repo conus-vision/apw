@@ -1,0 +1,104 @@
+{
+  "status": "completed",
+  "assessment": {
+    "mixed30": {
+      "protected_questions_lost": 40,
+      "aggregate_protected_scores_restored": false,
+      "zero_protected_regressions": false,
+      "facts_correct": 31
+    },
+    "recovered": {
+      "protected_questions_lost": 15,
+      "aggregate_protected_scores_restored": false,
+      "zero_protected_regressions": false,
+      "facts_correct": 29
+    },
+    "restored_only": {
+      "protected_questions_lost": 42,
+      "aggregate_protected_scores_restored": false,
+      "zero_protected_regressions": false,
+      "facts_correct": 31
+    },
+    "restored_distilled": {
+      "protected_questions_lost": 16,
+      "aggregate_protected_scores_restored": false,
+      "zero_protected_regressions": false,
+      "facts_correct": 31
+    }
+  },
+  "teacher_variant_budget": {
+    "base_bytes": 3452479188,
+    "adapter_bytes": 23604192,
+    "total_bytes": 3476083380,
+    "saving_pct": 29.358508558181295,
+    "selected_bytes": 1280189089,
+    "other_bytes": 2170076569,
+    "metadata_bytes": 8340,
+    "selector_bytes": 2271915,
+    "fast_selected_chunks": 0,
+    "other_codec": "context_rans"
+  },
+  "first_sft_budget": {
+    "original_bytes": 4920738944,
+    "base_compressed_bytes": 3445883710,
+    "adapter_gguf_bytes": 23604160,
+    "adapter_zstd9_bytes": 21672597,
+    "total_with_uncompressed_adapter": 3469487870,
+    "total_with_compressed_adapter": 3467556307,
+    "total_saving_pct": 29.492543508522285,
+    "total_compressed_saving_pct": 29.53179702353257,
+    "adapter_sha256": "7a1ac2443c647006727ff5c7211e83f9afe3eeef54b7be1a023b1b1cdb8f7ecc",
+    "adapter_lossless_roundtrip": true,
+    "scope": "Complete frozen mixed-base representation plus a standalone GGUF adapter, including adapter headers. Expanded evaluation GGUF is not the compact runtime format."
+  },
+  "source_verification": {
+    "bytes": 4920738944,
+    "sha256": "667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29",
+    "matches_source_blob_name": true,
+    "source_unchanged": true
+  },
+  "actual_GPU_compressed_runtime": false,
+  "automatic_domain_router": false,
+  "no_original_FP16_weights_available": true,
+  "teacher_strict_preservation": false,
+  "switched_profile_quality": {
+    "programming": {
+      "n": 64,
+      "original_correct": 41,
+      "switched_correct": 51,
+      "lost": 3,
+      "gained": 13
+    },
+    "arithmetic": {
+      "n": 64,
+      "original_correct": 46,
+      "switched_correct": 51,
+      "lost": 4,
+      "gained": 9
+    }
+  },
+  "switched_profile_budget": {
+    "raw_zstd3": {
+      "base_bytes": 3568383883,
+      "patch_bytes": 18309412,
+      "two_adapter_bytes": 47208352,
+      "total_bytes": 3633901647,
+      "saving_pct": 26.151301900887837
+    },
+    "planes_zstd9": {
+      "base_bytes": 3499677078,
+      "patch_bytes": 17914805,
+      "two_adapter_bytes": 47208352,
+      "total_bytes": 3564800235,
+      "saving_pct": 27.555591231949737
+    },
+    "context_rans": {
+      "base_bytes": 3445883710,
+      "patch_bytes": 17562061,
+      "two_adapter_bytes": 47208352,
+      "total_bytes": 3510654123,
+      "saving_pct": 28.65595669771016
+    }
+  },
+  "strict_domain_preservation_demonstrated": false
+}

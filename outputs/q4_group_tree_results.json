@@ -1,0 +1,108 @@
+{
+  "status": "completed",
+  "source": "blk.15.ffn_down.weight",
+  "results": [
+    {
+      "tree": "balanced",
+      "mask_kind": "raw",
+      "bytes": 32337570,
+      "saving_pct": 2.0967937651134694,
+      "source_bytes": 33030144,
+      "raw_mask_bits": 234881024,
+      "average_decisions_per_weight": 4.0,
+      "tree_bytes": 31,
+      "bit_exact": true,
+      "decode_seconds": [
+        2.012778799999978,
+        2.0116564999998445,
+        2.0067050999996354
+      ],
+      "median_seconds": 2.0116564999998445
+    },
+    {
+      "tree": "balanced",
+      "mask_kind": "zstd15",
+      "bytes": 31482359,
+      "saving_pct": 4.68597714863126,
+      "source_bytes": 33030144,
+      "raw_mask_bits": 234881024,
+      "average_decisions_per_weight": 4.0,
+      "tree_bytes": 31,
+      "bit_exact": true,
+      "decode_seconds": [
+        1.9921151999997164,
+        2.0819047000004502,
+        2.053399599999466
+      ],
+      "median_seconds": 2.053399599999466
+    },
+    {
+      "tree": "balanced",
+      "mask_kind": "conditional_rans",
+      "bytes": 30792588,
+      "saving_pct": 6.774284726097468,
+      "source_bytes": 33030144,
+      "raw_mask_bits": 234881024,
+      "average_decisions_per_weight": 4.0,
+      "tree_bytes": 31,
+      "bit_exact": true,
+      "decode_seconds": [
+        3.445511799999622,
+        3.565827100000206,
+        3.593655900000158
+      ],
+      "median_seconds": 3.565827100000206
+    },
+    {
+      "tree": "huffman",
+      "mask_kind": "raw",
+      "bytes": 31605561,
+      "saving_pct": 4.312978472028462,
+      "source_bytes": 33030144,
+      "raw_mask_bits": 229024955,
+      "average_decisions_per_weight": 3.9002717392785207,
+      "tree_bytes": 31,
+      "bit_exact": true,
+      "decode_seconds": [
+        1.999460499999259,
+        1.8814686000005167,
+        1.921342700000423
+      ],
+      "median_seconds": 1.921342700000423
+    },
+    {
+      "tree": "huffman",
+      "mask_kind": "zstd15",
+      "bytes": 31434386,
+      "saving_pct": 4.831217205713667,
+      "source_bytes": 33030144,
+      "raw_mask_bits": 229024955,
+      "average_decisions_per_weight": 3.9002717392785207,
+      "tree_bytes": 31,
+      "bit_exact": true,
+      "decode_seconds": [
+        1.9477935000004436,
+        1.8890806999997949,
+        1.8704482000002827
+      ],
+      "median_seconds": 1.8890806999997949
+    },
+    {
+      "tree": "huffman",
+      "mask_kind": "conditional_rans",
+      "bytes": 30792586,
+      "saving_pct": 6.774290781172498,
+      "source_bytes": 33030144,
+      "raw_mask_bits": 229024955,
+      "average_decisions_per_weight": 3.9002717392785207,
+      "tree_bytes": 31,
+      "bit_exact": true,
+      "decode_seconds": [
+        3.3834670000005644,
+        3.3950463999999556,
+        3.8604709999999614
+      ],
+      "median_seconds": 3.3950463999999556
+    }
+  ]
+}

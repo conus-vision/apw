@@ -1,0 +1,152 @@
+{
+  "status": "completed",
+  "configuration": [
+    "${USER_HOME}/AppData/Local/Programs/Ollama/lib/ollama/llama-server.exe",
+    "--model",
+    "${APW_MODEL}",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "60594",
+    "--gpu-layers",
+    "99",
+    "--threads",
+    "8",
+    "--threads-batch",
+    "8",
+    "--ctx-size",
+    "512",
+    "--parallel",
+    "1",
+    "--batch-size",
+    "256",
+    "--ubatch-size",
+    "128",
+    "--cache-type-k",
+    "f32",
+    "--cache-type-v",
+    "f32",
+    "--flash-attn",
+    "off",
+    "--override-tensor",
+    "token_embd.weight=CUDA0",
+    "--no-warmup",
+    "--verbose"
+  ],
+  "runs": [
+    {
+      "trial": 0,
+      "domain": "programming",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 32,
+        "prompt_ms": 65.2,
+        "prompt_per_token_ms": 2.0375,
+        "prompt_per_second": 490.7975460122699,
+        "predicted_n": 24,
+        "predicted_ms": 165.135,
+        "predicted_per_token_ms": 7.1797826086956515,
+        "predicted_per_second": 139.279983044176
+      },
+      "text": "**Sum of Squares Function**\n==========================\n\nHere is a Python function that calculates the sum of the squares of a",
+      "wall_s": 0.24802570000247215,
+      "memory": {
+        "status": "unavailable",
+        "reason": "No matching process counter rows",
+        "pid": 51328,
+        "stderr": "rShell.Diagnostics'.\nAt line:1 char:13\n+ $samples = (Get-Counter -Counter '\\GPU Process Memory(*)\\Dedicated Us ...\n+             ~~~~~~~~~~~\n    + CategoryInfo          : ObjectNotFound: (Get-Counter:String) [], CommandNotFoundException\n    + FullyQualifiedErrorId : CouldNotAutoloadMatchingModule\n \n"
+      }
+    },
+    {
+      "trial": 0,
+      "domain": "arithmetic",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 31,
+        "prompt_ms": 13.826,
+        "prompt_per_token_ms": 0.446,
+        "prompt_per_second": 2242.152466367713,
+        "predicted_n": 24,
+        "predicted_ms": 170.527,
+        "predicted_per_token_ms": 7.414217391304347,
+        "predicted_per_second": 134.87600204073257
+      },
+      "text": "To calculate 15 percent of 240, you can use the following formula:\n\n(15/100) × 240",
+      "wall_s": 0.2116256000008434,
+      "memory": {
+        "status": "unavailable",
+        "reason": "No matching process counter rows",
+        "pid": 51328,
+        "stderr": "rShell.Diagnostics'.\nAt line:1 char:13\n+ $samples = (Get-Counter -Counter '\\GPU Process Memory(*)\\Dedicated Us ...\n+             ~~~~~~~~~~~\n    + CategoryInfo          : ObjectNotFound: (Get-Counter:String) [], CommandNotFoundException\n    + FullyQualifiedErrorId : CouldNotAutoloadMatchingModule\n \n"
+      }
+    },
+    {
+      "trial": 1,
+      "domain": "arithmetic",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 31,
+        "prompt_ms": 13.981,
+        "prompt_per_token_ms": 0.451,
+        "prompt_per_second": 2217.2949002217297,
+        "predicted_n": 24,
+        "predicted_ms": 166.979,
+        "predicted_per_token_ms": 7.259956521739131,
+        "predicted_per_second": 137.7418717323735
+      },
+      "text": "To calculate 15 percent of 240, you can use the following formula:\n\n(15/100) × 240",
+      "wall_s": 0.18264479999925243,
+      "memory": {
+        "status": "unavailable",
+        "reason": "No matching process counter rows",
+        "pid": 51328,
+        "stderr": "rShell.Diagnostics'.\nAt line:1 char:13\n+ $samples = (Get-Counter -Counter '\\GPU Process Memory(*)\\Dedicated Us ...\n+             ~~~~~~~~~~~\n    + CategoryInfo          : ObjectNotFound: (Get-Counter:String) [], CommandNotFoundException\n    + FullyQualifiedErrorId : CouldNotAutoloadMatchingModule\n \n"
+      }
+    },
+    {
+      "trial": 1,
+      "domain": "programming",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 32,
+        "prompt_ms": 14.397,
+        "prompt_per_token_ms": 0.44990625,
+        "prompt_per_second": 2222.6852816559003,
+        "predicted_n": 24,
+        "predicted_ms": 166.449,
+        "predicted_per_token_ms": 7.236913043478261,
+        "predicted_per_second": 138.18046368557336
+      },
+      "text": "**Sum of Squares Function**\n==========================\n\nHere is a Python function that calculates the sum of the squares of a",
+      "wall_s": 0.19170690000100876,
+      "memory": {
+        "status": "unavailable",
+        "reason": "No matching process counter rows",
+        "pid": 51328,
+        "stderr": "rShell.Diagnostics'.\nAt line:1 char:13\n+ $samples = (Get-Counter -Counter '\\GPU Process Memory(*)\\Dedicated Us ...\n+             ~~~~~~~~~~~\n    + CategoryInfo          : ObjectNotFound: (Get-Counter:String) [], CommandNotFoundException\n    + FullyQualifiedErrorId : CouldNotAutoloadMatchingModule\n \n"
+      }
+    }
+  ],
+  "median_decode_tps": 137.96116770897345,
+  "peak_dedicated_bytes": null,
+  "peak_shared_bytes": null,
+  "evidence": [
+    "0.00.440.022 D create_tensor: loading tensor token_embd.weight",
+    "0.00.440.044 D tensor token_embd.weight (281 MiB q4_K) buffer type overridden to CUDA0",
+    "0.00.446.793 D done_getting_tensors: tensor 'token_embd.weight' (q4_K) (and 0 others) cannot be used with preferred buffer type CUDA_Host, using CUDA0 instead",
+    "0.00.446.832 I load_tensors: offloaded 33/33 layers to GPU",
+    "0.00.446.833 I load_tensors:        CUDA0 model buffer size =     0.00 MiB",
+    "0.00.449.005 I llama_kv_cache:      CUDA0 KV buffer size =     0.00 MiB",
+    "0.00.453.579 I sched_reserve:      CUDA0 compute buffer size =    32.25 MiB",
+    "0.00.453.580 I sched_reserve:  CUDA_Host compute buffer size =     5.25 MiB",
+    "0.00.606.044 D create_tensor: loading tensor token_embd.weight",
+    "0.00.606.058 D tensor token_embd.weight (281 MiB q4_K) buffer type overridden to CUDA0",
+    "0.00.612.710 D done_getting_tensors: tensor 'token_embd.weight' (q4_K) (and 0 others) cannot be used with preferred buffer type CUDA_Host, using CUDA0 instead",
+    "0.03.099.979 I load_tensors: offloaded 33/33 layers to GPU",
+    "0.03.099.986 I load_tensors:        CUDA0 model buffer size =  4685.30 MiB",
+    "0.04.669.564 I llama_kv_cache:      CUDA0 KV buffer size =   128.00 MiB",
+    "0.04.674.576 I sched_reserve:      CUDA0 compute buffer size =    32.25 MiB",
+    "0.04.674.578 I sched_reserve:  CUDA_Host compute buffer size =     5.25 MiB"
+  ],
+  "scope": "Installed optimized runtime, all layers and token embedding requested on CUDA; context 512, FP32 K/V like the prototype, no flash attention. Prefill is batched in native runtime and serial in prototype."
+}

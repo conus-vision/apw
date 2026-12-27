@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "roundtrips": 15,
+  "synthetic_positive_control": {
+    "bytes": 894,
+    "source_bytes": 36864,
+    "saving_pct": 97.57486979166666,
+    "layout_bytes": 218,
+    "model_bytes": 145,
+    "header_offsets_bytes": 92,
+    "parts_bytes": 439,
+    "bit_exact": true
+  },
+  "includes": "Coordinate reconstruction across chunk boundaries; fixed-point formulas; probability polynomials; paid row permutations and class maps; all model and layout parameters parsed from stream."
+}

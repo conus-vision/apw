@@ -1,0 +1,808 @@
+{
+  "status": "completed",
+  "layers": [
+    4,
+    5,
+    14,
+    15
+  ],
+  "matrix_types": [
+    "ffn_gate",
+    "ffn_up"
+  ],
+  "pilot_blocks_per_tensor": 4096,
+  "screening": [
+    {
+      "bytes": 4491689,
+      "source_bytes": 4718592,
+      "saving_pct": 4.80870140923394,
+      "transform": 0,
+      "axes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "backend": "zstd15",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.020411600000443286,
+      "family": "layout"
+    },
+    {
+      "bytes": 4490704,
+      "source_bytes": 4718592,
+      "saving_pct": 4.829576280381942,
+      "transform": 0,
+      "axes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "backend": "brotli8",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.030441600000813196,
+      "family": "layout"
+    },
+    {
+      "bytes": 4494820,
+      "source_bytes": 4718592,
+      "saving_pct": 4.742346869574654,
+      "transform": 0,
+      "axes": [
+        2,
+        3,
+        4,
+        0,
+        1
+      ],
+      "backend": "zstd15",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.0199585999998817,
+      "family": "layout"
+    },
+    {
+      "bytes": 4493638,
+      "source_bytes": 4718592,
+      "saving_pct": 4.7673967149522545,
+      "transform": 0,
+      "axes": [
+        2,
+        3,
+        4,
+        0,
+        1
+      ],
+      "backend": "brotli8",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.03286870000010822,
+      "family": "layout"
+    },
+    {
+      "bytes": 4494572,
+      "source_bytes": 4718592,
+      "saving_pct": 4.747602674696183,
+      "transform": 0,
+      "axes": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "backend": "zstd15",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.0197745000004943,
+      "family": "layout"
+    },
+    {
+      "bytes": 4493514,
+      "source_bytes": 4718592,
+      "saving_pct": 4.770024617513025,
+      "transform": 0,
+      "axes": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "backend": "brotli8",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.03431950000049255,
+      "family": "layout"
+    },
+    {
+      "bytes": 4492003,
+      "source_bytes": 4718592,
+      "saving_pct": 4.802046881781685,
+      "transform": 0,
+      "axes": [
+        2,
+        0,
+        1,
+        3,
+        4
+      ],
+      "backend": "zstd15",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.01777200000015,
+      "family": "layout"
+    },
+    {
+      "bytes": 4490692,
+      "source_bytes": 4718592,
+      "saving_pct": 4.829830593532991,
+      "transform": 0,
+      "axes": [
+        2,
+        0,
+        1,
+        3,
+        4
+      ],
+      "backend": "brotli8",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.03147079999962443,
+      "family": "layout"
+    },
+    {
+      "bytes": 4494406,
+      "source_bytes": 4718592,
+      "saving_pct": 4.751120673285591,
+      "transform": 0,
+      "axes": [
+        0,
+        2,
+        3,
+        4,
+        1
+      ],
+      "backend": "zstd15",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.019922700000279292,
+      "family": "layout"
+    },
+    {
+      "bytes": 4493678,
+      "source_bytes": 4718592,
+      "saving_pct": 4.766549004448784,
+      "transform": 0,
+      "axes": [
+        0,
+        2,
+        3,
+        4,
+        1
+      ],
+      "backend": "brotli8",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.0340898999993442,
+      "family": "layout"
+    },
+    {
+      "bytes": 4494762,
+      "source_bytes": 4718592,
+      "saving_pct": 4.7435760498046875,
+      "transform": 0,
+      "axes": [
+        3,
+        4,
+        2,
+        0,
+        1
+      ],
+      "backend": "zstd15",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.02834519999942131,
+      "family": "layout"
+    },
+    {
+      "bytes": 4493687,
+      "source_bytes": 4718592,
+      "saving_pct": 4.766358269585503,
+      "transform": 0,
+      "axes": [
+        3,
+        4,
+        2,
+        0,
+        1
+      ],
+      "backend": "brotli8",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.04382099999929778,
+      "family": "layout"
+    },
+    {
+      "bytes": 4445459,
+      "source_bytes": 4718592,
+      "saving_pct": 5.788442823621964,
+      "transform": 1,
+      "axes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "backend": "zstd15",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.032165700000405195,
+      "family": "layout"
+    },
+    {
+      "bytes": 4444242,
+      "source_bytes": 4718592,
+      "saving_pct": 5.8142344156901,
+      "transform": 1,
+      "axes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "backend": "brotli8",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.04863690000001952,
+      "family": "layout"
+    },
+    {
+      "bytes": 4445050,
+      "source_bytes": 4718592,
+      "saving_pct": 5.797110663519966,
+      "transform": 1,
+      "axes": [
+        2,
+        3,
+        4,
+        0,
+        1
+      ],
+      "backend": "zstd15",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.03270470000006753,
+      "family": "layout"
+    },
+    {
+      "bytes": 4444060,
+      "source_bytes": 4718592,
+      "saving_pct": 5.818091498480904,
+      "transform": 1,
+      "axes": [
+        2,
+        3,
+        4,
+        0,
+        1
+      ],
+      "backend": "brotli8",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.0515557999997327,
+      "family": "layout"
+    },
+    {
+      "bytes": 4445877,
+      "source_bytes": 4718592,
+      "saving_pct": 5.779584248860681,
+      "transform": 1,
+      "axes": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "backend": "zstd15",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.03383680000024469,
+      "family": "layout"
+    },
+    {
+      "bytes": 4444612,
+      "source_bytes": 4718592,
+      "saving_pct": 5.806393093532991,
+      "transform": 1,
+      "axes": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "backend": "brotli8",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.05123069999990548,
+      "family": "layout"
+    },
+    {
+      "bytes": 4445251,
+      "source_bytes": 4718592,
+      "saving_pct": 5.792850918240022,
+      "transform": 1,
+      "axes": [
+        2,
+        0,
+        1,
+        3,
+        4
+      ],
+      "backend": "zstd15",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.03268879999995988,
+      "family": "layout"
+    },
+    {
+      "bytes": 4444181,
+      "source_bytes": 4718592,
+      "saving_pct": 5.815527174207902,
+      "transform": 1,
+      "axes": [
+        2,
+        0,
+        1,
+        3,
+        4
+      ],
+      "backend": "brotli8",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.04841619999933755,
+      "family": "layout"
+    },
+    {
+      "bytes": 4445335,
+      "source_bytes": 4718592,
+      "saving_pct": 5.791070726182723,
+      "transform": 1,
+      "axes": [
+        0,
+        2,
+        3,
+        4,
+        1
+      ],
+      "backend": "zstd15",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.053240599999298865,
+      "family": "layout"
+    },
+    {
+      "bytes": 4444064,
+      "source_bytes": 4718592,
+      "saving_pct": 5.818006727430558,
+      "transform": 1,
+      "axes": [
+        0,
+        2,
+        3,
+        4,
+        1
+      ],
+      "backend": "brotli8",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.07469870000022638,
+      "family": "layout"
+    },
+    {
+      "bytes": 4445116,
+      "source_bytes": 4718592,
+      "saving_pct": 5.795711941189241,
+      "transform": 1,
+      "axes": [
+        3,
+        4,
+        2,
+        0,
+        1
+      ],
+      "backend": "zstd15",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.07573489999958838,
+      "family": "layout"
+    },
+    {
+      "bytes": 4444018,
+      "source_bytes": 4718592,
+      "saving_pct": 5.8189815945095535,
+      "transform": 1,
+      "axes": [
+        3,
+        4,
+        2,
+        0,
+        1
+      ],
+      "backend": "brotli8",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.09955119999995077,
+      "family": "layout"
+    },
+    {
+      "bytes": 4577716,
+      "source_bytes": 4718592,
+      "saving_pct": 2.985551622178817,
+      "transform": 2,
+      "axes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "backend": "zstd15",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.0478517000001375,
+      "family": "layout"
+    },
+    {
+      "bytes": 4576975,
+      "source_bytes": 4718592,
+      "saving_pct": 3.0012554592556473,
+      "transform": 2,
+      "axes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "backend": "brotli8",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.04284949999964738,
+      "family": "layout"
+    },
+    {
+      "bytes": 4621831,
+      "source_bytes": 4718592,
+      "saving_pct": 2.0506329006618973,
+      "transform": 2,
+      "axes": [
+        2,
+        3,
+        4,
+        0,
+        1
+      ],
+      "backend": "zstd15",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.040968100000100094,
+      "family": "layout"
+    },
+    {
+      "bytes": 4585079,
+      "source_bytes": 4718592,
+      "saving_pct": 2.829509311252165,
+      "transform": 2,
+      "axes": [
+        2,
+        3,
+        4,
+        0,
+        1
+      ],
+      "backend": "brotli8",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.06524730000001,
+      "family": "layout"
+    },
+    {
+      "bytes": 4545793,
+      "source_bytes": 4718592,
+      "saving_pct": 3.6620881822374107,
+      "transform": 2,
+      "axes": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "backend": "zstd15",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.03593129999990197,
+      "family": "layout"
+    },
+    {
+      "bytes": 4544763,
+      "source_bytes": 4718592,
+      "saving_pct": 3.683916727701819,
+      "transform": 2,
+      "axes": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "backend": "brotli8",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.06021770000006654,
+      "family": "layout"
+    },
+    {
+      "bytes": 4621831,
+      "source_bytes": 4718592,
+      "saving_pct": 2.0506329006618973,
+      "transform": 2,
+      "axes": [
+        2,
+        0,
+        1,
+        3,
+        4
+      ],
+      "backend": "zstd15",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.032009999999900174,
+      "family": "layout"
+    },
+    {
+      "bytes": 4584983,
+      "source_bytes": 4718592,
+      "saving_pct": 2.8315438164605022,
+      "transform": 2,
+      "axes": [
+        2,
+        0,
+        1,
+        3,
+        4
+      ],
+      "backend": "brotli8",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.04630720000022848,
+      "family": "layout"
+    },
+    {
+      "bytes": 4577657,
+      "source_bytes": 4718592,
+      "saving_pct": 2.9868019951714397,
+      "transform": 2,
+      "axes": [
+        0,
+        2,
+        3,
+        4,
+        1
+      ],
+      "backend": "zstd15",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.039188300000205345,
+      "family": "layout"
+    },
+    {
+      "bytes": 4577410,
+      "source_bytes": 4718592,
+      "saving_pct": 2.9920366075303795,
+      "transform": 2,
+      "axes": [
+        0,
+        2,
+        3,
+        4,
+        1
+      ],
+      "backend": "brotli8",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.04259139999976469,
+      "family": "layout"
+    },
+    {
+      "bytes": 4621831,
+      "source_bytes": 4718592,
+      "saving_pct": 2.0506329006618973,
+      "transform": 2,
+      "axes": [
+        3,
+        4,
+        2,
+        0,
+        1
+      ],
+      "backend": "zstd15",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.04776069999934407,
+      "family": "layout"
+    },
+    {
+      "bytes": 4585092,
+      "source_bytes": 4718592,
+      "saving_pct": 2.829233805338538,
+      "transform": 2,
+      "axes": [
+        3,
+        4,
+        2,
+        0,
+        1
+      ],
+      "backend": "brotli8",
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.0623384000000442,
+      "family": "layout"
+    },
+    {
+      "bytes": 4415463,
+      "source_bytes": 4718592,
+      "saving_pct": 6.424140930175781,
+      "mode": 0,
+      "table_bytes": 8192,
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.11413499999980559,
+      "dependencies": "no other matrix",
+      "family": "cross"
+    },
+    {
+      "bytes": 4535742,
+      "source_bytes": 4718592,
+      "saving_pct": 3.8750966389973995,
+      "mode": 1,
+      "table_bytes": 131072,
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.5248907999994117,
+      "dependencies": "previous matrix type",
+      "family": "cross"
+    },
+    {
+      "bytes": 4535819,
+      "source_bytes": 4718592,
+      "saving_pct": 3.8734647962782143,
+      "mode": 2,
+      "table_bytes": 131072,
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.5543637000000672,
+      "dependencies": "previous layer",
+      "family": "cross"
+    },
+    {
+      "bytes": 4535753,
+      "source_bytes": 4718592,
+      "saving_pct": 3.8748635186089397,
+      "mode": 3,
+      "table_bytes": 131072,
+      "metadata_bytes": 427397,
+      "bit_exact": true,
+      "decode_seconds_single": 0.5229352999995172,
+      "dependencies": "previous layer and type",
+      "family": "cross"
+    }
+  ],
+  "full": [
+    {
+      "bytes": 248889767,
+      "source_bytes": 264241152,
+      "saving_pct": 5.809611744350862,
+      "transform": 1,
+      "axes": [
+        3,
+        4,
+        2,
+        0,
+        1
+      ],
+      "backend": "brotli8",
+      "metadata_bytes": 23964973,
+      "bit_exact": true,
+      "decode_seconds_single": 4.135257799999636,
+      "family": "layout"
+    },
+    {
+      "bytes": 246853391,
+      "source_bytes": 264241152,
+      "saving_pct": 6.5802623355199374,
+      "mode": 0,
+      "table_bytes": 8192,
+      "metadata_bytes": 23964973,
+      "bit_exact": true,
+      "decode_seconds_single": 5.090650899999673,
+      "dependencies": "no other matrix",
+      "family": "cross"
+    },
+    {
+      "bytes": 246961340,
+      "source_bytes": 264241152,
+      "saving_pct": 6.539409879654167,
+      "mode": 1,
+      "table_bytes": 131072,
+      "metadata_bytes": 23964973,
+      "bit_exact": true,
+      "decode_seconds_single": 7.806232900000396,
+      "dependencies": "previous matrix type",
+      "family": "cross"
+    }
+  ],
+  "scope": "Eight complete gate/up Q4_K tensors. Five axes: layer, matrix type, quant block, subgroup, weight. No weights or neurons modified.",
+  "holdout": [
+    {
+      "bytes": 4443385,
+      "source_bytes": 4718592,
+      "saving_pct": 5.832396613226997,
+      "transform": 1,
+      "axes": [
+        3,
+        4,
+        2,
+        0,
+        1
+      ],
+      "backend": "brotli8",
+      "metadata_bytes": 426342,
+      "bit_exact": true,
+      "decode_seconds_single": 0.05797089999941818,
+      "family": "layout"
+    },
+    {
+      "bytes": 4414771,
+      "source_bytes": 4718592,
+      "saving_pct": 6.438806321885848,
+      "mode": 0,
+      "table_bytes": 8192,
+      "metadata_bytes": 426342,
+      "bit_exact": true,
+      "decode_seconds_single": 0.11724060000051395,
+      "dependencies": "no other matrix",
+      "family": "cross"
+    },
+    {
+      "bytes": 4535095,
+      "source_bytes": 4718592,
+      "saving_pct": 3.8888083563910603,
+      "mode": 1,
+      "table_bytes": 131072,
+      "metadata_bytes": 426342,
+      "bit_exact": true,
+      "decode_seconds_single": 0.5147067000007155,
+      "dependencies": "previous matrix type",
+      "family": "cross"
+    }
+  ],
+  "full_source_bytes": 264241152,
+  "independent_baseline": {
+    "bytes": 246566344,
+    "saving_pct": 6.688893030560205,
+    "bit_exact": true,
+    "decode_seconds_sum_single": 4.26022219999777
+  }
+}

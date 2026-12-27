@@ -1,0 +1,5 @@
+{
+  "status": "passed",
+  "roundtrips": 162,
+  "includes": "All 9 residual codecs; constant and ordinary codes; exact grid/FP32 verification; deep leaves, polynomial boundaries, and empty residuals; non-power-of-two radix bases and short runs."
+}

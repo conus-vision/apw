@@ -1,0 +1,10 @@
+[
+  {
+    "task": "Write a Python function to add two numbers.",
+    "profile": "auto"
+  },
+  {
+    "task": "Calculate 12 times 5. Give only the number.",
+    "profile": "auto"
+  }
+]

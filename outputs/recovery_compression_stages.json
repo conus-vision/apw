@@ -1,0 +1,132 @@
+{
+  "source_bytes": 4920738944,
+  "scope": "Native mixed payload plus packed 2-bit selectors and original GGUF header; excludes small custom framing differences, so ratios are approximate. Entropy-coded sizes are actual full serialized byte counts.",
+  "profiles": {
+    "protected08": {
+      "native_mixed_estimate_bytes": 4789128902,
+      "quantization_saving_pct": 2.6745991506108235,
+      "codecs": {
+        "raw_zstd3": {
+          "bytes": 4695958921,
+          "additional_lossless_saving_pct": 1.9454473434843411,
+          "total_saving_pct": 4.5680135759707525
+        },
+        "planes_zstd9": {
+          "bytes": 4592309379,
+          "additional_lossless_saving_pct": 4.109714460135027,
+          "total_saving_pct": 6.674395222702556
+        },
+        "context_rans": {
+          "bytes": 4523317013,
+          "additional_lossless_saving_pct": 5.550318115033271,
+          "total_saving_pct": 8.076468504483215
+        }
+      }
+    },
+    "protected15": {
+      "native_mixed_estimate_bytes": 4414330448,
+      "quantization_saving_pct": 10.2913099386725,
+      "codecs": {
+        "raw_zstd3": {
+          "bytes": 4347287405,
+          "additional_lossless_saving_pct": 1.518759046015128,
+          "total_saving_pct": 11.653768784040574
+        },
+        "planes_zstd9": {
+          "bytes": 4266378905,
+          "additional_lossless_saving_pct": 3.3516191128607598,
+          "total_saving_pct": 13.298003540664972
+        },
+        "context_rans": {
+          "bytes": 4184056603,
+          "additional_lossless_saving_pct": 5.216506732166604,
+          "total_saving_pct": 14.970969795060117
+        }
+      }
+    },
+    "protected22": {
+      "native_mixed_estimate_bytes": 4054738278,
+      "quantization_saving_pct": 17.598996326678527,
+      "codecs": {
+        "raw_zstd3": {
+          "bytes": 3994141873,
+          "additional_lossless_saving_pct": 1.4944590956407988,
+          "total_saving_pct": 18.83044562097379
+        },
+        "planes_zstd9": {
+          "bytes": 3922895897,
+          "additional_lossless_saving_pct": 3.2515632812934903,
+          "total_saving_pct": 20.278317105537557
+        },
+        "context_rans": {
+          "bytes": 3841844116,
+          "additional_lossless_saving_pct": 5.250503174399956,
+          "total_saving_pct": 21.925463640283695
+        }
+      }
+    },
+    "protected30": {
+      "native_mixed_estimate_bytes": 3651814786,
+      "quantization_saving_pct": 25.78726838470543,
+      "codecs": {
+        "raw_zstd3": {
+          "bytes": 3568383883,
+          "additional_lossless_saving_pct": 2.2846422365079944,
+          "total_saving_pct": 27.482763796054776
+        },
+        "planes_zstd9": {
+          "bytes": 3499677078,
+          "additional_lossless_saving_pct": 4.166084999251662,
+          "total_saving_pct": 28.879033864065107
+        },
+        "context_rans": {
+          "bytes": 3445883710,
+          "additional_lossless_saving_pct": 5.639143496255072,
+          "total_saving_pct": 29.97223081298255
+        }
+      }
+    },
+    "domain_ratio30": {
+      "native_mixed_estimate_bytes": 3651592240,
+      "quantization_saving_pct": 25.791790998128594,
+      "codecs": {
+        "raw_zstd3": {
+          "bytes": 3568162800,
+          "additional_lossless_saving_pct": 2.2847414091338947,
+          "total_saving_pct": 27.48725667817098
+        },
+        "planes_zstd9": {
+          "bytes": 3500098106,
+          "additional_lossless_saving_pct": 4.148714424916189,
+          "total_saving_pct": 28.87047766946118
+        },
+        "context_rans": {
+          "bytes": 3446359813,
+          "additional_lossless_saving_pct": 5.620354451185927,
+          "total_saving_pct": 29.962555375910625
+        }
+      }
+    },
+    "mse_control30": {
+      "native_mixed_estimate_bytes": 3671216820,
+      "quantization_saving_pct": 25.392977319464972,
+      "codecs": {
+        "raw_zstd3": {
+          "bytes": 3583945829,
+          "additional_lossless_saving_pct": 2.37716798758838,
+          "total_saving_pct": 27.166511579119444
+        },
+        "planes_zstd9": {
+          "bytes": 3504005956,
+          "additional_lossless_saving_pct": 4.5546442010472195,
+          "total_saving_pct": 28.791061751557933
+        },
+        "context_rans": {
+          "bytes": 3446092504,
+          "additional_lossless_saving_pct": 6.1321443825810285,
+          "total_saving_pct": 29.96798766978035
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "policy": {
+    "programming": "recovered",
+    "arithmetic": "restored_distilled"
+  },
+  "selection_basis": "Maximum domain development accuracy among the two learned adapters; no per-question choice.",
+  "domain_labels": "Explicit task labels supplied by benchmark/user; no learned router.",
+  "seed": 92429,
+  "per_domain": 64,
+  "note": "Exploratory additional experiment after earlier test results were visible. This final new set is generated after policy freeze and not used for retuning."
+}

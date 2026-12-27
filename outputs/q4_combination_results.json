@@ -1,0 +1,1094 @@
+{
+  "status": "completed",
+  "source": "Llama 3.1 8B Q4_K_M, block 15, three full native Q4_K FFN tensors",
+  "screening_blocks": 4096,
+  "screening": [
+    {
+      "bytes": 576658,
+      "source_bytes": 589824,
+      "saving_pct": 2.232191297743058,
+      "offered_modes": [
+        "raw+zstd3"
+      ],
+      "chosen_chunks": {
+        "raw+zstd3": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.002183199999308272,
+      "cpu_decode_seconds": 0.001103099999454571,
+      "chunk_blocks": 4096,
+      "name": "raw+zstd3"
+    },
+    {
+      "bytes": 576658,
+      "source_bytes": 589824,
+      "saving_pct": 2.232191297743058,
+      "offered_modes": [
+        "raw+zstd15"
+      ],
+      "chosen_chunks": {
+        "raw+zstd15": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.01208150000002206,
+      "cpu_decode_seconds": 0.00097749999986263,
+      "chunk_blocks": 4096,
+      "name": "raw+zstd15"
+    },
+    {
+      "bytes": 578443,
+      "source_bytes": 589824,
+      "saving_pct": 1.929558648003471,
+      "offered_modes": [
+        "raw+zlib9"
+      ],
+      "chosen_chunks": {
+        "raw+zlib9": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.01371110000036424,
+      "cpu_decode_seconds": 0.002289799999743991,
+      "chunk_blocks": 4096,
+      "name": "raw+zlib9"
+    },
+    {
+      "bytes": 580281,
+      "source_bytes": 589824,
+      "saving_pct": 1.617940266927087,
+      "offered_modes": [
+        "raw+lzma6"
+      ],
+      "chosen_chunks": {
+        "raw+lzma6": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.11227060000055644,
+      "cpu_decode_seconds": 0.022377299999789102,
+      "chunk_blocks": 4096,
+      "name": "raw+lzma6"
+    },
+    {
+      "bytes": 588199,
+      "source_bytes": 589824,
+      "saving_pct": 0.275505913628471,
+      "offered_modes": [
+        "raw+bz2"
+      ],
+      "chosen_chunks": {
+        "raw+bz2": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.03171459999975923,
+      "cpu_decode_seconds": 0.018993600000612787,
+      "chunk_blocks": 4096,
+      "name": "raw+bz2"
+    },
+    {
+      "bytes": 576478,
+      "source_bytes": 589824,
+      "saving_pct": 2.262708875868058,
+      "offered_modes": [
+        "raw+brotli8"
+      ],
+      "chosen_chunks": {
+        "raw+brotli8": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.011629099999481696,
+      "cpu_decode_seconds": 0.002836399999978312,
+      "chunk_blocks": 4096,
+      "name": "raw+brotli8"
+    },
+    {
+      "bytes": 570170,
+      "source_bytes": 589824,
+      "saving_pct": 3.332180447048616,
+      "offered_modes": [
+        "byteplanes+zstd3"
+      ],
+      "chosen_chunks": {
+        "byteplanes+zstd3": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.0011844999999084393,
+      "cpu_decode_seconds": 0.0013754000001426903,
+      "chunk_blocks": 4096,
+      "name": "byteplanes+zstd3"
+    },
+    {
+      "bytes": 569637,
+      "source_bytes": 589824,
+      "saving_pct": 3.42254638671875,
+      "offered_modes": [
+        "byteplanes+zstd15"
+      ],
+      "chosen_chunks": {
+        "byteplanes+zstd15": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.015392000000247208,
+      "cpu_decode_seconds": 0.001649599999836937,
+      "chunk_blocks": 4096,
+      "name": "byteplanes+zstd15"
+    },
+    {
+      "bytes": 566569,
+      "source_bytes": 589824,
+      "saving_pct": 3.942701551649308,
+      "offered_modes": [
+        "byteplanes+zlib9"
+      ],
+      "chosen_chunks": {
+        "byteplanes+zlib9": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.014443400000345719,
+      "cpu_decode_seconds": 0.002892200000133016,
+      "chunk_blocks": 4096,
+      "name": "byteplanes+zlib9"
+    },
+    {
+      "bytes": 567669,
+      "source_bytes": 589824,
+      "saving_pct": 3.756205240885413,
+      "offered_modes": [
+        "byteplanes+lzma6"
+      ],
+      "chosen_chunks": {
+        "byteplanes+lzma6": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.08714789999976347,
+      "cpu_decode_seconds": 0.02143259999957081,
+      "chunk_blocks": 4096,
+      "name": "byteplanes+lzma6"
+    },
+    {
+      "bytes": 585338,
+      "source_bytes": 589824,
+      "saving_pct": 0.760565863715279,
+      "offered_modes": [
+        "byteplanes+bz2"
+      ],
+      "chosen_chunks": {
+        "byteplanes+bz2": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.03162239999983285,
+      "cpu_decode_seconds": 0.019032100000003993,
+      "chunk_blocks": 4096,
+      "name": "byteplanes+bz2"
+    },
+    {
+      "bytes": 562163,
+      "source_bytes": 589824,
+      "saving_pct": 4.689704047309029,
+      "offered_modes": [
+        "byteplanes+brotli8"
+      ],
+      "chosen_chunks": {
+        "byteplanes+brotli8": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.010209399999439484,
+      "cpu_decode_seconds": 0.0031766000001880457,
+      "chunk_blocks": 4096,
+      "name": "byteplanes+brotli8"
+    },
+    {
+      "bytes": 589857,
+      "source_bytes": 589824,
+      "saving_pct": -0.005594889322924068,
+      "offered_modes": [
+        "field_planes+zstd3"
+      ],
+      "chosen_chunks": {
+        "raw_fallback": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.007722900000771915,
+      "cpu_decode_seconds": 0.00031010000020614825,
+      "chunk_blocks": 4096,
+      "name": "field_planes+zstd3"
+    },
+    {
+      "bytes": 589857,
+      "source_bytes": 589824,
+      "saving_pct": -0.005594889322924068,
+      "offered_modes": [
+        "field_planes+zstd15"
+      ],
+      "chosen_chunks": {
+        "raw_fallback": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.0705338000007032,
+      "cpu_decode_seconds": 0.0003979999992225203,
+      "chunk_blocks": 4096,
+      "name": "field_planes+zstd15"
+    },
+    {
+      "bytes": 589857,
+      "source_bytes": 589824,
+      "saving_pct": -0.005594889322924068,
+      "offered_modes": [
+        "field_planes+zlib9"
+      ],
+      "chosen_chunks": {
+        "raw_fallback": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.03887029999987135,
+      "cpu_decode_seconds": 0.000351300000147603,
+      "chunk_blocks": 4096,
+      "name": "field_planes+zlib9"
+    },
+    {
+      "bytes": 580905,
+      "source_bytes": 589824,
+      "saving_pct": 1.51214599609375,
+      "offered_modes": [
+        "field_planes+lzma6"
+      ],
+      "chosen_chunks": {
+        "field_planes+lzma6": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.1515468999996301,
+      "cpu_decode_seconds": 0.028764700000465382,
+      "chunk_blocks": 4096,
+      "name": "field_planes+lzma6"
+    },
+    {
+      "bytes": 589857,
+      "source_bytes": 589824,
+      "saving_pct": -0.005594889322924068,
+      "offered_modes": [
+        "field_planes+bz2"
+      ],
+      "chosen_chunks": {
+        "raw_fallback": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.051115199999912875,
+      "cpu_decode_seconds": 0.00033829999938461697,
+      "chunk_blocks": 4096,
+      "name": "field_planes+bz2"
+    },
+    {
+      "bytes": 589857,
+      "source_bytes": 589824,
+      "saving_pct": -0.005594889322924068,
+      "offered_modes": [
+        "field_planes+brotli8"
+      ],
+      "chosen_chunks": {
+        "raw_fallback": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.054949000000306114,
+      "cpu_decode_seconds": 0.0002843000002030749,
+      "chunk_blocks": 4096,
+      "name": "field_planes+brotli8"
+    },
+    {
+      "bytes": 589857,
+      "source_bytes": 589824,
+      "saving_pct": -0.005594889322924068,
+      "offered_modes": [
+        "centered_gray+zstd3"
+      ],
+      "chosen_chunks": {
+        "raw_fallback": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.007089700000506127,
+      "cpu_decode_seconds": 0.0002553000003899797,
+      "chunk_blocks": 4096,
+      "name": "centered_gray+zstd3"
+    },
+    {
+      "bytes": 589650,
+      "source_bytes": 589824,
+      "saving_pct": 0.029500325520837034,
+      "offered_modes": [
+        "centered_gray+zstd15"
+      ],
+      "chosen_chunks": {
+        "centered_gray+zstd15": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.013318200000867364,
+      "cpu_decode_seconds": 0.008589000000029046,
+      "chunk_blocks": 4096,
+      "name": "centered_gray+zstd15"
+    },
+    {
+      "bytes": 567683,
+      "source_bytes": 589824,
+      "saving_pct": 3.753831651475692,
+      "offered_modes": [
+        "centered_gray+zlib9"
+      ],
+      "chosen_chunks": {
+        "centered_gray+zlib9": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.022536200000104145,
+      "cpu_decode_seconds": 0.00894349999998667,
+      "chunk_blocks": 4096,
+      "name": "centered_gray+zlib9"
+    },
+    {
+      "bytes": 561581,
+      "source_bytes": 589824,
+      "saving_pct": 4.788377549913192,
+      "offered_modes": [
+        "centered_gray+lzma6"
+      ],
+      "chosen_chunks": {
+        "centered_gray+lzma6": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.08081080000010843,
+      "cpu_decode_seconds": 0.015537100000074133,
+      "chunk_blocks": 4096,
+      "name": "centered_gray+lzma6"
+    },
+    {
+      "bytes": 589613,
+      "source_bytes": 589824,
+      "saving_pct": 0.03577338324652901,
+      "offered_modes": [
+        "centered_gray+bz2"
+      ],
+      "chosen_chunks": {
+        "centered_gray+bz2": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.0374839999994947,
+      "cpu_decode_seconds": 0.025211699999999837,
+      "chunk_blocks": 4096,
+      "name": "centered_gray+bz2"
+    },
+    {
+      "bytes": 560569,
+      "source_bytes": 589824,
+      "saving_pct": 4.959954155815971,
+      "offered_modes": [
+        "centered_gray+brotli8"
+      ],
+      "chosen_chunks": {
+        "centered_gray+brotli8": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.014572299999599636,
+      "cpu_decode_seconds": 0.010308099999747355,
+      "chunk_blocks": 4096,
+      "name": "centered_gray+brotli8"
+    },
+    {
+      "bytes": 589857,
+      "source_bytes": 589824,
+      "saving_pct": -0.005594889322924068,
+      "offered_modes": [
+        "context_sorted+zstd3"
+      ],
+      "chosen_chunks": {
+        "raw_fallback": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.009121500000219385,
+      "cpu_decode_seconds": 0.00036780000027647475,
+      "chunk_blocks": 4096,
+      "name": "context_sorted+zstd3"
+    },
+    {
+      "bytes": 589857,
+      "source_bytes": 589824,
+      "saving_pct": -0.005594889322924068,
+      "offered_modes": [
+        "context_sorted+zstd15"
+      ],
+      "chosen_chunks": {
+        "raw_fallback": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.07277020000037737,
+      "cpu_decode_seconds": 0.0004129999997530831,
+      "chunk_blocks": 4096,
+      "name": "context_sorted+zstd15"
+    },
+    {
+      "bytes": 589857,
+      "source_bytes": 589824,
+      "saving_pct": -0.005594889322924068,
+      "offered_modes": [
+        "context_sorted+zlib9"
+      ],
+      "chosen_chunks": {
+        "raw_fallback": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.04212080000070273,
+      "cpu_decode_seconds": 0.00034950000008393545,
+      "chunk_blocks": 4096,
+      "name": "context_sorted+zlib9"
+    },
+    {
+      "bytes": 572993,
+      "source_bytes": 589824,
+      "saving_pct": 2.853563096788192,
+      "offered_modes": [
+        "context_sorted+lzma6"
+      ],
+      "chosen_chunks": {
+        "context_sorted+lzma6": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.15801479999936419,
+      "cpu_decode_seconds": 0.028112599999985832,
+      "chunk_blocks": 4096,
+      "name": "context_sorted+lzma6"
+    },
+    {
+      "bytes": 589391,
+      "source_bytes": 589824,
+      "saving_pct": 0.07341172960069198,
+      "offered_modes": [
+        "context_sorted+bz2"
+      ],
+      "chosen_chunks": {
+        "context_sorted+bz2": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.05229270000018005,
+      "cpu_decode_seconds": 0.029061999999612453,
+      "chunk_blocks": 4096,
+      "name": "context_sorted+bz2"
+    },
+    {
+      "bytes": 589857,
+      "source_bytes": 589824,
+      "saving_pct": -0.005594889322924068,
+      "offered_modes": [
+        "context_sorted+brotli8"
+      ],
+      "chosen_chunks": {
+        "raw_fallback": 1
+      },
+      "header_tables_offsets_bytes": 32,
+      "bit_exact": true,
+      "encode_seconds": 0.06194770000001881,
+      "cpu_decode_seconds": 0.00043759999971371144,
+      "chunk_blocks": 4096,
+      "name": "context_sorted+brotli8"
+    },
+    {
+      "bytes": 562252,
+      "source_bytes": 589824,
+      "saving_pct": 4.674614800347221,
+      "offered_modes": [
+        "rans_uniform"
+      ],
+      "chosen_chunks": {
+        "rans_uniform": 1
+      },
+      "header_tables_offsets_bytes": 69,
+      "bit_exact": true,
+      "encode_seconds": 0.014178499999616179,
+      "cpu_decode_seconds": 0.008660499999677995,
+      "chunk_blocks": 4096,
+      "name": "rans_uniform"
+    },
+    {
+      "bytes": 554845,
+      "source_bytes": 589824,
+      "saving_pct": 5.930413140190971,
+      "offered_modes": [
+        "rans_zero"
+      ],
+      "chosen_chunks": {
+        "rans_zero": 1
+      },
+      "header_tables_offsets_bytes": 1061,
+      "bit_exact": true,
+      "encode_seconds": 0.012655800000175077,
+      "cpu_decode_seconds": 0.009225099999639497,
+      "chunk_blocks": 4096,
+      "name": "rans_zero"
+    },
+    {
+      "bytes": 560760,
+      "source_bytes": 589824,
+      "saving_pct": 4.9275716145833375,
+      "offered_modes": [
+        "rans_zero_scale"
+      ],
+      "chosen_chunks": {
+        "rans_zero_scale": 1
+      },
+      "header_tables_offsets_bytes": 8229,
+      "bit_exact": true,
+      "encode_seconds": 0.015418500000123458,
+      "cpu_decode_seconds": 0.01229570000032254,
+      "chunk_blocks": 4096,
+      "name": "rans_zero_scale"
+    },
+    {
+      "bytes": 569695,
+      "source_bytes": 589824,
+      "saving_pct": 3.412712944878471,
+      "offered_modes": [
+        "rans_zero_previous"
+      ],
+      "chosen_chunks": {
+        "rans_zero_previous": 1
+      },
+      "header_tables_offsets_bytes": 16421,
+      "bit_exact": true,
+      "encode_seconds": 0.019663399999444664,
+      "cpu_decode_seconds": 0.016927100000430073,
+      "chunk_blocks": 4096,
+      "name": "rans_zero_previous"
+    }
+  ],
+  "full": [
+    {
+      "name": "blk.15.ffn_gate.weight",
+      "source_bytes": 33030144,
+      "variants": [
+        {
+          "bytes": 30981031,
+          "source_bytes": 33030144,
+          "saving_pct": 6.203766474648131,
+          "offered_modes": [
+            "centered_gray+brotli8",
+            "centered_gray+lzma6",
+            "byteplanes+brotli8",
+            "rans_zero"
+          ],
+          "chosen_chunks": {
+            "rans_zero": 56
+          },
+          "header_tables_offsets_bytes": 1501,
+          "bit_exact": true,
+          "encode_seconds": 5.73691239999971,
+          "cpu_decode_seconds": 0.4885874999999942,
+          "chunk_blocks": 4096,
+          "label": "adaptive",
+          "decode_seconds_samples": [
+            0.46840770000017073,
+            0.46979209999972227,
+            0.46561600000040926
+          ],
+          "cpu_decode_median_seconds": 0.46840770000017073
+        },
+        {
+          "bytes": 31879993,
+          "source_bytes": 33030144,
+          "saving_pct": 3.482125297425287,
+          "offered_modes": [
+            "byteplanes+zstd3"
+          ],
+          "chosen_chunks": {
+            "byteplanes+zstd3": 56
+          },
+          "header_tables_offsets_bytes": 472,
+          "bit_exact": true,
+          "encode_seconds": 0.06354229999942618,
+          "cpu_decode_seconds": 0.07213500000034401,
+          "chunk_blocks": 4096,
+          "label": "fast",
+          "decode_seconds_samples": [
+            0.0745044000004782,
+            0.07418159999997442,
+            0.0729404000003342
+          ],
+          "cpu_decode_median_seconds": 0.07418159999997442
+        },
+        {
+          "bytes": 30981031,
+          "source_bytes": 33030144,
+          "saving_pct": 6.203766474648131,
+          "offered_modes": [
+            "rans_zero"
+          ],
+          "chosen_chunks": {
+            "rans_zero": 56
+          },
+          "header_tables_offsets_bytes": 1501,
+          "bit_exact": true,
+          "encode_seconds": 0.66573470000003,
+          "cpu_decode_seconds": 0.4665625999996337,
+          "chunk_blocks": 4096,
+          "label": "best_rans",
+          "decode_seconds_samples": [
+            0.46010909999949945,
+            0.4767340999997032,
+            0.4740778000004866
+          ],
+          "cpu_decode_median_seconds": 0.4740778000004866
+        },
+        {
+          "bytes": 30924309,
+          "source_bytes": 33030144,
+          "saving_pct": 6.375494457426523,
+          "offered_modes": [
+            "rans_zero_scale"
+          ],
+          "chosen_chunks": {
+            "rans_zero_scale": 56
+          },
+          "header_tables_offsets_bytes": 8669,
+          "bit_exact": true,
+          "encode_seconds": 0.8164859999997134,
+          "cpu_decode_seconds": 0.6591280000002371,
+          "chunk_blocks": 4096,
+          "label": "rans_zero_scale",
+          "decode_seconds_samples": [
+            0.648346599999968,
+            0.6528766999999789,
+            0.6406284999993659
+          ],
+          "cpu_decode_median_seconds": 0.648346599999968
+        },
+        {
+          "bytes": 30987727,
+          "source_bytes": 33030144,
+          "saving_pct": 6.18349408346509,
+          "offered_modes": [
+            "rans_zero_previous"
+          ],
+          "chosen_chunks": {
+            "rans_zero_previous": 56
+          },
+          "header_tables_offsets_bytes": 16861,
+          "bit_exact": true,
+          "encode_seconds": 1.1307725999995455,
+          "cpu_decode_seconds": 0.8719381000000794,
+          "chunk_blocks": 4096,
+          "label": "rans_zero_previous",
+          "decode_seconds_samples": [
+            0.8612483999995675,
+            0.8529991999994309,
+            0.8544864999994388
+          ],
+          "cpu_decode_median_seconds": 0.8544864999994388
+        }
+      ]
+    },
+    {
+      "name": "blk.15.ffn_up.weight",
+      "source_bytes": 33030144,
+      "variants": [
+        {
+          "bytes": 30945305,
+          "source_bytes": 33030144,
+          "saving_pct": 6.31192827981616,
+          "offered_modes": [
+            "centered_gray+brotli8",
+            "centered_gray+lzma6",
+            "byteplanes+brotli8",
+            "rans_zero"
+          ],
+          "chosen_chunks": {
+            "rans_zero": 56
+          },
+          "header_tables_offsets_bytes": 1501,
+          "bit_exact": true,
+          "encode_seconds": 5.739415500000177,
+          "cpu_decode_seconds": 0.4773299999997107,
+          "chunk_blocks": 4096,
+          "label": "adaptive",
+          "decode_seconds_samples": [
+            0.4705055000003995,
+            0.48173359999964305,
+            0.4671643000001495
+          ],
+          "cpu_decode_median_seconds": 0.4705055000003995
+        },
+        {
+          "bytes": 31807521,
+          "source_bytes": 33030144,
+          "saving_pct": 3.7015369960239908,
+          "offered_modes": [
+            "byteplanes+zstd3"
+          ],
+          "chosen_chunks": {
+            "byteplanes+zstd3": 56
+          },
+          "header_tables_offsets_bytes": 472,
+          "bit_exact": true,
+          "encode_seconds": 0.06577610000022105,
+          "cpu_decode_seconds": 0.07358409999960713,
+          "chunk_blocks": 4096,
+          "label": "fast",
+          "decode_seconds_samples": [
+            0.0726275999995778,
+            0.07186209999963467,
+            0.07201349999922968
+          ],
+          "cpu_decode_median_seconds": 0.07201349999922968
+        },
+        {
+          "bytes": 30945305,
+          "source_bytes": 33030144,
+          "saving_pct": 6.31192827981616,
+          "offered_modes": [
+            "rans_zero"
+          ],
+          "chosen_chunks": {
+            "rans_zero": 56
+          },
+          "header_tables_offsets_bytes": 1501,
+          "bit_exact": true,
+          "encode_seconds": 0.6692504000002373,
+          "cpu_decode_seconds": 0.4630241000004389,
+          "chunk_blocks": 4096,
+          "label": "best_rans",
+          "decode_seconds_samples": [
+            0.4598078999997597,
+            0.4608057000004919,
+            0.46114980000038486
+          ],
+          "cpu_decode_median_seconds": 0.4608057000004919
+        },
+        {
+          "bytes": 30888600,
+          "source_bytes": 33030144,
+          "saving_pct": 6.483604794456843,
+          "offered_modes": [
+            "rans_zero_scale"
+          ],
+          "chosen_chunks": {
+            "rans_zero_scale": 56
+          },
+          "header_tables_offsets_bytes": 8669,
+          "bit_exact": true,
+          "encode_seconds": 0.8061397999999826,
+          "cpu_decode_seconds": 0.6595132000002195,
+          "chunk_blocks": 4096,
+          "label": "rans_zero_scale",
+          "decode_seconds_samples": [
+            0.6489960000008068,
+            0.66001949999918,
+            0.633941600000071
+          ],
+          "cpu_decode_median_seconds": 0.6489960000008068
+        },
+        {
+          "bytes": 30952254,
+          "source_bytes": 33030144,
+          "saving_pct": 6.290889921642484,
+          "offered_modes": [
+            "rans_zero_previous"
+          ],
+          "chosen_chunks": {
+            "rans_zero_previous": 56
+          },
+          "header_tables_offsets_bytes": 16861,
+          "bit_exact": true,
+          "encode_seconds": 1.01646989999972,
+          "cpu_decode_seconds": 0.8632668000000194,
+          "chunk_blocks": 4096,
+          "label": "rans_zero_previous",
+          "decode_seconds_samples": [
+            0.8584215000000768,
+            0.865787800000362,
+            0.8864188000006834
+          ],
+          "cpu_decode_median_seconds": 0.865787800000362
+        }
+      ]
+    },
+    {
+      "name": "blk.15.ffn_down.weight",
+      "source_bytes": 33030144,
+      "variants": [
+        {
+          "bytes": 30929058,
+          "source_bytes": 33030144,
+          "saving_pct": 6.361116681780132,
+          "offered_modes": [
+            "centered_gray+brotli8",
+            "centered_gray+lzma6",
+            "byteplanes+brotli8",
+            "rans_zero"
+          ],
+          "chosen_chunks": {
+            "rans_zero": 56
+          },
+          "header_tables_offsets_bytes": 1501,
+          "bit_exact": true,
+          "encode_seconds": 5.773187399999188,
+          "cpu_decode_seconds": 0.4657596000006379,
+          "chunk_blocks": 4096,
+          "label": "adaptive",
+          "decode_seconds_samples": [
+            0.45619820000047184,
+            0.4600767999991149,
+            0.4630278000004182
+          ],
+          "cpu_decode_median_seconds": 0.4600767999991149
+        },
+        {
+          "bytes": 31811459,
+          "source_bytes": 33030144,
+          "saving_pct": 3.689614553300158,
+          "offered_modes": [
+            "byteplanes+zstd3"
+          ],
+          "chosen_chunks": {
+            "byteplanes+zstd3": 56
+          },
+          "header_tables_offsets_bytes": 472,
+          "bit_exact": true,
+          "encode_seconds": 0.06955629999993107,
+          "cpu_decode_seconds": 0.07310510000024806,
+          "chunk_blocks": 4096,
+          "label": "fast",
+          "decode_seconds_samples": [
+            0.07452660000035394,
+            0.07341899999937596,
+            0.07316530000025523
+          ],
+          "cpu_decode_median_seconds": 0.07341899999937596
+        },
+        {
+          "bytes": 30929058,
+          "source_bytes": 33030144,
+          "saving_pct": 6.361116681780132,
+          "offered_modes": [
+            "rans_zero"
+          ],
+          "chosen_chunks": {
+            "rans_zero": 56
+          },
+          "header_tables_offsets_bytes": 1501,
+          "bit_exact": true,
+          "encode_seconds": 0.6795766000004733,
+          "cpu_decode_seconds": 0.462322999999742,
+          "chunk_blocks": 4096,
+          "label": "best_rans",
+          "decode_seconds_samples": [
+            0.47932589999982156,
+            0.46730180000031396,
+            0.46643500000027416
+          ],
+          "cpu_decode_median_seconds": 0.46730180000031396
+        },
+        {
+          "bytes": 30874095,
+          "source_bytes": 33030144,
+          "saving_pct": 6.527519226074219,
+          "offered_modes": [
+            "rans_zero_scale"
+          ],
+          "chosen_chunks": {
+            "rans_zero_scale": 56
+          },
+          "header_tables_offsets_bytes": 8669,
+          "bit_exact": true,
+          "encode_seconds": 0.8389673000001494,
+          "cpu_decode_seconds": 0.6704419000006965,
+          "chunk_blocks": 4096,
+          "label": "rans_zero_scale",
+          "decode_seconds_samples": [
+            0.6456705000000511,
+            0.6476390000007086,
+            0.6477829999994356
+          ],
+          "cpu_decode_median_seconds": 0.6476390000007086
+        },
+        {
+          "bytes": 30935524,
+          "source_bytes": 33030144,
+          "saving_pct": 6.341540624224951,
+          "offered_modes": [
+            "rans_zero_previous"
+          ],
+          "chosen_chunks": {
+            "rans_zero_previous": 56
+          },
+          "header_tables_offsets_bytes": 16861,
+          "bit_exact": true,
+          "encode_seconds": 1.028613200000109,
+          "cpu_decode_seconds": 0.8776086000007126,
+          "chunk_blocks": 4096,
+          "label": "rans_zero_previous",
+          "decode_seconds_samples": [
+            0.8617161000001943,
+            0.9059132000002137,
+            0.8771968000000925
+          ],
+          "cpu_decode_median_seconds": 0.8771968000000925
+        }
+      ]
+    }
+  ],
+  "entropy_diagnostics": [
+    {
+      "name": "blk.15.ffn_gate.weight",
+      "models": {
+        "rans_uniform": {
+          "contexts": 1,
+          "table_bytes": 32,
+          "empirical_cross_entropy_bpw": 3.8641676164110947,
+          "note": "Model-family diagnostic, not a universal compression lower bound.",
+          "heldout_bytes": 986617,
+          "heldout_source_bytes": 1032192,
+          "heldout_bit_exact": true
+        },
+        "rans_zero": {
+          "contexts": 32,
+          "table_bytes": 1024,
+          "empirical_cross_entropy_bpw": 3.8009077096101413,
+          "note": "Model-family diagnostic, not a universal compression lower bound.",
+          "heldout_bytes": 972980,
+          "heldout_source_bytes": 1032192,
+          "heldout_bit_exact": true
+        },
+        "rans_zero_scale": {
+          "contexts": 256,
+          "table_bytes": 8192,
+          "empirical_cross_entropy_bpw": 3.7922031012456463,
+          "note": "Model-family diagnostic, not a universal compression lower bound.",
+          "heldout_bytes": 978371,
+          "heldout_source_bytes": 1032192,
+          "heldout_bit_exact": true
+        },
+        "rans_zero_previous": {
+          "contexts": 512,
+          "table_bytes": 16384,
+          "empirical_cross_entropy_bpw": 3.7997269557277003,
+          "note": "Model-family diagnostic, not a universal compression lower bound.",
+          "heldout_bytes": 988505,
+          "heldout_source_bytes": 1032192,
+          "heldout_bit_exact": true
+        }
+      }
+    },
+    {
+      "name": "blk.15.ffn_up.weight",
+      "models": {
+        "rans_uniform": {
+          "contexts": 1,
+          "table_bytes": 32,
+          "empirical_cross_entropy_bpw": 3.861986117984689,
+          "note": "Model-family diagnostic, not a universal compression lower bound.",
+          "heldout_bytes": 984005,
+          "heldout_source_bytes": 1032192,
+          "heldout_bit_exact": true
+        },
+        "rans_zero": {
+          "contexts": 32,
+          "table_bytes": 1024,
+          "empirical_cross_entropy_bpw": 3.8005133931800836,
+          "note": "Model-family diagnostic, not a universal compression lower bound.",
+          "heldout_bytes": 970813,
+          "heldout_source_bytes": 1032192,
+          "heldout_bit_exact": true
+        },
+        "rans_zero_scale": {
+          "contexts": 256,
+          "table_bytes": 8192,
+          "empirical_cross_entropy_bpw": 3.7918119601616707,
+          "note": "Model-family diagnostic, not a universal compression lower bound.",
+          "heldout_bytes": 976093,
+          "heldout_source_bytes": 1032192,
+          "heldout_bit_exact": true
+        },
+        "rans_zero_previous": {
+          "contexts": 512,
+          "table_bytes": 16384,
+          "empirical_cross_entropy_bpw": 3.7993677374315102,
+          "note": "Model-family diagnostic, not a universal compression lower bound.",
+          "heldout_bytes": 986284,
+          "heldout_source_bytes": 1032192,
+          "heldout_bit_exact": true
+        }
+      }
+    },
+    {
+      "name": "blk.15.ffn_down.weight",
+      "models": {
+        "rans_uniform": {
+          "contexts": 1,
+          "table_bytes": 32,
+          "empirical_cross_entropy_bpw": 3.8622969861214465,
+          "note": "Model-family diagnostic, not a universal compression lower bound.",
+          "heldout_bytes": 984504,
+          "heldout_source_bytes": 1032192,
+          "heldout_bit_exact": true
+        },
+        "rans_zero": {
+          "contexts": 32,
+          "table_bytes": 1024,
+          "empirical_cross_entropy_bpw": 3.79685379200122,
+          "note": "Model-family diagnostic, not a universal compression lower bound.",
+          "heldout_bytes": 970559,
+          "heldout_source_bytes": 1032192,
+          "heldout_bit_exact": true
+        },
+        "rans_zero_scale": {
+          "contexts": 256,
+          "table_bytes": 8192,
+          "empirical_cross_entropy_bpw": 3.788389319240067,
+          "note": "Model-family diagnostic, not a universal compression lower bound.",
+          "heldout_bytes": 976006,
+          "heldout_source_bytes": 1032192,
+          "heldout_bit_exact": true
+        },
+        "rans_zero_previous": {
+          "contexts": 512,
+          "table_bytes": 16384,
+          "empirical_cross_entropy_bpw": 3.7956428222072427,
+          "note": "Model-family diagnostic, not a universal compression lower bound.",
+          "heldout_bytes": 986055,
+          "heldout_source_bytes": 1032192,
+          "heldout_bit_exact": true
+        }
+      }
+    }
+  ],
+  "full_candidates": [
+    "centered_gray+brotli8",
+    "centered_gray+lzma6",
+    "byteplanes+brotli8",
+    "rans_zero"
+  ],
+  "fast_candidate": "byteplanes+zstd3",
+  "source_total_bytes": 99090432,
+  "best_total_bytes": 92687004,
+  "extended_contexts_completed": true
+}

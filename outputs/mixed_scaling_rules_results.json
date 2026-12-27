@@ -1,0 +1,1768 @@
+{
+  "date": "2026-12-27",
+  "source": "Llama 3.1 8B Q4_K_M block 15; dequantized then rounded to FP16",
+  "source_fp16_bytes": 352321536,
+  "edge_checks": {
+    "roundtrip_cases": 20,
+    "forced_modes": {
+      "raw16": 40,
+      "constant": 8,
+      "key_base": 32,
+      "numeric_base": 25,
+      "linear_code": 24,
+      "quadratic_code": 25,
+      "adjacent_delta": 24,
+      "shared_template": 24,
+      "local_dictionary": 40,
+      "exponent_dictionary": 40,
+      "linear_numeric": 24,
+      "endpoint_grid": 40,
+      "fitted_affine_grid": 32
+    },
+    "passed": true
+  },
+  "sampling": "32 uniformly spaced full rows from each tensor for initial selection; final sizes use every weight.",
+  "screening": [
+    {
+      "block": 16,
+      "tensors": {
+        "ffn_gate": {
+          "bytes": 144574,
+          "bpw": 8.8240966796875,
+          "compression_ratio": 1.8132167609667023,
+          "n": 131072,
+          "shape": [
+            32,
+            4096
+          ],
+          "block": 16,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 40,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "endpoint_grid": 2962,
+            "fitted_affine_grid": 5228,
+            "local_dictionary": 2
+          },
+          "layout_tiles": {
+            "0": 512
+          },
+          "all_chunks_serialized_and_bit_exact": false,
+          "seconds": 0.07198770000832155
+        },
+        "ffn_up": {
+          "bytes": 144720,
+          "bpw": 8.8330078125,
+          "compression_ratio": 1.811387506909895,
+          "n": 131072,
+          "shape": [
+            32,
+            4096
+          ],
+          "block": 16,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 40,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "local_dictionary": 5,
+            "endpoint_grid": 2940,
+            "fitted_affine_grid": 5247
+          },
+          "layout_tiles": {
+            "0": 512
+          },
+          "all_chunks_serialized_and_bit_exact": false,
+          "seconds": 0.06979219999630004
+        },
+        "ffn_down": {
+          "bytes": 506526,
+          "bpw": 8.833112444196429,
+          "compression_ratio": 1.8113660503113365,
+          "n": 458752,
+          "shape": [
+            32,
+            14336
+          ],
+          "block": 16,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 80,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "endpoint_grid": 9975,
+            "fitted_affine_grid": 18690,
+            "local_dictionary": 7
+          },
+          "layout_tiles": {
+            "0": 1792
+          },
+          "all_chunks_serialized_and_bit_exact": false,
+          "seconds": 0.24149190000025555
+        }
+      },
+      "bytes": 795820
+    },
+    {
+      "block": 32,
+      "tensors": {
+        "ffn_gate": {
+          "bytes": 106260,
+          "bpw": 6.485595703125,
+          "compression_ratio": 2.467005458309806,
+          "n": 131072,
+          "shape": [
+            32,
+            4096
+          ],
+          "block": 32,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 40,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "endpoint_grid": 257,
+            "fitted_affine_grid": 3839
+          },
+          "layout_tiles": {
+            "0": 512
+          },
+          "all_chunks_serialized_and_bit_exact": false,
+          "seconds": 0.07779129999107681
+        },
+        "ffn_up": {
+          "bytes": 106288,
+          "bpw": 6.4873046875,
+          "compression_ratio": 2.4663555622459734,
+          "n": 131072,
+          "shape": [
+            32,
+            4096
+          ],
+          "block": 32,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 40,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "endpoint_grid": 276,
+            "fitted_affine_grid": 3820
+          },
+          "layout_tiles": {
+            "0": 512
+          },
+          "all_chunks_serialized_and_bit_exact": false,
+          "seconds": 0.08717399998567998
+        },
+        "ffn_down": {
+          "bytes": 371932,
+          "bpw": 6.485979352678571,
+          "compression_ratio": 2.466859533463106,
+          "n": 458752,
+          "shape": [
+            32,
+            14336
+          ],
+          "block": 32,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 80,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "endpoint_grid": 914,
+            "fitted_affine_grid": 13422
+          },
+          "layout_tiles": {
+            "0": 1792
+          },
+          "all_chunks_serialized_and_bit_exact": false,
+          "seconds": 0.3034077999764122
+        }
+      },
+      "bytes": 584480
+    },
+    {
+      "block": 64,
+      "tensors": {
+        "ffn_gate": {
+          "bytes": 192816,
+          "bpw": 11.7685546875,
+          "compression_ratio": 1.3595552236328936,
+          "n": 131072,
+          "shape": [
+            32,
+            4096
+          ],
+          "block": 64,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 40,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "local_dictionary": 2045,
+            "fitted_affine_grid": 3
+          },
+          "layout_tiles": {
+            "0": 512
+          },
+          "all_chunks_serialized_and_bit_exact": false,
+          "seconds": 0.11576119999517687
+        },
+        "ffn_up": {
+          "bytes": 192656,
+          "bpw": 11.7587890625,
+          "compression_ratio": 1.3606843285441408,
+          "n": 131072,
+          "shape": [
+            32,
+            4096
+          ],
+          "block": 64,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 40,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "local_dictionary": 2045,
+            "fitted_affine_grid": 3
+          },
+          "layout_tiles": {
+            "0": 512
+          },
+          "all_chunks_serialized_and_bit_exact": false,
+          "seconds": 0.11090569998486899
+        },
+        "ffn_down": {
+          "bytes": 675646,
+          "bpw": 11.782331194196429,
+          "compression_ratio": 1.3579655618474764,
+          "n": 458752,
+          "shape": [
+            32,
+            14336
+          ],
+          "block": 64,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 80,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "local_dictionary": 7153,
+            "fitted_affine_grid": 12,
+            "endpoint_grid": 3
+          },
+          "layout_tiles": {
+            "0": 1792
+          },
+          "all_chunks_serialized_and_bit_exact": false,
+          "seconds": 0.44887480000033975
+        }
+      },
+      "bytes": 1061118
+    },
+    {
+      "block": 128,
+      "tensors": {
+        "ffn_gate": {
+          "bytes": 206680,
+          "bpw": 12.61474609375,
+          "compression_ratio": 1.2683568802012772,
+          "n": 131072,
+          "shape": [
+            32,
+            4096
+          ],
+          "block": 128,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 40,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "local_dictionary": 1024
+          },
+          "layout_tiles": {
+            "0": 512
+          },
+          "all_chunks_serialized_and_bit_exact": false,
+          "seconds": 0.03170029999455437
+        },
+        "ffn_up": {
+          "bytes": 206638,
+          "bpw": 12.6121826171875,
+          "compression_ratio": 1.2686146788102866,
+          "n": 131072,
+          "shape": [
+            32,
+            4096
+          ],
+          "block": 128,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 40,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "local_dictionary": 1024
+          },
+          "layout_tiles": {
+            "0": 512
+          },
+          "all_chunks_serialized_and_bit_exact": false,
+          "seconds": 0.028045899991411716
+        },
+        "ffn_down": {
+          "bytes": 724474,
+          "bpw": 12.633823939732142,
+          "compression_ratio": 1.2664415838249543,
+          "n": 458752,
+          "shape": [
+            32,
+            14336
+          ],
+          "block": 128,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 80,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "local_dictionary": 3584
+          },
+          "layout_tiles": {
+            "0": 1792
+          },
+          "all_chunks_serialized_and_bit_exact": false,
+          "seconds": 0.10083989999839105
+        }
+      },
+      "bytes": 1137792
+    }
+  ],
+  "scaling": [
+    {
+      "metadata_bytes": 0,
+      "adjustments_to_avoid_loss": 0,
+      "changed_scale_channels": 0,
+      "sign_flipped_channels": 0,
+      "exponent_histogram": {
+        "0": 14336
+      },
+      "name": "identity",
+      "original_weight_bits_recovered_by_inverse": true,
+      "function_validation": {
+        "float32": {
+          "max_abs_output_error": 0.0,
+          "bit_identical": true,
+          "allclose": true
+        },
+        "float64": {
+          "max_abs_output_error": 0.0,
+          "bit_identical": true,
+          "allclose": true
+        }
+      },
+      "up": {
+        "bytes": 106288,
+        "bpw": 6.4873046875,
+        "compression_ratio": 2.4663555622459734,
+        "n": 131072,
+        "shape": [
+          32,
+          4096
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 40,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "endpoint_grid": 276,
+          "fitted_affine_grid": 3820
+        },
+        "layout_tiles": {
+          "0": 512
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.07509529998060316
+      },
+      "down": {
+        "bytes": 371932,
+        "bpw": 6.485979352678571,
+        "compression_ratio": 2.466859533463106,
+        "n": 458752,
+        "shape": [
+          32,
+          14336
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 80,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "endpoint_grid": 914,
+          "fitted_affine_grid": 13422
+        },
+        "layout_tiles": {
+          "0": 1792
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.24824439999065362
+      },
+      "estimated_full_up_down_bytes": 95224320.0
+    },
+    {
+      "metadata_bytes": 14352,
+      "adjustments_to_avoid_loss": 0,
+      "changed_scale_channels": 0,
+      "sign_flipped_channels": 0,
+      "exponent_histogram": {
+        "0": 14336
+      },
+      "name": "balance_rms",
+      "original_weight_bits_recovered_by_inverse": true,
+      "function_validation": {
+        "float32": {
+          "max_abs_output_error": 0.0,
+          "bit_identical": true,
+          "allclose": true
+        },
+        "float64": {
+          "max_abs_output_error": 0.0,
+          "bit_identical": true,
+          "allclose": true
+        }
+      },
+      "up": {
+        "bytes": 106288,
+        "bpw": 6.4873046875,
+        "compression_ratio": 2.4663555622459734,
+        "n": 131072,
+        "shape": [
+          32,
+          4096
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 40,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "endpoint_grid": 276,
+          "fitted_affine_grid": 3820
+        },
+        "layout_tiles": {
+          "0": 512
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.0704019000113476
+      },
+      "down": {
+        "bytes": 371932,
+        "bpw": 6.485979352678571,
+        "compression_ratio": 2.466859533463106,
+        "n": 458752,
+        "shape": [
+          32,
+          14336
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 80,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "endpoint_grid": 914,
+          "fitted_affine_grid": 13422
+        },
+        "layout_tiles": {
+          "0": 1792
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.25389480000012554
+      },
+      "estimated_full_up_down_bytes": 95238672.0
+    },
+    {
+      "metadata_bytes": 14352,
+      "adjustments_to_avoid_loss": 64,
+      "changed_scale_channels": 2,
+      "sign_flipped_channels": 0,
+      "exponent_histogram": {
+        "-1": 2,
+        "0": 14334
+      },
+      "name": "normalize_up_rms",
+      "original_weight_bits_recovered_by_inverse": true,
+      "function_validation": {
+        "float32": {
+          "max_abs_output_error": 0.0,
+          "bit_identical": true,
+          "allclose": true
+        },
+        "float64": {
+          "max_abs_output_error": 0.0,
+          "bit_identical": true,
+          "allclose": true
+        }
+      },
+      "up": {
+        "bytes": 106288,
+        "bpw": 6.4873046875,
+        "compression_ratio": 2.4663555622459734,
+        "n": 131072,
+        "shape": [
+          32,
+          4096
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 40,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "endpoint_grid": 276,
+          "fitted_affine_grid": 3820
+        },
+        "layout_tiles": {
+          "0": 512
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.08648229998652823
+      },
+      "down": {
+        "bytes": 373150,
+        "bpw": 6.507219587053571,
+        "compression_ratio": 2.4588074500870962,
+        "n": 458752,
+        "shape": [
+          32,
+          14336
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 80,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "local_dictionary": 53,
+          "endpoint_grid": 912,
+          "fitted_affine_grid": 13371
+        },
+        "layout_tiles": {
+          "0": 1792
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.29693509999196976
+      },
+      "estimated_full_up_down_bytes": 95394576.0
+    },
+    {
+      "metadata_bytes": 14352,
+      "adjustments_to_avoid_loss": 45,
+      "changed_scale_channels": 10,
+      "sign_flipped_channels": 0,
+      "exponent_histogram": {
+        "-1": 10,
+        "0": 14326
+      },
+      "name": "normalize_down_rms",
+      "original_weight_bits_recovered_by_inverse": true,
+      "function_validation": {
+        "float32": {
+          "max_abs_output_error": 0.0,
+          "bit_identical": true,
+          "allclose": true
+        },
+        "float64": {
+          "max_abs_output_error": 0.0,
+          "bit_identical": true,
+          "allclose": true
+        }
+      },
+      "up": {
+        "bytes": 106288,
+        "bpw": 6.4873046875,
+        "compression_ratio": 2.4663555622459734,
+        "n": 131072,
+        "shape": [
+          32,
+          4096
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 40,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "endpoint_grid": 276,
+          "fitted_affine_grid": 3820
+        },
+        "layout_tiles": {
+          "0": 512
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.07158769998932257
+      },
+      "down": {
+        "bytes": 378204,
+        "bpw": 6.595354352678571,
+        "compression_ratio": 2.4259500163932692,
+        "n": 458752,
+        "shape": [
+          32,
+          14336
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 80,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "local_dictionary": 300,
+          "endpoint_grid": 922,
+          "fitted_affine_grid": 13114
+        },
+        "layout_tiles": {
+          "0": 1792
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.25536330000613816
+      },
+      "estimated_full_up_down_bytes": 96041488.0
+    },
+    {
+      "metadata_bytes": 14352,
+      "adjustments_to_avoid_loss": 315,
+      "changed_scale_channels": 103,
+      "sign_flipped_channels": 0,
+      "exponent_histogram": {
+        "-2": 1,
+        "-1": 102,
+        "0": 14233
+      },
+      "name": "normalize_up_max",
+      "original_weight_bits_recovered_by_inverse": true,
+      "function_validation": {
+        "float32": {
+          "max_abs_output_error": 0.0,
+          "bit_identical": true,
+          "allclose": true
+        },
+        "float64": {
+          "max_abs_output_error": 0.0,
+          "bit_identical": true,
+          "allclose": true
+        }
+      },
+      "up": {
+        "bytes": 106288,
+        "bpw": 6.4873046875,
+        "compression_ratio": 2.4663555622459734,
+        "n": 131072,
+        "shape": [
+          32,
+          4096
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 40,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "endpoint_grid": 276,
+          "fitted_affine_grid": 3820
+        },
+        "layout_tiles": {
+          "0": 512
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.07462839997606352
+      },
+      "down": {
+        "bytes": 430112,
+        "bpw": 7.500558035714286,
+        "compression_ratio": 2.133174614984004,
+        "n": 458752,
+        "shape": [
+          32,
+          14336
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 80,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "local_dictionary": 2705,
+          "endpoint_grid": 904,
+          "fitted_affine_grid": 10724,
+          "numeric_base": 3
+        },
+        "layout_tiles": {
+          "0": 1792
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.25808699999470264
+      },
+      "estimated_full_up_down_bytes": 102685712.0
+    },
+    {
+      "metadata_bytes": 14352,
+      "adjustments_to_avoid_loss": 0,
+      "changed_scale_channels": 0,
+      "sign_flipped_channels": 7301,
+      "exponent_histogram": {
+        "0": 14336
+      },
+      "name": "balance_rms_sign",
+      "original_weight_bits_recovered_by_inverse": true,
+      "function_validation": {
+        "float32": {
+          "max_abs_output_error": 0.0,
+          "bit_identical": true,
+          "allclose": true
+        },
+        "float64": {
+          "max_abs_output_error": 0.0,
+          "bit_identical": true,
+          "allclose": true
+        }
+      },
+      "up": {
+        "bytes": 106288,
+        "bpw": 6.4873046875,
+        "compression_ratio": 2.4663555622459734,
+        "n": 131072,
+        "shape": [
+          32,
+          4096
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 40,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "endpoint_grid": 252,
+          "fitted_affine_grid": 3844
+        },
+        "layout_tiles": {
+          "0": 512
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.07826949999434873
+      },
+      "down": {
+        "bytes": 834044,
+        "bpw": 14.544573102678571,
+        "compression_ratio": 1.100066663149666,
+        "n": 458752,
+        "shape": [
+          32,
+          14336
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 80,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "key_base": 1947,
+          "numeric_base": 764,
+          "local_dictionary": 9139,
+          "endpoint_grid": 1456,
+          "exponent_dictionary": 984,
+          "fitted_affine_grid": 46
+        },
+        "layout_tiles": {
+          "0": 1792
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.25689620000775903
+      },
+      "estimated_full_up_down_bytes": 154389008.0
+    },
+    {
+      "name": "normalize_up_to_unit",
+      "metadata_bytes": 14352,
+      "adjustments_to_avoid_loss": 70966,
+      "changed_scale_channels": 117,
+      "sign_flipped_channels": 0,
+      "exponent_histogram": {
+        "0": 14219,
+        "1": 117
+      },
+      "original_weight_bits_recovered_by_inverse": true,
+      "function_validation": {
+        "float32": {
+          "max_abs_output_error": 0.0,
+          "bit_identical": true,
+          "allclose": true
+        },
+        "float64": {
+          "max_abs_output_error": 0.0,
+          "bit_identical": true,
+          "allclose": true
+        }
+      },
+      "up": {
+        "bytes": 106288,
+        "bpw": 6.4873046875,
+        "compression_ratio": 2.4663555622459734,
+        "n": 131072,
+        "shape": [
+          32,
+          4096
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 40,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "endpoint_grid": 276,
+          "fitted_affine_grid": 3820
+        },
+        "layout_tiles": {
+          "0": 512
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.09350160000030883
+      },
+      "down": {
+        "bytes": 437140,
+        "bpw": 7.623116629464286,
+        "compression_ratio": 2.09887907764103,
+        "n": 458752,
+        "shape": [
+          32,
+          14336
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 80,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "local_dictionary": 3128,
+          "endpoint_grid": 787,
+          "fitted_affine_grid": 10418,
+          "numeric_base": 3
+        },
+        "layout_tiles": {
+          "0": 1792
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.3513706999947317
+      },
+      "estimated_full_up_down_bytes": 103585296.0
+    }
+  ],
+  "full": [
+    {
+      "name": "identity",
+      "scale_metadata_bytes": 0,
+      "tensors": {
+        "ffn_gate": {
+          "bytes": 47601936,
+          "bpw": 6.485249110630581,
+          "compression_ratio": 2.4671373029870045,
+          "n": 58720256,
+          "shape": [
+            14336,
+            4096
+          ],
+          "block": 32,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 7192,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "endpoint_grid": 119746,
+            "fitted_affine_grid": 1714945,
+            "local_dictionary": 273,
+            "numeric_base": 44
+          },
+          "layout_tiles": {
+            "0": 229376
+          },
+          "all_chunks_serialized_and_bit_exact": true,
+          "seconds": 42.22298920000321
+        },
+        "ffn_up": {
+          "bytes": 47598938,
+          "bpw": 6.484840665544782,
+          "compression_ratio": 2.4672926946395317,
+          "n": 58720256,
+          "shape": [
+            14336,
+            4096
+          ],
+          "block": 32,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 7192,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "endpoint_grid": 120791,
+            "fitted_affine_grid": 1713953,
+            "local_dictionary": 202,
+            "numeric_base": 62
+          },
+          "layout_tiles": {
+            "0": 229376
+          },
+          "all_chunks_serialized_and_bit_exact": true,
+          "seconds": 38.92294530000072
+        },
+        "ffn_down": {
+          "bytes": 47596702,
+          "bpw": 6.484536034720285,
+          "compression_ratio": 2.4674086032263327,
+          "n": 58720256,
+          "shape": [
+            4096,
+            14336
+          ],
+          "block": 32,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 7192,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "local_dictionary": 594,
+            "endpoint_grid": 121643,
+            "fitted_affine_grid": 1712728,
+            "numeric_base": 43
+          },
+          "layout_tiles": {
+            "0": 229376
+          },
+          "all_chunks_serialized_and_bit_exact": true,
+          "seconds": 36.582005899981596
+        }
+      },
+      "bytes": 142797576,
+      "compression_ratio_to_fp16": 2.4672795286104856
+    },
+    {
+      "name": "balance_rms",
+      "scale_metadata_bytes": 14352,
+      "tensors": {
+        "ffn_gate": {
+          "bytes": 47601936,
+          "bpw": 6.485249110630581,
+          "compression_ratio": 2.4671373029870045,
+          "n": 58720256,
+          "shape": [
+            14336,
+            4096
+          ],
+          "block": 32,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 7192,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "endpoint_grid": 119746,
+            "fitted_affine_grid": 1714945,
+            "local_dictionary": 273,
+            "numeric_base": 44
+          },
+          "layout_tiles": {
+            "0": 229376
+          },
+          "all_chunks_serialized_and_bit_exact": true,
+          "seconds": 42.22298920000321
+        },
+        "ffn_up": {
+          "bytes": 47598938,
+          "bpw": 6.484840665544782,
+          "compression_ratio": 2.4672926946395317,
+          "n": 58720256,
+          "shape": [
+            14336,
+            4096
+          ],
+          "block": 32,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 7192,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "endpoint_grid": 120791,
+            "fitted_affine_grid": 1713953,
+            "local_dictionary": 202,
+            "numeric_base": 62
+          },
+          "layout_tiles": {
+            "0": 229376
+          },
+          "all_chunks_serialized_and_bit_exact": true,
+          "seconds": 35.52434650002397
+        },
+        "ffn_down": {
+          "bytes": 47596702,
+          "bpw": 6.484536034720285,
+          "compression_ratio": 2.4674086032263327,
+          "n": 58720256,
+          "shape": [
+            4096,
+            14336
+          ],
+          "block": 32,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 7192,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "local_dictionary": 594,
+            "endpoint_grid": 121643,
+            "fitted_affine_grid": 1712728,
+            "numeric_base": 43
+          },
+          "layout_tiles": {
+            "0": 229376
+          },
+          "all_chunks_serialized_and_bit_exact": true,
+          "seconds": 34.11177289998159
+        }
+      },
+      "bytes": 142811928,
+      "compression_ratio_to_fp16": 2.4670315773623614
+    }
+  ],
+  "status": "completed",
+  "chosen_blocks": {
+    "ffn_gate": 32,
+    "ffn_up": 32,
+    "ffn_down": 32
+  },
+  "alternative_grouping": [
+    {
+      "tensor": "ffn_gate",
+      "without_affine_grid": {
+        "bytes": 180886,
+        "bpw": 11.0404052734375,
+        "compression_ratio": 1.4492221620247006,
+        "n": 131072,
+        "shape": [
+          32,
+          4096
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 40,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "numeric_base": 2,
+          "local_dictionary": 4094
+        },
+        "layout_tiles": {
+          "0": 512
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.012767499982146546
+      },
+      "procedural_layouts": {
+        "bytes": 106772,
+        "bpw": 6.516845703125,
+        "compression_ratio": 2.4551755141797473,
+        "n": 131072,
+        "shape": [
+          32,
+          4096
+        ],
+        "block": 32,
+        "layouts": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 40,
+        "layout_map_bytes": 512,
+        "mode_groups": {
+          "endpoint_grid": 257,
+          "fitted_affine_grid": 3839
+        },
+        "layout_tiles": {
+          "0": 512
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.5103251000109594
+      },
+      "remote_templates": {
+        "bytes": 107284,
+        "bpw": 6.548095703125,
+        "compression_ratio": 2.443458484023713,
+        "n": 131072,
+        "shape": [
+          32,
+          4096
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 16,
+        "global_metadata_bytes": 1064,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "endpoint_grid": 257,
+          "fitted_affine_grid": 3839
+        },
+        "layout_tiles": {
+          "0": 512
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.08182809999561869
+      }
+    },
+    {
+      "tensor": "ffn_up",
+      "without_affine_grid": {
+        "bytes": 180744,
+        "bpw": 11.03173828125,
+        "compression_ratio": 1.4503607311999291,
+        "n": 131072,
+        "shape": [
+          32,
+          4096
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 40,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "numeric_base": 2,
+          "local_dictionary": 4094
+        },
+        "layout_tiles": {
+          "0": 512
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.012487800006056204
+      },
+      "procedural_layouts": {
+        "bytes": 106800,
+        "bpw": 6.5185546875,
+        "compression_ratio": 2.4545318352059926,
+        "n": 131072,
+        "shape": [
+          32,
+          4096
+        ],
+        "block": 32,
+        "layouts": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 40,
+        "layout_map_bytes": 512,
+        "mode_groups": {
+          "endpoint_grid": 276,
+          "fitted_affine_grid": 3820
+        },
+        "layout_tiles": {
+          "0": 512
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.4326452999957837
+      },
+      "remote_templates": {
+        "bytes": 107312,
+        "bpw": 6.5498046875,
+        "compression_ratio": 2.442820933353213,
+        "n": 131072,
+        "shape": [
+          32,
+          4096
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 16,
+        "global_metadata_bytes": 1064,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "endpoint_grid": 276,
+          "fitted_affine_grid": 3820
+        },
+        "layout_tiles": {
+          "0": 512
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.07982429998810403
+      }
+    },
+    {
+      "tensor": "ffn_down",
+      "without_affine_grid": {
+        "bytes": 633700,
+        "bpw": 11.050851004464286,
+        "compression_ratio": 1.4478522960391353,
+        "n": 458752,
+        "shape": [
+          32,
+          14336
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 80,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "numeric_base": 16,
+          "local_dictionary": 14320
+        },
+        "layout_tiles": {
+          "0": 1792
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.04775389999849722
+      },
+      "procedural_layouts": {
+        "bytes": 373724,
+        "bpw": 6.517229352678571,
+        "compression_ratio": 2.4550309854331003,
+        "n": 458752,
+        "shape": [
+          32,
+          14336
+        ],
+        "block": 32,
+        "layouts": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 80,
+        "layout_map_bytes": 1792,
+        "mode_groups": {
+          "endpoint_grid": 914,
+          "fitted_affine_grid": 13422
+        },
+        "layout_tiles": {
+          "0": 1792
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 1.5720227000128943
+      },
+      "remote_templates": {
+        "bytes": 372956,
+        "bpw": 6.503836495535714,
+        "compression_ratio": 2.460086444513562,
+        "n": 458752,
+        "shape": [
+          32,
+          14336
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 16,
+        "global_metadata_bytes": 1104,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "endpoint_grid": 914,
+          "fitted_affine_grid": 13422
+        },
+        "layout_tiles": {
+          "0": 1792
+        },
+        "all_chunks_serialized_and_bit_exact": false,
+        "seconds": 0.2839644999767188
+      }
+    }
+  ],
+  "full_scaling_candidates": [
+    "identity",
+    "balance_rms"
+  ],
+  "MiniLM_fp32_rounded_to_fp16_control": [
+    {
+      "tensor": "intermediate.dense.weight",
+      "original_bytes": 1179648,
+      "candidates": [
+        {
+          "bytes": 1209865,
+          "bpw": 16.40984429253472,
+          "compression_ratio": 0.9750244862030061,
+          "n": 589824,
+          "shape": [
+            1536,
+            384
+          ],
+          "block": 16,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 96,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "raw16": 30844,
+            "key_base": 4,
+            "numeric_base": 2022,
+            "endpoint_grid": 578,
+            "exponent_dictionary": 3416
+          },
+          "layout_tiles": {
+            "0": 2304
+          },
+          "all_chunks_serialized_and_bit_exact": false,
+          "seconds": 0.2741150999790989
+        },
+        {
+          "bytes": 1160404,
+          "bpw": 15.73898654513889,
+          "compression_ratio": 1.0165838794075166,
+          "n": 589824,
+          "shape": [
+            1536,
+            384
+          ],
+          "block": 32,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 96,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "key_base": 18079,
+            "numeric_base": 37,
+            "endpoint_grid": 197,
+            "exponent_dictionary": 119
+          },
+          "layout_tiles": {
+            "0": 2304
+          },
+          "all_chunks_serialized_and_bit_exact": false,
+          "seconds": 0.2877585999958683
+        },
+        {
+          "bytes": 1123293,
+          "bpw": 15.235636393229166,
+          "compression_ratio": 1.0501694571229412,
+          "n": 589824,
+          "shape": [
+            1536,
+            384
+          ],
+          "block": 64,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 96,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "key_base": 2643,
+            "exponent_dictionary": 6573
+          },
+          "layout_tiles": {
+            "0": 2304
+          },
+          "all_chunks_serialized_and_bit_exact": false,
+          "seconds": 0.3942410000017844
+        },
+        {
+          "bytes": 1107159,
+          "bpw": 15.016805013020834,
+          "compression_ratio": 1.0654729808455696,
+          "n": 589824,
+          "shape": [
+            1536,
+            384
+          ],
+          "block": 128,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 96,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "key_base": 3228,
+            "exponent_dictionary": 1380
+          },
+          "layout_tiles": {
+            "0": 2304
+          },
+          "all_chunks_serialized_and_bit_exact": false,
+          "seconds": 0.09579689998645335
+        }
+      ],
+      "best_validated": {
+        "bytes": 1107159,
+        "bpw": 15.016805013020834,
+        "compression_ratio": 1.0654729808455696,
+        "n": 589824,
+        "shape": [
+          1536,
+          384
+        ],
+        "block": 128,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 96,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "key_base": 3228,
+          "exponent_dictionary": 1380
+        },
+        "layout_tiles": {
+          "0": 2304
+        },
+        "all_chunks_serialized_and_bit_exact": true,
+        "seconds": 0.1576500999799464
+      },
+      "procedural_layouts": {
+        "bytes": 1102207,
+        "bpw": 14.949639214409721,
+        "compression_ratio": 1.0702599420979906,
+        "n": 589824,
+        "shape": [
+          1536,
+          384
+        ],
+        "block": 128,
+        "layouts": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 96,
+        "layout_map_bytes": 2304,
+        "mode_groups": {
+          "key_base": 2452,
+          "exponent_dictionary": 2156
+        },
+        "layout_tiles": {
+          "0": 1347,
+          "1": 433,
+          "2": 293,
+          "3": 231
+        },
+        "all_chunks_serialized_and_bit_exact": true,
+        "seconds": 0.6590106000076048
+      },
+      "zlib_full_tensor_bytes": 1091347
+    },
+    {
+      "tensor": "output.dense.weight",
+      "original_bytes": 1179648,
+      "candidates": [
+        {
+          "bytes": 1210972,
+          "bpw": 16.42485894097222,
+          "compression_ratio": 0.9741331756638469,
+          "n": 589824,
+          "shape": [
+            384,
+            1536
+          ],
+          "block": 16,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 96,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "raw16": 31795,
+            "numeric_base": 1797,
+            "endpoint_grid": 472,
+            "exponent_dictionary": 2798,
+            "key_base": 2
+          },
+          "layout_tiles": {
+            "0": 2304
+          },
+          "all_chunks_serialized_and_bit_exact": false,
+          "seconds": 0.2653101999894716
+        },
+        {
+          "bytes": 1160615,
+          "bpw": 15.74184841579861,
+          "compression_ratio": 1.0163990642891916,
+          "n": 589824,
+          "shape": [
+            384,
+            1536
+          ],
+          "block": 32,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 96,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "key_base": 18125,
+            "numeric_base": 15,
+            "endpoint_grid": 206,
+            "exponent_dictionary": 86
+          },
+          "layout_tiles": {
+            "0": 2304
+          },
+          "all_chunks_serialized_and_bit_exact": false,
+          "seconds": 0.2906758000026457
+        },
+        {
+          "bytes": 1123814,
+          "bpw": 15.24270290798611,
+          "compression_ratio": 1.0496825987218525,
+          "n": 589824,
+          "shape": [
+            384,
+            1536
+          ],
+          "block": 64,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 96,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "key_base": 3014,
+            "exponent_dictionary": 6202
+          },
+          "layout_tiles": {
+            "0": 2304
+          },
+          "all_chunks_serialized_and_bit_exact": false,
+          "seconds": 0.39000239997403696
+        },
+        {
+          "bytes": 1109303,
+          "bpw": 15.045884874131945,
+          "compression_ratio": 1.0634136931027862,
+          "n": 589824,
+          "shape": [
+            384,
+            1536
+          ],
+          "block": 128,
+          "layouts": [
+            0
+          ],
+          "template_count": 0,
+          "global_metadata_bytes": 96,
+          "layout_map_bytes": 0,
+          "mode_groups": {
+            "key_base": 3461,
+            "exponent_dictionary": 1147
+          },
+          "layout_tiles": {
+            "0": 2304
+          },
+          "all_chunks_serialized_and_bit_exact": false,
+          "seconds": 0.09764029999496415
+        }
+      ],
+      "best_validated": {
+        "bytes": 1109303,
+        "bpw": 15.045884874131945,
+        "compression_ratio": 1.0634136931027862,
+        "n": 589824,
+        "shape": [
+          384,
+          1536
+        ],
+        "block": 128,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 96,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "key_base": 3461,
+          "exponent_dictionary": 1147
+        },
+        "layout_tiles": {
+          "0": 2304
+        },
+        "all_chunks_serialized_and_bit_exact": true,
+        "seconds": 0.15392979999887757
+      },
+      "procedural_layouts": {
+        "bytes": 1104469,
+        "bpw": 14.98031955295139,
+        "compression_ratio": 1.0680680037194343,
+        "n": 589824,
+        "shape": [
+          384,
+          1536
+        ],
+        "block": 128,
+        "layouts": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 96,
+        "layout_map_bytes": 2304,
+        "mode_groups": {
+          "key_base": 2697,
+          "exponent_dictionary": 1911
+        },
+        "layout_tiles": {
+          "0": 1379,
+          "1": 409,
+          "2": 286,
+          "3": 230
+        },
+        "all_chunks_serialized_and_bit_exact": true,
+        "seconds": 0.6517426000209525
+      },
+      "zlib_full_tensor_bytes": 1090917
+    }
+  ],
+  "native_tensors": [
+    {
+      "name": "blk.15.ffn_down.weight",
+      "type": "Q4_K",
+      "bytes": 33030144
+    },
+    {
+      "name": "blk.15.ffn_gate.weight",
+      "type": "Q4_K",
+      "bytes": 33030144
+    },
+    {
+      "name": "blk.15.ffn_up.weight",
+      "type": "Q4_K",
+      "bytes": 33030144
+    }
+  ],
+  "extension_status": "running",
+  "scale_metadata_serialization": [
+    {
+      "name": "balance_rms",
+      "bytes": 14352,
+      "inverse_weights_bit_exact": true
+    },
+    {
+      "name": "normalize_up_rms",
+      "bytes": 14352,
+      "inverse_weights_bit_exact": true
+    },
+    {
+      "name": "normalize_down_rms",
+      "bytes": 14352,
+      "inverse_weights_bit_exact": true
+    },
+    {
+      "name": "normalize_up_max",
+      "bytes": 14352,
+      "inverse_weights_bit_exact": true
+    },
+    {
+      "name": "balance_rms_sign",
+      "bytes": 14352,
+      "inverse_weights_bit_exact": true
+    },
+    {
+      "name": "normalize_up_to_unit",
+      "bytes": 14352,
+      "inverse_weights_bit_exact": true
+    }
+  ]
+}

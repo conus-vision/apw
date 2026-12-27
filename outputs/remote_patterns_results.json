@@ -1,0 +1,761 @@
+{
+  "status": "completed",
+  "source": "Llama 3.1 8B Q4_K_M block 15; dequantized then rounded to FP16",
+  "baseline_full": {
+    "name": "identity",
+    "scale_metadata_bytes": 0,
+    "tensors": {
+      "ffn_gate": {
+        "bytes": 47601936,
+        "bpw": 6.485249110630581,
+        "compression_ratio": 2.4671373029870045,
+        "n": 58720256,
+        "shape": [
+          14336,
+          4096
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 7192,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "endpoint_grid": 119746,
+          "fitted_affine_grid": 1714945,
+          "local_dictionary": 273,
+          "numeric_base": 44
+        },
+        "layout_tiles": {
+          "0": 229376
+        },
+        "all_chunks_serialized_and_bit_exact": true,
+        "seconds": 42.22298920000321
+      },
+      "ffn_up": {
+        "bytes": 47598938,
+        "bpw": 6.484840665544782,
+        "compression_ratio": 2.4672926946395317,
+        "n": 58720256,
+        "shape": [
+          14336,
+          4096
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 7192,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "endpoint_grid": 120791,
+          "fitted_affine_grid": 1713953,
+          "local_dictionary": 202,
+          "numeric_base": 62
+        },
+        "layout_tiles": {
+          "0": 229376
+        },
+        "all_chunks_serialized_and_bit_exact": true,
+        "seconds": 38.92294530000072
+      },
+      "ffn_down": {
+        "bytes": 47596702,
+        "bpw": 6.484536034720285,
+        "compression_ratio": 2.4674086032263327,
+        "n": 58720256,
+        "shape": [
+          4096,
+          14336
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 7192,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "local_dictionary": 594,
+          "endpoint_grid": 121643,
+          "fitted_affine_grid": 1712728,
+          "numeric_base": 43
+        },
+        "layout_tiles": {
+          "0": 229376
+        },
+        "all_chunks_serialized_and_bit_exact": true,
+        "seconds": 36.582005899981596
+      }
+    },
+    "bytes": 142797576,
+    "compression_ratio_to_fp16": 2.4672795286104856
+  },
+  "environment": "Windows workspace access restored with valid C:\\workspace path; no privileged changes required.",
+  "remote_tensors": {
+    "ffn_gate": {
+      "shape": [
+        14336,
+        4096
+      ],
+      "weights": 58720256,
+      "fp16_bytes": 117440512,
+      "bytes": 40156111,
+      "baseline_mixed_bytes": 47601936,
+      "baseline_chunk_zlib_bytes": 42388436,
+      "coefficient_stream": {
+        "pairs": 1714945,
+        "unique_pairs": 1701827,
+        "repeated_occurrences": 13118,
+        "unique_intercepts": 1396706,
+        "unique_slopes": 998239,
+        "raw_bytes": 13719560,
+        "candidates": [
+          {
+            "name": "raw",
+            "bytes": 13719561,
+            "bit_exact": true
+          },
+          {
+            "name": "zlib_pairs",
+            "bytes": 12042448,
+            "bit_exact": true
+          },
+          {
+            "name": "zlib_byteplanes",
+            "bytes": 10037752,
+            "bit_exact": true
+          },
+          {
+            "name": "zlib_xor_byteplanes",
+            "bytes": 10425171,
+            "bit_exact": true
+          },
+          {
+            "name": "repeated_pairs_min_2",
+            "bytes": 13874252,
+            "bit_exact": true
+          },
+          {
+            "name": "repeated_pairs_min_3",
+            "bytes": 13929288,
+            "bit_exact": true
+          },
+          {
+            "name": "repeated_pairs_min_4",
+            "bytes": 13933516,
+            "bit_exact": true
+          },
+          {
+            "name": "separate_field_dictionaries",
+            "bytes": 18368895,
+            "bit_exact": true
+          },
+          {
+            "name": "field_dictionaries_then_zlib",
+            "bytes": 12249451,
+            "bit_exact": true
+          }
+        ],
+        "chosen": "zlib_byteplanes",
+        "chosen_bytes": 10037752
+      },
+      "chunk_bytes": 30111153,
+      "header_and_offsets_bytes": 7206,
+      "bit_exact_full_tensor": true,
+      "cpu_decode_seconds_single_run": 1.4646980000002259,
+      "total_seconds": 44.8560514000003
+    },
+    "ffn_up": {
+      "shape": [
+        14336,
+        4096
+      ],
+      "weights": 58720256,
+      "fp16_bytes": 117440512,
+      "bytes": 39980485,
+      "baseline_mixed_bytes": 47598938,
+      "baseline_chunk_zlib_bytes": 42293461,
+      "coefficient_stream": {
+        "pairs": 1713953,
+        "unique_pairs": 1692881,
+        "repeated_occurrences": 21072,
+        "unique_intercepts": 1338299,
+        "unique_slopes": 895862,
+        "raw_bytes": 13711624,
+        "candidates": [
+          {
+            "name": "raw",
+            "bytes": 13711625,
+            "bit_exact": true
+          },
+          {
+            "name": "zlib_pairs",
+            "bytes": 11966760,
+            "bit_exact": true
+          },
+          {
+            "name": "zlib_byteplanes",
+            "bytes": 9868146,
+            "bit_exact": true
+          },
+          {
+            "name": "zlib_xor_byteplanes",
+            "bytes": 10375026,
+            "bit_exact": true
+          },
+          {
+            "name": "repeated_pairs_min_2",
+            "bytes": 13834214,
+            "bit_exact": true
+          },
+          {
+            "name": "repeated_pairs_min_3",
+            "bytes": 13912738,
+            "bit_exact": true
+          },
+          {
+            "name": "repeated_pairs_min_4",
+            "bytes": 13923505,
+            "bit_exact": true
+          },
+          {
+            "name": "separate_field_dictionaries",
+            "bytes": 17720675,
+            "bit_exact": true
+          },
+          {
+            "name": "field_dictionaries_then_zlib",
+            "bytes": 11972022,
+            "bit_exact": true
+          }
+        ],
+        "chosen": "zlib_byteplanes",
+        "chosen_bytes": 9868146
+      },
+      "chunk_bytes": 30105133,
+      "header_and_offsets_bytes": 7206,
+      "bit_exact_full_tensor": true,
+      "cpu_decode_seconds_single_run": 1.5153571000000738,
+      "total_seconds": 41.351248399999804
+    },
+    "ffn_down": {
+      "shape": [
+        4096,
+        14336
+      ],
+      "weights": 58720256,
+      "fp16_bytes": 117440512,
+      "bytes": 39989998,
+      "baseline_mixed_bytes": 47596702,
+      "baseline_chunk_zlib_bytes": 42291464,
+      "coefficient_stream": {
+        "pairs": 1712728,
+        "unique_pairs": 1690485,
+        "repeated_occurrences": 22243,
+        "unique_intercepts": 1335967,
+        "unique_slopes": 892312,
+        "raw_bytes": 13701824,
+        "candidates": [
+          {
+            "name": "raw",
+            "bytes": 13701825,
+            "bit_exact": true
+          },
+          {
+            "name": "zlib_pairs",
+            "bytes": 11955879,
+            "bit_exact": true
+          },
+          {
+            "name": "zlib_byteplanes",
+            "bytes": 9868548,
+            "bit_exact": true
+          },
+          {
+            "name": "zlib_xor_byteplanes",
+            "bytes": 10374341,
+            "bit_exact": true
+          },
+          {
+            "name": "repeated_pairs_min_2",
+            "bytes": 13818973,
+            "bit_exact": true
+          },
+          {
+            "name": "repeated_pairs_min_3",
+            "bytes": 13901280,
+            "bit_exact": true
+          },
+          {
+            "name": "repeated_pairs_min_4",
+            "bytes": 13913358,
+            "bit_exact": true
+          },
+          {
+            "name": "separate_field_dictionaries",
+            "bytes": 17690868,
+            "bit_exact": true
+          },
+          {
+            "name": "field_dictionaries_then_zlib",
+            "bytes": 11968699,
+            "bit_exact": true
+          }
+        ],
+        "chosen": "zlib_byteplanes",
+        "chosen_bytes": 9868548
+      },
+      "chunk_bytes": 30114244,
+      "header_and_offsets_bytes": 7206,
+      "bit_exact_full_tensor": true,
+      "cpu_decode_seconds_single_run": 1.6027798000000075,
+      "total_seconds": 41.884752800000115
+    }
+  },
+  "controls": [
+    {
+      "name": "llama_down_sample",
+      "remote_affine_templates": {
+        "sample_blocks": 2048,
+        "training_blocks": 256,
+        "block_size": 32,
+        "disjoint_training_and_test": true,
+        "candidates": [
+          {
+            "templates": 16,
+            "template_bytes": 1024,
+            "candidate_stream_bytes": 151268,
+            "raw_test_bytes": 131072,
+            "baseline_local_payload_bytes": 53140,
+            "blocks_improved_before_dictionary_cost": 0,
+            "gross_saving_before_dictionary_cost": 0,
+            "median_residual_bits": 16.0,
+            "bit_exact": true
+          },
+          {
+            "templates": 64,
+            "template_bytes": 4096,
+            "candidate_stream_bytes": 154232,
+            "raw_test_bytes": 131072,
+            "baseline_local_payload_bytes": 53140,
+            "blocks_improved_before_dictionary_cost": 0,
+            "gross_saving_before_dictionary_cost": 0,
+            "median_residual_bits": 16.0,
+            "bit_exact": true
+          },
+          {
+            "templates": 256,
+            "template_bytes": 16384,
+            "candidate_stream_bytes": 166348,
+            "raw_test_bytes": 131072,
+            "baseline_local_payload_bytes": 53140,
+            "blocks_improved_before_dictionary_cost": 0,
+            "gross_saving_before_dictionary_cost": 0,
+            "median_residual_bits": 16.0,
+            "bit_exact": true
+          }
+        ]
+      },
+      "low_rank": {
+        "tile": 64,
+        "tile_count": 64,
+        "sample_raw_bytes": 524288,
+        "matched_zlib_baseline_bytes": 441447,
+        "ranks": [
+          {
+            "rank": 1,
+            "bytes": 530221,
+            "factor_bytes": 16384,
+            "residual_plus_headers_bytes": 513837,
+            "bit_exact": true
+          },
+          {
+            "rank": 2,
+            "bytes": 541701,
+            "factor_bytes": 32768,
+            "residual_plus_headers_bytes": 508933,
+            "bit_exact": true
+          },
+          {
+            "rank": 4,
+            "bytes": 568288,
+            "factor_bytes": 65536,
+            "residual_plus_headers_bytes": 502752,
+            "bit_exact": true
+          },
+          {
+            "rank": 8,
+            "bytes": 627907,
+            "factor_bytes": 131072,
+            "residual_plus_headers_bytes": 496835,
+            "bit_exact": true
+          },
+          {
+            "rank": 16,
+            "bytes": 749579,
+            "factor_bytes": 262144,
+            "residual_plus_headers_bytes": 487435,
+            "bit_exact": true
+          }
+        ]
+      },
+      "generic_codecs": [
+        {
+          "mode": "raw_zlib",
+          "bytes": 1535932,
+          "original_bytes": 1835008,
+          "ratio": 1.1947195578970944,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.005764700000327139,
+          "chunk_values": 65536
+        },
+        {
+          "mode": "byte_shuffle_zlib",
+          "bytes": 1563654,
+          "original_bytes": 1835008,
+          "ratio": 1.1735383914855844,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.006771300000309566,
+          "chunk_values": 65536
+        },
+        {
+          "mode": "bitplane_zlib",
+          "bytes": 1707128,
+          "original_bytes": 1835008,
+          "ratio": 1.074909438542394,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.020043600000008155,
+          "chunk_values": 65536
+        },
+        {
+          "mode": "exponent_zlib",
+          "bytes": 1614227,
+          "original_bytes": 1835008,
+          "ratio": 1.1367719657768083,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.02372879999984434,
+          "chunk_values": 65536
+        }
+      ]
+    },
+    {
+      "name": "minilm_intermediate.dense.weight",
+      "remote_affine_templates": {
+        "sample_blocks": 2048,
+        "training_blocks": 256,
+        "block_size": 32,
+        "disjoint_training_and_test": true,
+        "candidates": [
+          {
+            "templates": 16,
+            "template_bytes": 1024,
+            "candidate_stream_bytes": 154640,
+            "raw_test_bytes": 131072,
+            "baseline_local_payload_bytes": 128908,
+            "blocks_improved_before_dictionary_cost": 0,
+            "gross_saving_before_dictionary_cost": 0,
+            "median_residual_bits": 16.0,
+            "bit_exact": true
+          },
+          {
+            "templates": 64,
+            "template_bytes": 4096,
+            "candidate_stream_bytes": 157712,
+            "raw_test_bytes": 131072,
+            "baseline_local_payload_bytes": 128908,
+            "blocks_improved_before_dictionary_cost": 0,
+            "gross_saving_before_dictionary_cost": 0,
+            "median_residual_bits": 16.0,
+            "bit_exact": true
+          },
+          {
+            "templates": 256,
+            "template_bytes": 16384,
+            "candidate_stream_bytes": 170000,
+            "raw_test_bytes": 131072,
+            "baseline_local_payload_bytes": 128908,
+            "blocks_improved_before_dictionary_cost": 0,
+            "gross_saving_before_dictionary_cost": 0,
+            "median_residual_bits": 16.0,
+            "bit_exact": true
+          }
+        ]
+      },
+      "low_rank": {
+        "tile": 64,
+        "tile_count": 64,
+        "sample_raw_bytes": 524288,
+        "matched_zlib_baseline_bytes": 487865,
+        "ranks": [
+          {
+            "rank": 1,
+            "bytes": 524368,
+            "factor_bytes": 16384,
+            "residual_plus_headers_bytes": 507984,
+            "bit_exact": true
+          },
+          {
+            "rank": 2,
+            "bytes": 536913,
+            "factor_bytes": 32768,
+            "residual_plus_headers_bytes": 504145,
+            "bit_exact": true
+          },
+          {
+            "rank": 4,
+            "bytes": 565423,
+            "factor_bytes": 65536,
+            "residual_plus_headers_bytes": 499887,
+            "bit_exact": true
+          },
+          {
+            "rank": 8,
+            "bytes": 625793,
+            "factor_bytes": 131072,
+            "residual_plus_headers_bytes": 494721,
+            "bit_exact": true
+          },
+          {
+            "rank": 16,
+            "bytes": 747871,
+            "factor_bytes": 262144,
+            "residual_plus_headers_bytes": 485727,
+            "bit_exact": true
+          }
+        ]
+      },
+      "generic_codecs": [
+        {
+          "mode": "raw_zlib",
+          "bytes": 1091426,
+          "original_bytes": 1179648,
+          "ratio": 1.0808318658342388,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.0032907999998315063,
+          "chunk_values": 65536
+        },
+        {
+          "mode": "byte_shuffle_zlib",
+          "bytes": 1015111,
+          "original_bytes": 1179648,
+          "ratio": 1.1620876928729962,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.003106999999999971,
+          "chunk_values": 65536
+        },
+        {
+          "mode": "bitplane_zlib",
+          "bytes": 1066045,
+          "original_bytes": 1179648,
+          "ratio": 1.1065649198673602,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.011910600000192062,
+          "chunk_values": 65536
+        },
+        {
+          "mode": "exponent_zlib",
+          "bytes": 1047322,
+          "original_bytes": 1179648,
+          "ratio": 1.1263470069376944,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.015304699999887816,
+          "chunk_values": 65536
+        }
+      ]
+    },
+    {
+      "name": "minilm_output.dense.weight",
+      "remote_affine_templates": {
+        "sample_blocks": 2048,
+        "training_blocks": 256,
+        "block_size": 32,
+        "disjoint_training_and_test": true,
+        "candidates": [
+          {
+            "templates": 16,
+            "template_bytes": 1024,
+            "candidate_stream_bytes": 154640,
+            "raw_test_bytes": 131072,
+            "baseline_local_payload_bytes": 128947,
+            "blocks_improved_before_dictionary_cost": 0,
+            "gross_saving_before_dictionary_cost": 0,
+            "median_residual_bits": 16.0,
+            "bit_exact": true
+          },
+          {
+            "templates": 64,
+            "template_bytes": 4096,
+            "candidate_stream_bytes": 157712,
+            "raw_test_bytes": 131072,
+            "baseline_local_payload_bytes": 128947,
+            "blocks_improved_before_dictionary_cost": 0,
+            "gross_saving_before_dictionary_cost": 0,
+            "median_residual_bits": 16.0,
+            "bit_exact": true
+          },
+          {
+            "templates": 256,
+            "template_bytes": 16384,
+            "candidate_stream_bytes": 170000,
+            "raw_test_bytes": 131072,
+            "baseline_local_payload_bytes": 128947,
+            "blocks_improved_before_dictionary_cost": 0,
+            "gross_saving_before_dictionary_cost": 0,
+            "median_residual_bits": 16.0,
+            "bit_exact": true
+          }
+        ]
+      },
+      "low_rank": {
+        "tile": 64,
+        "tile_count": 64,
+        "sample_raw_bytes": 524288,
+        "matched_zlib_baseline_bytes": 487536,
+        "ranks": [
+          {
+            "rank": 1,
+            "bytes": 524712,
+            "factor_bytes": 16384,
+            "residual_plus_headers_bytes": 508328,
+            "bit_exact": true
+          },
+          {
+            "rank": 2,
+            "bytes": 537451,
+            "factor_bytes": 32768,
+            "residual_plus_headers_bytes": 504683,
+            "bit_exact": true
+          },
+          {
+            "rank": 4,
+            "bytes": 565217,
+            "factor_bytes": 65536,
+            "residual_plus_headers_bytes": 499681,
+            "bit_exact": true
+          },
+          {
+            "rank": 8,
+            "bytes": 626163,
+            "factor_bytes": 131072,
+            "residual_plus_headers_bytes": 495091,
+            "bit_exact": true
+          },
+          {
+            "rank": 16,
+            "bytes": 748568,
+            "factor_bytes": 262144,
+            "residual_plus_headers_bytes": 486424,
+            "bit_exact": true
+          }
+        ]
+      },
+      "generic_codecs": [
+        {
+          "mode": "raw_zlib",
+          "bytes": 1090989,
+          "original_bytes": 1179648,
+          "ratio": 1.0812647973535938,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.003098200000295037,
+          "chunk_values": 65536
+        },
+        {
+          "mode": "byte_shuffle_zlib",
+          "bytes": 1014503,
+          "original_bytes": 1179648,
+          "ratio": 1.1627841415944555,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.004638899999918067,
+          "chunk_values": 65536
+        },
+        {
+          "mode": "bitplane_zlib",
+          "bytes": 1075165,
+          "original_bytes": 1179648,
+          "ratio": 1.0971785725911838,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.012182999999822641,
+          "chunk_values": 65536
+        },
+        {
+          "mode": "exponent_zlib",
+          "bytes": 1046936,
+          "original_bytes": 1179648,
+          "ratio": 1.1267622853737,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.01642379999975674,
+          "chunk_values": 65536
+        }
+      ]
+    }
+  ],
+  "nontrivial_scale_full": {
+    "name": "normalize_up_rms",
+    "scale_metadata_bytes": 14352,
+    "gate_bytes": 47601936,
+    "tensors": {
+      "ffn_up": {
+        "bytes": 47598938,
+        "bpw": 6.484840665544782,
+        "compression_ratio": 2.4672926946395317,
+        "n": 58720256,
+        "shape": [
+          14336,
+          4096
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 7192,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "endpoint_grid": 120791,
+          "fitted_affine_grid": 1713953,
+          "local_dictionary": 202,
+          "numeric_base": 62
+        },
+        "layout_tiles": {
+          "0": 229376
+        },
+        "all_chunks_serialized_and_bit_exact": true,
+        "seconds": 42.31490789999998
+      },
+      "ffn_down": {
+        "bytes": 47754156,
+        "bpw": 6.505987439836774,
+        "compression_ratio": 2.459273115412196,
+        "n": 58720256,
+        "shape": [
+          4096,
+          14336
+        ],
+        "block": 32,
+        "layouts": [
+          0
+        ],
+        "template_count": 0,
+        "global_metadata_bytes": 7192,
+        "layout_map_bytes": 0,
+        "mode_groups": {
+          "local_dictionary": 8179,
+          "endpoint_grid": 121485,
+          "fitted_affine_grid": 1705295,
+          "numeric_base": 49
+        },
+        "layout_tiles": {
+          "0": 229376
+        },
+        "all_chunks_serialized_and_bit_exact": true,
+        "seconds": 38.464201799999955
+      }
+    },
+    "bytes": 142969382
+  },
+  "total_remote_bytes": 120126594,
+  "total_baseline_chunk_zlib_bytes": 126973361
+}

@@ -1,0 +1,94 @@
+{
+  "status": "completed",
+  "profiles": {
+    "raw_zstd3": {
+      "base_bytes": 3568383883,
+      "patch_bytes": 18309412,
+      "two_adapter_bytes": 47208352,
+      "total_bytes": 3633901647,
+      "saving_pct": 26.151301900887837
+    },
+    "planes_zstd9": {
+      "base_bytes": 3499677078,
+      "patch_bytes": 17914805,
+      "two_adapter_bytes": 47208352,
+      "total_bytes": 3564800235,
+      "saving_pct": 27.555591231949737
+    },
+    "context_rans": {
+      "base_bytes": 3445883710,
+      "patch_bytes": 17562061,
+      "two_adapter_bytes": 47208352,
+      "total_bytes": 3510654123,
+      "saving_pct": 28.65595669771016
+    }
+  },
+  "segments": [
+    {
+      "tensor": "blk.18.ffn_down.weight",
+      "begin_group": 212992,
+      "end_group": 229376,
+      "patch_groups": 16142,
+      "format": "Q4_K",
+      "positions": "base selector != Q4_K"
+    },
+    {
+      "tensor": "blk.4.ffn_down.weight",
+      "begin_group": 81920,
+      "end_group": 98304,
+      "patch_groups": 16363,
+      "format": "Q4_K",
+      "positions": "base selector != Q4_K"
+    },
+    {
+      "tensor": "blk.18.ffn_down.weight",
+      "begin_group": 81920,
+      "end_group": 98304,
+      "patch_groups": 16226,
+      "format": "Q4_K",
+      "positions": "base selector != Q4_K"
+    },
+    {
+      "tensor": "blk.17.ffn_down.weight",
+      "begin_group": 65536,
+      "end_group": 81920,
+      "patch_groups": 16246,
+      "format": "Q4_K",
+      "positions": "base selector != Q4_K"
+    },
+    {
+      "tensor": "blk.20.ffn_down.weight",
+      "begin_group": 212992,
+      "end_group": 229376,
+      "patch_groups": 16235,
+      "format": "Q4_K",
+      "positions": "base selector != Q4_K"
+    },
+    {
+      "tensor": "blk.18.ffn_down.weight",
+      "begin_group": 131072,
+      "end_group": 147456,
+      "patch_groups": 16175,
+      "format": "Q4_K",
+      "positions": "base selector != Q4_K"
+    },
+    {
+      "tensor": "blk.4.ffn_down.weight",
+      "begin_group": 32768,
+      "end_group": 49152,
+      "patch_groups": 16372,
+      "format": "Q4_K",
+      "positions": "base selector != Q4_K"
+    },
+    {
+      "tensor": "blk.4.ffn_down.weight",
+      "begin_group": 147456,
+      "end_group": 163840,
+      "patch_groups": 16366,
+      "format": "Q4_K",
+      "positions": "base selector != Q4_K"
+    }
+  ],
+  "roundtrip_exact": true,
+  "scope": "One shared protected30 base, original-Q4 replacement bytes for changed positions in eight chunks, patch metadata/index and both full GGUF adapters. rANS uses existing base frequency tables. No duplicate full model charged or required by this representation; active runtime cache and KV still additional. Actual evaluation uses separate expanded GGUF files and reloads servers."
+}

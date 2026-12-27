@@ -1,0 +1,206 @@
+{
+  "source": "Original Q4_K bytes, no dequantization and no precision conversion",
+  "tensors": [
+    {
+      "name": "ffn_gate",
+      "source_bytes": 33030144,
+      "candidates": [
+        {
+          "mode": "raw_zlib",
+          "bytes": 32386924,
+          "source_bytes": 33030144,
+          "ratio": 1.0198604844350145,
+          "source_q4_bytes_bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.10498150000012174,
+          "chunk_blocks": 4096,
+          "length_fields_bytes_per_chunk": 4
+        },
+        {
+          "mode": "block_byteplanes_zlib",
+          "bytes": 31705287,
+          "source_bytes": 33030144,
+          "ratio": 1.0417866269433234,
+          "source_q4_bytes_bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.14995940000017072,
+          "chunk_blocks": 4096,
+          "length_fields_bytes_per_chunk": 4
+        },
+        {
+          "mode": "metadata_and_huffman_nibbles",
+          "bytes": 32016223,
+          "source_bytes": 33030144,
+          "ratio": 1.0316689760687887,
+          "source_q4_bytes_bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.20317210000007435,
+          "chunk_blocks": 4096,
+          "length_fields_bytes_per_chunk": 8
+        },
+        {
+          "mode": "metadata_and_zlib_nibbles",
+          "bytes": 35403139,
+          "source_bytes": 33030144,
+          "ratio": 0.9329721864493428,
+          "source_q4_bytes_bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.1983476000000337,
+          "chunk_blocks": 4096,
+          "length_fields_bytes_per_chunk": 8
+        },
+        {
+          "mode": "metadata_and_code_bitplanes",
+          "bytes": 32474262,
+          "source_bytes": 33030144,
+          "ratio": 1.0171176176382393,
+          "source_q4_bytes_bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.29403689999981,
+          "chunk_blocks": 4096,
+          "length_fields_bytes_per_chunk": 8
+        },
+        {
+          "mode": "metadata_and_gray_bitplanes",
+          "bytes": 31768003,
+          "source_bytes": 33030144,
+          "ratio": 1.0397299446238406,
+          "source_q4_bytes_bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.41615349999983664,
+          "chunk_blocks": 4096,
+          "length_fields_bytes_per_chunk": 8
+        }
+      ]
+    },
+    {
+      "name": "ffn_up",
+      "source_bytes": 33030144,
+      "candidates": [
+        {
+          "mode": "raw_zlib",
+          "bytes": 32366775,
+          "source_bytes": 33030144,
+          "ratio": 1.0204953690937697,
+          "source_q4_bytes_bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.0983810000000176,
+          "chunk_blocks": 4096,
+          "length_fields_bytes_per_chunk": 4
+        },
+        {
+          "mode": "block_byteplanes_zlib",
+          "bytes": 31657733,
+          "source_bytes": 33030144,
+          "ratio": 1.0433515248865104,
+          "source_q4_bytes_bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.14194229999998242,
+          "chunk_blocks": 4096,
+          "length_fields_bytes_per_chunk": 4
+        },
+        {
+          "mode": "metadata_and_huffman_nibbles",
+          "bytes": 31962647,
+          "source_bytes": 33030144,
+          "ratio": 1.0333982664201748,
+          "source_q4_bytes_bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.17602580000016133,
+          "chunk_blocks": 4096,
+          "length_fields_bytes_per_chunk": 8
+        },
+        {
+          "mode": "metadata_and_zlib_nibbles",
+          "bytes": 35359718,
+          "source_bytes": 33030144,
+          "ratio": 0.9341178569353975,
+          "source_q4_bytes_bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.20996659999991607,
+          "chunk_blocks": 4096,
+          "length_fields_bytes_per_chunk": 8
+        },
+        {
+          "mode": "metadata_and_code_bitplanes",
+          "bytes": 32440895,
+          "source_bytes": 33030144,
+          "ratio": 1.0181637713756049,
+          "source_q4_bytes_bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.2832002000000102,
+          "chunk_blocks": 4096,
+          "length_fields_bytes_per_chunk": 8
+        },
+        {
+          "mode": "metadata_and_gray_bitplanes",
+          "bytes": 31723207,
+          "source_bytes": 33030144,
+          "ratio": 1.041198136115305,
+          "source_q4_bytes_bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.4082725000002938,
+          "chunk_blocks": 4096,
+          "length_fields_bytes_per_chunk": 8
+        }
+      ]
+    },
+    {
+      "name": "ffn_down",
+      "source_bytes": 33030144,
+      "candidates": [
+        {
+          "mode": "raw_zlib",
+          "bytes": 32366348,
+          "source_bytes": 33030144,
+          "ratio": 1.0205088321981832,
+          "source_q4_bytes_bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.10219819999997526,
+          "chunk_blocks": 4096,
+          "length_fields_bytes_per_chunk": 4
+        },
+        {
+          "mode": "block_byteplanes_zlib",
+          "bytes": 31664709,
+          "source_bytes": 33030144,
+          "ratio": 1.0431216658267726,
+          "source_q4_bytes_bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.14458669999999074,
+          "chunk_blocks": 4096,
+          "length_fields_bytes_per_chunk": 4
+        },
+        {
+          "mode": "metadata_and_huffman_nibbles",
+          "bytes": 31970651,
+          "source_bytes": 33030144,
+          "ratio": 1.0331395503957677,
+          "source_q4_bytes_bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.1833916999999019,
+          "chunk_blocks": 4096,
+          "length_fields_bytes_per_chunk": 8
+        },
+        {
+          "mode": "metadata_and_zlib_nibbles",
+          "bytes": 35358495,
+          "source_bytes": 33030144,
+          "ratio": 0.9341501667421083,
+          "source_q4_bytes_bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.2023629999998775,
+          "chunk_blocks": 4096,
+          "length_fields_bytes_per_chunk": 8
+        },
+        {
+          "mode": "metadata_and_code_bitplanes",
+          "bytes": 32441125,
+          "source_bytes": 33030144,
+          "ratio": 1.018156552832246,
+          "source_q4_bytes_bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.2877695999995922,
+          "chunk_blocks": 4096,
+          "length_fields_bytes_per_chunk": 8
+        },
+        {
+          "mode": "metadata_and_gray_bitplanes",
+          "bytes": 31725239,
+          "source_bytes": 33030144,
+          "ratio": 1.0411314474258178,
+          "source_q4_bytes_bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.4253820999997515,
+          "chunk_blocks": 4096,
+          "length_fields_bytes_per_chunk": 8
+        }
+      ]
+    }
+  ],
+  "status": "completed",
+  "source_total_bytes": 99090432,
+  "best_total_bytes": 95027729
+}

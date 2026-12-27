@@ -1,0 +1,168 @@
+{
+  "status": "completed",
+  "profiles": {
+    "protected08": {
+      "methods": {
+        "raw_zstd3": {
+          "bytes": 4695958921,
+          "selector_bytes": 404207,
+          "frames": 1983,
+          "metadata_bytes": 2998,
+          "saving_pct": 4.5680135759707525
+        },
+        "planes_zstd9": {
+          "bytes": 4592309379,
+          "selector_bytes": 404207,
+          "frames": 1983,
+          "metadata_bytes": 2998,
+          "saving_pct": 6.674395222702556
+        },
+        "context_rans": {
+          "bytes": 4523317013,
+          "selector_bytes": 404207,
+          "frames": 1983,
+          "metadata_bytes": 8340,
+          "saving_pct": 8.076468504483215
+        }
+      },
+      "evaluation_GGUF_bytes": 11673568384,
+      "elapsed_s": 360.7468544000003
+    },
+    "protected15": {
+      "methods": {
+        "raw_zstd3": {
+          "bytes": 4347287405,
+          "selector_bytes": 1797315,
+          "frames": 1983,
+          "metadata_bytes": 2998,
+          "saving_pct": 11.653768784040574
+        },
+        "planes_zstd9": {
+          "bytes": 4266378905,
+          "selector_bytes": 1797315,
+          "frames": 1983,
+          "metadata_bytes": 2998,
+          "saving_pct": 13.298003540664972
+        },
+        "context_rans": {
+          "bytes": 4184056603,
+          "selector_bytes": 1797315,
+          "frames": 1983,
+          "metadata_bytes": 8340,
+          "saving_pct": 14.970969795060117
+        }
+      },
+      "evaluation_GGUF_bytes": 11673568384,
+      "elapsed_s": 418.01322580000124
+    },
+    "protected22": {
+      "methods": {
+        "raw_zstd3": {
+          "bytes": 3994141873,
+          "selector_bytes": 2195559,
+          "frames": 1983,
+          "metadata_bytes": 2998,
+          "saving_pct": 18.83044562097379
+        },
+        "planes_zstd9": {
+          "bytes": 3922895897,
+          "selector_bytes": 2195559,
+          "frames": 1983,
+          "metadata_bytes": 2998,
+          "saving_pct": 20.278317105537557
+        },
+        "context_rans": {
+          "bytes": 3841844116,
+          "selector_bytes": 2195559,
+          "frames": 1983,
+          "metadata_bytes": 8340,
+          "saving_pct": 21.925463640283695
+        }
+      },
+      "evaluation_GGUF_bytes": 11673568384,
+      "elapsed_s": 39.154219699998066
+    },
+    "protected30": {
+      "methods": {
+        "raw_zstd3": {
+          "bytes": 3568383883,
+          "selector_bytes": 2294256,
+          "frames": 1983,
+          "metadata_bytes": 2998,
+          "saving_pct": 27.482763796054776
+        },
+        "planes_zstd9": {
+          "bytes": 3499677078,
+          "selector_bytes": 2294256,
+          "frames": 1983,
+          "metadata_bytes": 2998,
+          "saving_pct": 28.879033864065107
+        },
+        "context_rans": {
+          "bytes": 3445883710,
+          "selector_bytes": 2294256,
+          "frames": 1983,
+          "metadata_bytes": 8340,
+          "saving_pct": 29.97223081298255
+        }
+      },
+      "evaluation_GGUF_bytes": 11673568384,
+      "elapsed_s": 23.65788380000231
+    },
+    "domain_ratio30": {
+      "methods": {
+        "raw_zstd3": {
+          "bytes": 3568162800,
+          "selector_bytes": 2344251,
+          "frames": 1983,
+          "metadata_bytes": 2998,
+          "saving_pct": 27.48725667817098
+        },
+        "planes_zstd9": {
+          "bytes": 3500098106,
+          "selector_bytes": 2344251,
+          "frames": 1983,
+          "metadata_bytes": 2998,
+          "saving_pct": 28.87047766946118
+        },
+        "context_rans": {
+          "bytes": 3446359813,
+          "selector_bytes": 2344251,
+          "frames": 1983,
+          "metadata_bytes": 8340,
+          "saving_pct": 29.962555375910625
+        }
+      },
+      "evaluation_GGUF_bytes": 11673568384,
+      "elapsed_s": 24.952777599999536
+    },
+    "mse_control30": {
+      "methods": {
+        "raw_zstd3": {
+          "bytes": 3583945829,
+          "selector_bytes": 2359053,
+          "frames": 1983,
+          "metadata_bytes": 2998,
+          "saving_pct": 27.166511579119444
+        },
+        "planes_zstd9": {
+          "bytes": 3504005956,
+          "selector_bytes": 2359053,
+          "frames": 1983,
+          "metadata_bytes": 2998,
+          "saving_pct": 28.791061751557933
+        },
+        "context_rans": {
+          "bytes": 3446092504,
+          "selector_bytes": 2359053,
+          "frames": 1983,
+          "metadata_bytes": 8340,
+          "saving_pct": 29.96798766978035
+        }
+      },
+      "evaluation_GGUF_bytes": 11673568384,
+      "elapsed_s": 30.773741800003336
+    }
+  },
+  "scope": "Actual serialized group streams plus all unmodified tensor streams, header, models, group selectors and indices. Native quantization bytes and selectors decoded exactly for every group; deterministic FP16 rendering separately roundtrip-tested. Initial profiles additionally compared every decoded FP16 value. CPU reference only; expanded evaluation GGUF is not a memory-efficient runtime."
+}

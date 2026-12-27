@@ -1,0 +1,5 @@
+numpy==2.5.3
+gguf==0.19.0
+tokenizers==0.22.1
+zstandard==0.23.0
+brotli==1.1.0

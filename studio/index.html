@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="studio" content="__NONCE__">
+<title>APW Studio · Domain-aware compression</title>
+<meta name="author" content="Volodymyr Moskvin, Conus Vision · info@conus.vision">
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/silver.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<div class="shell" id="start">
+<nav class="rail" aria-label="Studio shortcuts">
+<div class="spine"><svg class="symbol" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M18 2v32M4 10l28 16M4 26l28-16M9 4l18 28M9 32L27 4"/></svg>
+<a title="Overview" aria-label="Overview" href="#start" ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 3l9 7v10H15v-6H9v6H3Z"/></svg></a>
+<a title="Build settings" aria-label="Build settings" href="#setup" ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h5m4 0h9M3 18h10m4 0h4M3 12h2m4 0h12M8 4h4v4H8zM5 10h4v4H5zM13 16h4v4h-4z"/></svg></a>
+<a title="Knowledge domains" aria-label="Knowledge domains" href="#domainHeading" ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 10 5-10 5L2 8zm-10 9 10 5 10-5M2 16l10 5 10-5"/></svg></a>
+<a title="Project website" aria-label="Project website" href="https://apw.conus.vision/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M2 12h20M12 2c7 5 7 15 0 20-7-5-7-15 0-20"/></svg></a>
+<a title="Source on GitHub" aria-label="Source on GitHub" href="https://github.com/conus-vision/apw" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg></a>
+</div>
+<span>Conus Vision</span>
+<button type="button" id="helpRail" title="How to use Studio" aria-label="Show instructions"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M9 9a3 3 0 1 1 4 3c-1 .5-1 1-1 2M12 17h.01"/></svg></button>
+</nav>
+<aside class="sidebar">
+  <div class="brand"><div class="orb"><svg class="symbol" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M18 2v32M4 10l28 16M4 26l28-16M9 4l18 28M9 32L27 4"/></svg></div><div>APW Studio<small>First alpha · Local</small></div></div>
+  <div class="presetsTitle"><b>Domain presets</b><span>12</span></div>
+  <div id="presets"></div>
+  <div class="byline">Volodymyr Moskvin<br>Conus Vision<br><a href="mailto:info@conus.vision">info@conus.vision</a></div>
+</aside>
+<main class="page">
+<header class="top">
+  <div class="heading"><h1>Compression</h1>
+    <button id="guide" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6q-5-4-10-2v15q5-2 10 2 5-4 10-2V4q-5-2-10 2v15"/></svg> Quick guide</button>
+    <select id="history" aria-label="Build history"><option value="">Build history</option></select>
+  </div>
+  <div class="source">
+    <label for="model">Model</label><select id="model" disabled><option>Finding local models…</option></select>
+    <button id="refresh" type="button" title="Rescan models and local Ollama files" aria-label="Refresh local models">
+      <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M20 10a8 8 0 1 0-1 7M20 4v6h-6"/></svg>
+    </button>
+  </div>
+  <label class="compact" for="mobilePreset">Domain preset<select id="mobilePreset"></select></label>
+  <div id="synced" role="status" hidden></div>
+</header>
+  <section aria-labelledby="forecast">
+    <figure aria-labelledby="forecast">
+      <div class="heading"><h2 id="forecast">Estimated GPU memory</h2><strong id="delta"></strong></div>
+      <div class="trace"><span>Original</span><div class="track"><div id="original"></div></div><b id="before">—</b></div>
+      <div class="trace trial"><span id="kind">GGUF</span><div class="track"><div id="candidate"></div></div><b id="after">—</b></div>
+      <div class="scale" aria-hidden="true"><div id="ticks"></div></div>
+      <figcaption><span id="context">512-token context</span><strong id="storage"></strong></figcaption>
+    </figure>
+  </section>
+  <section aria-labelledby="setup">
+    <div class="heading"><h2 id="setup">Build settings</h2><button type="button" class="link" id="download" disabled>Save JSON plan</button></div>
+    <fieldset id="controls" disabled>
+      <div class="setup">
+        <div><span id="flabel">Output</span>
+          <div class="switch" role="group" aria-labelledby="flabel">
+            <label><input name="format" type="radio" value="gguf" checked><span>GGUF</span></label>
+            <label><input name="format" type="radio" value="apw"><span>APW</span></label>
+          </div>
+        </div>
+        <div class="range"><label for="saving" id="goal">File reduction</label>
+          <div><input id="saving" type="range" min="1" max="22" value="8"><output for="saving" id="pct">8%</output></div>
+        </div>
+        <label>VRAM limit, MB<input id="limit" type="number" min="1" max="99999" placeholder="No limit"></label>
+        <label>Checks per domain<select id="tests" aria-label="Checks per domain"></select></label>
+        <label>Allowed losses<input id="lost" type="number" min="0" max="32" value="0"></label>
+      </div>
+      <p class="note" id="formatNote"></p>
+      <details id="modelHelp"><summary>How to add a model</summary>
+        <p class="note">Put a trusted, single-file GGUF in the <code>models</code> folder next to <code>github</code>, then refresh the model list. Studio also reads local Ollama model files. A compatible layout still needs enough GPU memory for the original model.</p>
+        <p id="unsupported" class="note"></p>
+      </details>
+      <div class="heading subjectsTitle">
+        <h2 id="domainHeading">Knowledge domains <small id="selected"></small></h2>
+        <div class="tools">
+          <button type="button" class="link" id="clear">Clear selection</button>
+          <button type="button" id="browse" aria-expanded="false" aria-controls="library">Browse domains</button>
+        </div>
+      </div>
+      <div id="library" hidden>
+        <div class="filters">
+          <input id="search" type="search" aria-label="Search domains" placeholder="Search domains, e.g. SQL, music, design">
+          <select id="group" aria-label="Filter by category"><option value="">All categories</option></select>
+        </div>
+        <div id="options"></div>
+        <p id="empty" hidden>No matching domains. Try a different search or category.</p>
+        <div class="heading"><span class="note" id="matches"></span><button type="button" id="done">Done</button></div>
+      </div>
+      <div class="tableWrap">
+        <table>
+          <thead><tr><th scope="col">Domain</th><th scope="col">Priority</th><th scope="col">Before</th><th scope="col">After</th><th scope="col">Lost</th><th scope="col">Gained</th></tr></thead>
+          <tbody id="domains"></tbody>
+        </table>
+      </div>
+      <p class="note" id="help">Higher priorities give a domain more influence. The loss limit applies to each selected domain separately.</p>
+      <details id="custom"><summary>Add a task example <span id="customFlag"></span></summary>
+        <label for="example">Describe a typical request or paste a short sample</label>
+        <textarea id="example" maxlength="1000" rows="3" placeholder="Write an SQL query that ranks stores by monthly revenue, then explain how to handle ties."></textarea>
+        <p class="note">Studio uses this text for calibration and saves it in local plans and reports. Omit secrets. Use a short example under 384 model tokens.</p>
+      </details>
+    </fieldset>
+    <p class="alert" role="alert" id="error" hidden></p>
+    <div class="actions">
+      <button id="build" type="button" class="primary" disabled>Build and test</button>
+      <button id="cancel" type="button" hidden>Cancel build</button>
+      <div id="state" role="status">Reading local models…</div>
+      <progress id="progress" max="100" aria-label="Build progress" hidden></progress>
+    </div>
+    <div id="result" hidden>
+      <p id="verdict"></p>
+      <div class="file"><code id="location"></code><button type="button" id="copy">Copy path</button></div>
+      <details id="answers"><summary>Compare answers</summary><div id="examples"></div></details>
+    </div>
+    <details id="allocation"><summary>Precision allocation</summary>
+      <p id="counts"></p><div id="layers"></div>
+    </details>
+  </section>
+  <footer>First alpha by Volodymyr Moskvin, Conus Vision. Experiments continue. <a href="https://apw.conus.vision/#contact" target="_blank" rel="noopener">Test, collaborate or send feedback</a> · <a href="mailto:info@conus.vision">info@conus.vision</a></footer>
+</main>
+</div>
+<dialog id="manual" aria-labelledby="manualTitle">
+ <form method="dialog">
+ <div class="heading"><h2 id="manualTitle">Your first build</h2><button aria-label="Close guide" autofocus>Close</button></div>
+ <ol>
+  <li><b>Pick a model.</b> Use a trusted local GGUF or a downloaded Ollama model. The original must fit on your GPU. A source-only installation can preview plans.</li>
+  <li><b>Choose a preset.</b> Start with SQL &amp; statistics or another task. Browse all 57 domains to add or remove subjects. Set 3 for your most important tasks. Off excludes a domain from the loss limit.</li>
+  <li><b>Choose the output.</b> GGUF gives you one file. APW uses additional packets, the original Llama and a custom CUDA runtime. Start with 5% and zero allowed losses. A memory estimate is only a forecast.</li>
+  <li><b>Try an example.</b> A short, non-sensitive request guides calibration. It is saved locally. Live calibration has four two-choice checks per domain. Packaged calibration offers up to 32 short-answer tests.</li>
+  <li><b>Build and test.</b> Check Lost for each domain. If the build fails, reduce the target. A pass still needs testing on your own work. Use Copy path to find the output in <code>studio-runs</code>.</li>
+ </ol>
+ <p>Original files stay intact. Each run needs free disk space for a separate candidate.</p>
+ <div class="heading"><a target="_blank" rel="noopener" href="https://github.com/conus-vision/apw/blob/main/docs/STUDIO.md">Full instructions</a><button class="primary">Got it</button></div>
+ </form>
+</dialog>
+</body>
+</html>

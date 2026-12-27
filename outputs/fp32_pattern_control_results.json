@@ -1,0 +1,115 @@
+{
+  "source": "Original MiniLM FP32 checkpoint; no prior FP16 rounding",
+  "tensors": [
+    {
+      "tensor": "intermediate.dense.weight",
+      "shape": [
+        1536,
+        384
+      ],
+      "dtype": "float32",
+      "codecs": [
+        {
+          "mode": "raw_zlib",
+          "bytes": 2189444,
+          "original_bytes": 2359296,
+          "ratio": 1.0775776863897866,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.007004799990681931,
+          "chunk_values": 65536
+        },
+        {
+          "mode": "byte_shuffle_zlib",
+          "bytes": 2015038,
+          "original_bytes": 2359296,
+          "ratio": 1.1708444208000048,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.004375299991806969,
+          "chunk_values": 65536
+        },
+        {
+          "mode": "bitplane_zlib",
+          "bytes": 2029307,
+          "original_bytes": 2359296,
+          "ratio": 1.1626116698951907,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.03709990001516417,
+          "chunk_values": 65536
+        },
+        {
+          "mode": "exponent_zlib",
+          "bytes": 2005932,
+          "original_bytes": 2359296,
+          "ratio": 1.1761595108906981,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.011189500015461817,
+          "chunk_values": 65536
+        },
+        {
+          "mode": "fp16_prediction_exact_residual",
+          "bytes": 2109211,
+          "original_bytes": 2359296,
+          "ratio": 1.1185680332598302,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.009089400002267212,
+          "chunk_values": 65536
+        }
+      ]
+    },
+    {
+      "tensor": "output.dense.weight",
+      "shape": [
+        384,
+        1536
+      ],
+      "dtype": "float32",
+      "codecs": [
+        {
+          "mode": "raw_zlib",
+          "bytes": 2190094,
+          "original_bytes": 2359296,
+          "ratio": 1.0772578711233398,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.006760399992344901,
+          "chunk_values": 65536
+        },
+        {
+          "mode": "byte_shuffle_zlib",
+          "bytes": 2013210,
+          "original_bytes": 2359296,
+          "ratio": 1.1719075506281014,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.004415100003825501,
+          "chunk_values": 65536
+        },
+        {
+          "mode": "bitplane_zlib",
+          "bytes": 2040713,
+          "original_bytes": 2359296,
+          "ratio": 1.156113574030253,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.03552909998688847,
+          "chunk_values": 65536
+        },
+        {
+          "mode": "exponent_zlib",
+          "bytes": 2005602,
+          "original_bytes": 2359296,
+          "ratio": 1.176353035148549,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.012881599977845326,
+          "chunk_values": 65536
+        },
+        {
+          "mode": "fp16_prediction_exact_residual",
+          "bytes": 2109211,
+          "original_bytes": 2359296,
+          "ratio": 1.1185680332598302,
+          "bit_exact": true,
+          "cpu_decode_seconds_single_run": 0.009367899998323992,
+          "chunk_values": 65536
+        }
+      ]
+    }
+  ]
+}

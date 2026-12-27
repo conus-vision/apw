@@ -1,0 +1,1315 @@
+[
+  {
+    "add_special": false,
+    "text_prompt": false,
+    "tokens": [
+      128000,
+      128006,
+      882,
+      128007,
+      271,
+      3923,
+      1587,
+      420,
+      13325,
+      220,
+      18,
+      2082,
+      1194,
+      5380,
+      64,
+      5941,
+      16,
+      11,
+      17,
+      5378,
+      293,
+      25222,
+      26,
+      293,
+      2102,
+      7,
+      18,
+      1237,
+      1194,
+      7046,
+      2948,
+      1192,
+      36227,
+      1193,
+      279,
+      4839,
+      4320,
+      48116,
+      11,
+      2085,
+      16540,
+      13,
+      128009,
+      128006,
+      78191,
+      128007,
+      271
+    ],
+    "response": {
+      "index": 0,
+      "content": "2",
+      "tokens": [],
+      "id_slot": 0,
+      "stop": true,
+      "model": "${APW_MODEL}",
+      "tokens_predicted": 1,
+      "tokens_evaluated": 47,
+      "generation_settings": {
+        "seed": 4294967295,
+        "temperature": 0.0,
+        "dynatemp_range": 0.0,
+        "dynatemp_exponent": 1.0,
+        "top_k": 40,
+        "top_p": 0.949999988079071,
+        "min_p": 0.05000000074505806,
+        "top_n_sigma": -1.0,
+        "xtc_probability": 0.0,
+        "xtc_threshold": 0.10000000149011612,
+        "typical_p": 1.0,
+        "repeat_last_n": 64,
+        "repeat_penalty": 1.0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "dry_multiplier": 0.0,
+        "dry_base": 1.75,
+        "dry_allowed_length": 2,
+        "dry_penalty_last_n": 64,
+        "dry_sequence_breakers": [
+          "\n",
+          ":",
+          "\"",
+          "*"
+        ],
+        "mirostat": 0,
+        "mirostat_tau": 5.0,
+        "mirostat_eta": 0.10000000149011612,
+        "adaptive_target": -1.0,
+        "adaptive_decay": 0.8999999761581421,
+        "stop": [],
+        "max_tokens": 1,
+        "n_predict": 1,
+        "n_keep": 0,
+        "n_discard": 0,
+        "ignore_eos": false,
+        "stream": false,
+        "logit_bias": [],
+        "n_probs": 20,
+        "min_keep": 0,
+        "grammar": "",
+        "grammar_lazy": false,
+        "grammar_triggers": [],
+        "preserved_tokens": [],
+        "chat_format": "Content-only",
+        "reasoning_format": "deepseek",
+        "reasoning_in_content": false,
+        "generation_prompt": "",
+        "samplers": [
+          "penalties",
+          "dry",
+          "top_n_sigma",
+          "top_k",
+          "typ_p",
+          "top_p",
+          "min_p",
+          "xtc",
+          "temperature"
+        ],
+        "speculative.types": "none",
+        "timings_per_token": false,
+        "post_sampling_probs": false,
+        "backend_sampling": false,
+        "lora": []
+      },
+      "prompt": "<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhat does this Python 3 code print?\na=[1,2]; b=a; b.append(3); print(len(a))\nGive only the exact answer/output, without explanation.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+      "has_new_line": false,
+      "truncated": false,
+      "stop_type": "limit",
+      "stopping_word": "",
+      "tokens_cached": 47,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 47,
+        "prompt_ms": 26.26,
+        "prompt_per_token_ms": 0.5587234042553192,
+        "prompt_per_second": 1789.7943640517897,
+        "predicted_n": 1,
+        "predicted_ms": 0.001,
+        "predicted_per_token_ms": 0.0,
+        "predicted_per_second": 0.0
+      },
+      "completion_probabilities": [
+        {
+          "id": 17,
+          "token": "2",
+          "bytes": [
+            50
+          ],
+          "logprob": -1.3468098640441895,
+          "top_logprobs": [
+            {
+              "id": 17,
+              "token": "2",
+              "bytes": [
+                50
+              ],
+              "logprob": -1.3468098640441895
+            },
+            {
+              "id": 14196,
+              "token": "``",
+              "bytes": [
+                96,
+                96
+              ],
+              "logprob": -1.3727402687072754
+            },
+            {
+              "id": 18,
+              "token": "3",
+              "bytes": [
+                51
+              ],
+              "logprob": -1.3972668647766113
+            },
+            {
+              "id": 16,
+              "token": "1",
+              "bytes": [
+                49
+              ],
+              "logprob": -2.0561795234680176
+            },
+            {
+              "id": 19,
+              "token": "4",
+              "bytes": [
+                52
+              ],
+              "logprob": -2.372347354888916
+            },
+            {
+              "id": 63,
+              "token": "`",
+              "bytes": [
+                96
+              ],
+              "logprob": -4.5926194190979
+            },
+            {
+              "id": 74694,
+              "token": "```",
+              "bytes": [
+                96,
+                96,
+                96
+              ],
+              "logprob": -6.306538105010986
+            },
+            {
+              "id": 20,
+              "token": "5",
+              "bytes": [
+                53
+              ],
+              "logprob": -6.6748948097229
+            },
+            {
+              "id": 21,
+              "token": "6",
+              "bytes": [
+                54
+              ],
+              "logprob": -7.257021427154541
+            },
+            {
+              "id": 15,
+              "token": "0",
+              "bytes": [
+                48
+              ],
+              "logprob": -7.356997013092041
+            },
+            {
+              "id": 806,
+              "token": "11",
+              "bytes": [
+                49,
+                49
+              ],
+              "logprob": -7.873842716217041
+            },
+            {
+              "id": 23,
+              "token": "8",
+              "bytes": [
+                56
+              ],
+              "logprob": -8.259242057800293
+            },
+            {
+              "id": 1958,
+              "token": "34",
+              "bytes": [
+                51,
+                52
+              ],
+              "logprob": -8.331805229187012
+            },
+            {
+              "id": 22,
+              "token": "7",
+              "bytes": [
+                55
+              ],
+              "logprob": -8.370684623718262
+            },
+            {
+              "id": 605,
+              "token": "10",
+              "bytes": [
+                49,
+                48
+              ],
+              "logprob": -8.577166557312012
+            },
+            {
+              "id": 24,
+              "token": "9",
+              "bytes": [
+                57
+              ],
+              "logprob": -8.698241233825684
+            },
+            {
+              "id": 845,
+              "token": "16",
+              "bytes": [
+                49,
+                54
+              ],
+              "logprob": -8.917303085327148
+            },
+            {
+              "id": 717,
+              "token": "12",
+              "bytes": [
+                49,
+                50
+              ],
+              "logprob": -8.968313217163086
+            },
+            {
+              "id": 1419,
+              "token": "23",
+              "bytes": [
+                50,
+                51
+              ],
+              "logprob": -9.145735740661621
+            },
+            {
+              "id": 3,
+              "token": "$",
+              "bytes": [
+                36
+              ],
+              "logprob": -9.208861351013184
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "add_special": false,
+    "text_prompt": true,
+    "tokens": [
+      128000,
+      128006,
+      882,
+      128007,
+      271,
+      3923,
+      1587,
+      420,
+      13325,
+      220,
+      18,
+      2082,
+      1194,
+      5380,
+      64,
+      5941,
+      16,
+      11,
+      17,
+      5378,
+      293,
+      25222,
+      26,
+      293,
+      2102,
+      7,
+      18,
+      1237,
+      1194,
+      7046,
+      2948,
+      1192,
+      36227,
+      1193,
+      279,
+      4839,
+      4320,
+      48116,
+      11,
+      2085,
+      16540,
+      13,
+      128009,
+      128006,
+      78191,
+      128007,
+      271
+    ],
+    "response": {
+      "index": 0,
+      "content": "``",
+      "tokens": [],
+      "id_slot": 0,
+      "stop": true,
+      "model": "${APW_MODEL}",
+      "tokens_predicted": 1,
+      "tokens_evaluated": 48,
+      "generation_settings": {
+        "seed": 4294967295,
+        "temperature": 0.0,
+        "dynatemp_range": 0.0,
+        "dynatemp_exponent": 1.0,
+        "top_k": 40,
+        "top_p": 0.949999988079071,
+        "min_p": 0.05000000074505806,
+        "top_n_sigma": -1.0,
+        "xtc_probability": 0.0,
+        "xtc_threshold": 0.10000000149011612,
+        "typical_p": 1.0,
+        "repeat_last_n": 64,
+        "repeat_penalty": 1.0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "dry_multiplier": 0.0,
+        "dry_base": 1.75,
+        "dry_allowed_length": 2,
+        "dry_penalty_last_n": 64,
+        "dry_sequence_breakers": [
+          "\n",
+          ":",
+          "\"",
+          "*"
+        ],
+        "mirostat": 0,
+        "mirostat_tau": 5.0,
+        "mirostat_eta": 0.10000000149011612,
+        "adaptive_target": -1.0,
+        "adaptive_decay": 0.8999999761581421,
+        "stop": [],
+        "max_tokens": 1,
+        "n_predict": 1,
+        "n_keep": 0,
+        "n_discard": 0,
+        "ignore_eos": false,
+        "stream": false,
+        "logit_bias": [],
+        "n_probs": 20,
+        "min_keep": 0,
+        "grammar": "",
+        "grammar_lazy": false,
+        "grammar_triggers": [],
+        "preserved_tokens": [],
+        "chat_format": "Content-only",
+        "reasoning_format": "deepseek",
+        "reasoning_in_content": false,
+        "generation_prompt": "",
+        "samplers": [
+          "penalties",
+          "dry",
+          "top_n_sigma",
+          "top_k",
+          "typ_p",
+          "top_p",
+          "min_p",
+          "xtc",
+          "temperature"
+        ],
+        "speculative.types": "none",
+        "timings_per_token": false,
+        "post_sampling_probs": false,
+        "backend_sampling": false,
+        "lora": []
+      },
+      "prompt": "<|begin_of_text|><|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhat does this Python 3 code print?\na=[1,2]; b=a; b.append(3); print(len(a))\nGive only the exact answer/output, without explanation.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+      "has_new_line": false,
+      "truncated": false,
+      "stop_type": "limit",
+      "stopping_word": "",
+      "tokens_cached": 48,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 48,
+        "prompt_ms": 14.73,
+        "prompt_per_token_ms": 0.306875,
+        "prompt_per_second": 3258.6558044806516,
+        "predicted_n": 1,
+        "predicted_ms": 0.001,
+        "predicted_per_token_ms": 0.0,
+        "predicted_per_second": 0.0
+      },
+      "completion_probabilities": [
+        {
+          "id": 14196,
+          "token": "``",
+          "bytes": [
+            96,
+            96
+          ],
+          "logprob": -0.4010440409183502,
+          "top_logprobs": [
+            {
+              "id": 14196,
+              "token": "``",
+              "bytes": [
+                96,
+                96
+              ],
+              "logprob": -0.4010440409183502
+            },
+            {
+              "id": 19,
+              "token": "4",
+              "bytes": [
+                52
+              ],
+              "logprob": -1.6147185564041138
+            },
+            {
+              "id": 17,
+              "token": "2",
+              "bytes": [
+                50
+              ],
+              "logprob": -2.9356911182403564
+            },
+            {
+              "id": 63,
+              "token": "`",
+              "bytes": [
+                96
+              ],
+              "logprob": -3.481900453567505
+            },
+            {
+              "id": 18,
+              "token": "3",
+              "bytes": [
+                51
+              ],
+              "logprob": -3.5273830890655518
+            },
+            {
+              "id": 16,
+              "token": "1",
+              "bytes": [
+                49
+              ],
+              "logprob": -5.075055122375488
+            },
+            {
+              "id": 74694,
+              "token": "```",
+              "bytes": [
+                96,
+                96,
+                96
+              ],
+              "logprob": -5.430222511291504
+            },
+            {
+              "id": 20,
+              "token": "5",
+              "bytes": [
+                53
+              ],
+              "logprob": -6.40347957611084
+            },
+            {
+              "id": 58,
+              "token": "[",
+              "bytes": [
+                91
+              ],
+              "logprob": -6.604128837585449
+            },
+            {
+              "id": 1958,
+              "token": "34",
+              "bytes": [
+                51,
+                52
+              ],
+              "logprob": -7.762049674987793
+            },
+            {
+              "id": 21,
+              "token": "6",
+              "bytes": [
+                54
+              ],
+              "logprob": -7.895812034606934
+            },
+            {
+              "id": 15,
+              "token": "0",
+              "bytes": [
+                48
+              ],
+              "logprob": -8.017844200134277
+            },
+            {
+              "id": 22,
+              "token": "7",
+              "bytes": [
+                55
+              ],
+              "logprob": -8.060198783874512
+            },
+            {
+              "id": 23,
+              "token": "8",
+              "bytes": [
+                56
+              ],
+              "logprob": -8.317486763000488
+            },
+            {
+              "id": 3391,
+              "token": "43",
+              "bytes": [
+                52,
+                51
+              ],
+              "logprob": -8.49341869354248
+            },
+            {
+              "id": 843,
+              "token": "32",
+              "bytes": [
+                51,
+                50
+              ],
+              "logprob": -8.704541206359863
+            },
+            {
+              "id": 2983,
+              "token": "42",
+              "bytes": [
+                52,
+                50
+              ],
+              "logprob": -8.805380821228027
+            },
+            {
+              "id": 3,
+              "token": "$",
+              "bytes": [
+                36
+              ],
+              "logprob": -8.898234367370605
+            },
+            {
+              "id": 1544,
+              "token": "27",
+              "bytes": [
+                50,
+                55
+              ],
+              "logprob": -8.964614868164062
+            },
+            {
+              "id": 845,
+              "token": "16",
+              "bytes": [
+                49,
+                54
+              ],
+              "logprob": -9.151866912841797
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "add_special": true,
+    "text_prompt": false,
+    "tokens": [
+      128000,
+      128000,
+      128006,
+      882,
+      128007,
+      271,
+      3923,
+      1587,
+      420,
+      13325,
+      220,
+      18,
+      2082,
+      1194,
+      5380,
+      64,
+      5941,
+      16,
+      11,
+      17,
+      5378,
+      293,
+      25222,
+      26,
+      293,
+      2102,
+      7,
+      18,
+      1237,
+      1194,
+      7046,
+      2948,
+      1192,
+      36227,
+      1193,
+      279,
+      4839,
+      4320,
+      48116,
+      11,
+      2085,
+      16540,
+      13,
+      128009,
+      128006,
+      78191,
+      128007,
+      271
+    ],
+    "response": {
+      "index": 0,
+      "content": "``",
+      "tokens": [],
+      "id_slot": 0,
+      "stop": true,
+      "model": "${APW_MODEL}",
+      "tokens_predicted": 1,
+      "tokens_evaluated": 48,
+      "generation_settings": {
+        "seed": 4294967295,
+        "temperature": 0.0,
+        "dynatemp_range": 0.0,
+        "dynatemp_exponent": 1.0,
+        "top_k": 40,
+        "top_p": 0.949999988079071,
+        "min_p": 0.05000000074505806,
+        "top_n_sigma": -1.0,
+        "xtc_probability": 0.0,
+        "xtc_threshold": 0.10000000149011612,
+        "typical_p": 1.0,
+        "repeat_last_n": 64,
+        "repeat_penalty": 1.0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "dry_multiplier": 0.0,
+        "dry_base": 1.75,
+        "dry_allowed_length": 2,
+        "dry_penalty_last_n": 64,
+        "dry_sequence_breakers": [
+          "\n",
+          ":",
+          "\"",
+          "*"
+        ],
+        "mirostat": 0,
+        "mirostat_tau": 5.0,
+        "mirostat_eta": 0.10000000149011612,
+        "adaptive_target": -1.0,
+        "adaptive_decay": 0.8999999761581421,
+        "stop": [],
+        "max_tokens": 1,
+        "n_predict": 1,
+        "n_keep": 0,
+        "n_discard": 0,
+        "ignore_eos": false,
+        "stream": false,
+        "logit_bias": [],
+        "n_probs": 20,
+        "min_keep": 0,
+        "grammar": "",
+        "grammar_lazy": false,
+        "grammar_triggers": [],
+        "preserved_tokens": [],
+        "chat_format": "Content-only",
+        "reasoning_format": "deepseek",
+        "reasoning_in_content": false,
+        "generation_prompt": "",
+        "samplers": [
+          "penalties",
+          "dry",
+          "top_n_sigma",
+          "top_k",
+          "typ_p",
+          "top_p",
+          "min_p",
+          "xtc",
+          "temperature"
+        ],
+        "speculative.types": "none",
+        "timings_per_token": false,
+        "post_sampling_probs": false,
+        "backend_sampling": false,
+        "lora": []
+      },
+      "prompt": "<|begin_of_text|><|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhat does this Python 3 code print?\na=[1,2]; b=a; b.append(3); print(len(a))\nGive only the exact answer/output, without explanation.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+      "has_new_line": false,
+      "truncated": false,
+      "stop_type": "limit",
+      "stopping_word": "",
+      "tokens_cached": 48,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 48,
+        "prompt_ms": 14.108,
+        "prompt_per_token_ms": 0.29391666666666666,
+        "prompt_per_second": 3402.324922030054,
+        "predicted_n": 1,
+        "predicted_ms": 0.001,
+        "predicted_per_token_ms": 0.0,
+        "predicted_per_second": 0.0
+      },
+      "completion_probabilities": [
+        {
+          "id": 14196,
+          "token": "``",
+          "bytes": [
+            96,
+            96
+          ],
+          "logprob": -0.4010440409183502,
+          "top_logprobs": [
+            {
+              "id": 14196,
+              "token": "``",
+              "bytes": [
+                96,
+                96
+              ],
+              "logprob": -0.4010440409183502
+            },
+            {
+              "id": 19,
+              "token": "4",
+              "bytes": [
+                52
+              ],
+              "logprob": -1.6147185564041138
+            },
+            {
+              "id": 17,
+              "token": "2",
+              "bytes": [
+                50
+              ],
+              "logprob": -2.9356911182403564
+            },
+            {
+              "id": 63,
+              "token": "`",
+              "bytes": [
+                96
+              ],
+              "logprob": -3.481900453567505
+            },
+            {
+              "id": 18,
+              "token": "3",
+              "bytes": [
+                51
+              ],
+              "logprob": -3.5273830890655518
+            },
+            {
+              "id": 16,
+              "token": "1",
+              "bytes": [
+                49
+              ],
+              "logprob": -5.075055122375488
+            },
+            {
+              "id": 74694,
+              "token": "```",
+              "bytes": [
+                96,
+                96,
+                96
+              ],
+              "logprob": -5.430222511291504
+            },
+            {
+              "id": 20,
+              "token": "5",
+              "bytes": [
+                53
+              ],
+              "logprob": -6.40347957611084
+            },
+            {
+              "id": 58,
+              "token": "[",
+              "bytes": [
+                91
+              ],
+              "logprob": -6.604128837585449
+            },
+            {
+              "id": 1958,
+              "token": "34",
+              "bytes": [
+                51,
+                52
+              ],
+              "logprob": -7.762049674987793
+            },
+            {
+              "id": 21,
+              "token": "6",
+              "bytes": [
+                54
+              ],
+              "logprob": -7.895812034606934
+            },
+            {
+              "id": 15,
+              "token": "0",
+              "bytes": [
+                48
+              ],
+              "logprob": -8.017844200134277
+            },
+            {
+              "id": 22,
+              "token": "7",
+              "bytes": [
+                55
+              ],
+              "logprob": -8.060198783874512
+            },
+            {
+              "id": 23,
+              "token": "8",
+              "bytes": [
+                56
+              ],
+              "logprob": -8.317486763000488
+            },
+            {
+              "id": 3391,
+              "token": "43",
+              "bytes": [
+                52,
+                51
+              ],
+              "logprob": -8.49341869354248
+            },
+            {
+              "id": 843,
+              "token": "32",
+              "bytes": [
+                51,
+                50
+              ],
+              "logprob": -8.704541206359863
+            },
+            {
+              "id": 2983,
+              "token": "42",
+              "bytes": [
+                52,
+                50
+              ],
+              "logprob": -8.805380821228027
+            },
+            {
+              "id": 3,
+              "token": "$",
+              "bytes": [
+                36
+              ],
+              "logprob": -8.898234367370605
+            },
+            {
+              "id": 1544,
+              "token": "27",
+              "bytes": [
+                50,
+                55
+              ],
+              "logprob": -8.964614868164062
+            },
+            {
+              "id": 845,
+              "token": "16",
+              "bytes": [
+                49,
+                54
+              ],
+              "logprob": -9.151866912841797
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "add_special": true,
+    "text_prompt": true,
+    "tokens": [
+      128000,
+      128000,
+      128006,
+      882,
+      128007,
+      271,
+      3923,
+      1587,
+      420,
+      13325,
+      220,
+      18,
+      2082,
+      1194,
+      5380,
+      64,
+      5941,
+      16,
+      11,
+      17,
+      5378,
+      293,
+      25222,
+      26,
+      293,
+      2102,
+      7,
+      18,
+      1237,
+      1194,
+      7046,
+      2948,
+      1192,
+      36227,
+      1193,
+      279,
+      4839,
+      4320,
+      48116,
+      11,
+      2085,
+      16540,
+      13,
+      128009,
+      128006,
+      78191,
+      128007,
+      271
+    ],
+    "response": {
+      "index": 0,
+      "content": "``",
+      "tokens": [],
+      "id_slot": 0,
+      "stop": true,
+      "model": "${APW_MODEL}",
+      "tokens_predicted": 1,
+      "tokens_evaluated": 48,
+      "generation_settings": {
+        "seed": 4294967295,
+        "temperature": 0.0,
+        "dynatemp_range": 0.0,
+        "dynatemp_exponent": 1.0,
+        "top_k": 40,
+        "top_p": 0.949999988079071,
+        "min_p": 0.05000000074505806,
+        "top_n_sigma": -1.0,
+        "xtc_probability": 0.0,
+        "xtc_threshold": 0.10000000149011612,
+        "typical_p": 1.0,
+        "repeat_last_n": 64,
+        "repeat_penalty": 1.0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "dry_multiplier": 0.0,
+        "dry_base": 1.75,
+        "dry_allowed_length": 2,
+        "dry_penalty_last_n": 64,
+        "dry_sequence_breakers": [
+          "\n",
+          ":",
+          "\"",
+          "*"
+        ],
+        "mirostat": 0,
+        "mirostat_tau": 5.0,
+        "mirostat_eta": 0.10000000149011612,
+        "adaptive_target": -1.0,
+        "adaptive_decay": 0.8999999761581421,
+        "stop": [],
+        "max_tokens": 1,
+        "n_predict": 1,
+        "n_keep": 0,
+        "n_discard": 0,
+        "ignore_eos": false,
+        "stream": false,
+        "logit_bias": [],
+        "n_probs": 20,
+        "min_keep": 0,
+        "grammar": "",
+        "grammar_lazy": false,
+        "grammar_triggers": [],
+        "preserved_tokens": [],
+        "chat_format": "Content-only",
+        "reasoning_format": "deepseek",
+        "reasoning_in_content": false,
+        "generation_prompt": "",
+        "samplers": [
+          "penalties",
+          "dry",
+          "top_n_sigma",
+          "top_k",
+          "typ_p",
+          "top_p",
+          "min_p",
+          "xtc",
+          "temperature"
+        ],
+        "speculative.types": "none",
+        "timings_per_token": false,
+        "post_sampling_probs": false,
+        "backend_sampling": false,
+        "lora": []
+      },
+      "prompt": "<|begin_of_text|><|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhat does this Python 3 code print?\na=[1,2]; b=a; b.append(3); print(len(a))\nGive only the exact answer/output, without explanation.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+      "has_new_line": false,
+      "truncated": false,
+      "stop_type": "limit",
+      "stopping_word": "",
+      "tokens_cached": 48,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 48,
+        "prompt_ms": 11.545,
+        "prompt_per_token_ms": 0.24052083333333332,
+        "prompt_per_second": 4157.644001732352,
+        "predicted_n": 1,
+        "predicted_ms": 0.001,
+        "predicted_per_token_ms": 0.0,
+        "predicted_per_second": 0.0
+      },
+      "completion_probabilities": [
+        {
+          "id": 14196,
+          "token": "``",
+          "bytes": [
+            96,
+            96
+          ],
+          "logprob": -0.4010440409183502,
+          "top_logprobs": [
+            {
+              "id": 14196,
+              "token": "``",
+              "bytes": [
+                96,
+                96
+              ],
+              "logprob": -0.4010440409183502
+            },
+            {
+              "id": 19,
+              "token": "4",
+              "bytes": [
+                52
+              ],
+              "logprob": -1.6147185564041138
+            },
+            {
+              "id": 17,
+              "token": "2",
+              "bytes": [
+                50
+              ],
+              "logprob": -2.9356911182403564
+            },
+            {
+              "id": 63,
+              "token": "`",
+              "bytes": [
+                96
+              ],
+              "logprob": -3.481900453567505
+            },
+            {
+              "id": 18,
+              "token": "3",
+              "bytes": [
+                51
+              ],
+              "logprob": -3.5273830890655518
+            },
+            {
+              "id": 16,
+              "token": "1",
+              "bytes": [
+                49
+              ],
+              "logprob": -5.075055122375488
+            },
+            {
+              "id": 74694,
+              "token": "```",
+              "bytes": [
+                96,
+                96,
+                96
+              ],
+              "logprob": -5.430222511291504
+            },
+            {
+              "id": 20,
+              "token": "5",
+              "bytes": [
+                53
+              ],
+              "logprob": -6.40347957611084
+            },
+            {
+              "id": 58,
+              "token": "[",
+              "bytes": [
+                91
+              ],
+              "logprob": -6.604128837585449
+            },
+            {
+              "id": 1958,
+              "token": "34",
+              "bytes": [
+                51,
+                52
+              ],
+              "logprob": -7.762049674987793
+            },
+            {
+              "id": 21,
+              "token": "6",
+              "bytes": [
+                54
+              ],
+              "logprob": -7.895812034606934
+            },
+            {
+              "id": 15,
+              "token": "0",
+              "bytes": [
+                48
+              ],
+              "logprob": -8.017844200134277
+            },
+            {
+              "id": 22,
+              "token": "7",
+              "bytes": [
+                55
+              ],
+              "logprob": -8.060198783874512
+            },
+            {
+              "id": 23,
+              "token": "8",
+              "bytes": [
+                56
+              ],
+              "logprob": -8.317486763000488
+            },
+            {
+              "id": 3391,
+              "token": "43",
+              "bytes": [
+                52,
+                51
+              ],
+              "logprob": -8.49341869354248
+            },
+            {
+              "id": 843,
+              "token": "32",
+              "bytes": [
+                51,
+                50
+              ],
+              "logprob": -8.704541206359863
+            },
+            {
+              "id": 2983,
+              "token": "42",
+              "bytes": [
+                52,
+                50
+              ],
+              "logprob": -8.805380821228027
+            },
+            {
+              "id": 3,
+              "token": "$",
+              "bytes": [
+                36
+              ],
+              "logprob": -8.898234367370605
+            },
+            {
+              "id": 1544,
+              "token": "27",
+              "bytes": [
+                50,
+                55
+              ],
+              "logprob": -8.964614868164062
+            },
+            {
+              "id": 845,
+              "token": "16",
+              "bytes": [
+                49,
+                54
+              ],
+              "logprob": -9.151866912841797
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

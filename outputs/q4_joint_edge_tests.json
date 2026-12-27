@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "edge_roundtrips": 44,
+  "synthetic_positive_control": {
+    "source": "Two real tensors copied into four layers; explicitly synthetic, not a real model result.",
+    "shared_independent": {
+      "bytes": 4095953,
+      "source_bytes": 4718592,
+      "saving_pct": 13.195440504286026,
+      "mode": 0,
+      "table_bytes": 8192,
+      "metadata_bytes": 105974,
+      "bit_exact": true,
+      "decode_seconds_single": 0.10736679999990884,
+      "dependencies": "no other matrix"
+    },
+    "previous_layer": {
+      "bytes": 1316366,
+      "source_bytes": 4718592,
+      "saving_pct": 72.10256788465712,
+      "mode": 2,
+      "table_bytes": 131072,
+      "metadata_bytes": 105974,
+      "bit_exact": true,
+      "decode_seconds_single": 0.5042660999997679,
+      "dependencies": "previous layer"
+    }
+  }
+}

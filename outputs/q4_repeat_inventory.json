@@ -1,0 +1,296 @@
+{
+  "status": "completed",
+  "tensors": [
+    {
+      "name": "ffn_gate",
+      "source_bytes": 33030144,
+      "code_patterns": [
+        {
+          "source_bytes": 29360128,
+          "groups": 14680064,
+          "bytes_per_group": 2,
+          "unique_groups": 65535,
+          "repeat_occurrences": 14614529,
+          "max_frequency": 1868,
+          "reference_bits": 16,
+          "dictionary_bytes": 131070,
+          "reference_bytes": 29360128,
+          "serialized_bytes": 29491226,
+          "bit_exact": true,
+          "weights_per_pattern": 4
+        },
+        {
+          "source_bytes": 29360128,
+          "groups": 7340032,
+          "bytes_per_group": 4,
+          "unique_groups": 7310321,
+          "repeat_occurrences": 29711,
+          "max_frequency": 3,
+          "reference_bits": 23,
+          "dictionary_bytes": 29241284,
+          "reference_bytes": 21102592,
+          "serialized_bytes": 50343904,
+          "bit_exact": true,
+          "weights_per_pattern": 8
+        },
+        {
+          "source_bytes": 29360128,
+          "groups": 3670016,
+          "bytes_per_group": 8,
+          "unique_groups": 3670016,
+          "repeat_occurrences": 0,
+          "max_frequency": 1,
+          "reference_bits": 22,
+          "dictionary_bytes": 29360128,
+          "reference_bytes": 10092544,
+          "serialized_bytes": 39452700,
+          "bit_exact": true,
+          "weights_per_pattern": 16
+        },
+        {
+          "source_bytes": 29360128,
+          "groups": 1835008,
+          "bytes_per_group": 16,
+          "unique_groups": 1835008,
+          "repeat_occurrences": 0,
+          "max_frequency": 1,
+          "reference_bits": 21,
+          "dictionary_bytes": 29360128,
+          "reference_bytes": 4816896,
+          "serialized_bytes": 34177052,
+          "bit_exact": true,
+          "weights_per_pattern": 32
+        }
+      ],
+      "native_blocks": {
+        "source_bytes": 33030144,
+        "groups": 229376,
+        "bytes_per_group": 144,
+        "unique_groups": 229376,
+        "repeat_occurrences": 0,
+        "max_frequency": 1,
+        "reference_bits": 18,
+        "dictionary_bytes": 33030144,
+        "reference_bytes": 516096,
+        "serialized_bytes": 33546268,
+        "bit_exact": true
+      },
+      "metadata": {
+        "source_bytes": 3670016,
+        "groups": 229376,
+        "bytes_per_group": 16,
+        "unique_groups": 229376,
+        "repeat_occurrences": 0,
+        "max_frequency": 1,
+        "reference_bits": 18,
+        "dictionary_bytes": 3670016,
+        "reference_bytes": 516096,
+        "serialized_bytes": 4186140,
+        "bit_exact": true
+      },
+      "exact_fp32_values": {
+        "count": 58720256,
+        "unique_values": 1381481,
+        "fixed_reference_bits": 21,
+        "dictionary_bytes": 5525924,
+        "fixed_reference_bytes": 154140672,
+        "marginal_entropy_bits": 18.865297334607313,
+        "scope": "Counts and accounting for a simple global dictionary; not a universal compression bound."
+      }
+    },
+    {
+      "name": "ffn_up",
+      "source_bytes": 33030144,
+      "code_patterns": [
+        {
+          "source_bytes": 29360128,
+          "groups": 14680064,
+          "bytes_per_group": 2,
+          "unique_groups": 65536,
+          "repeat_occurrences": 14614528,
+          "max_frequency": 1956,
+          "reference_bits": 16,
+          "dictionary_bytes": 131072,
+          "reference_bytes": 29360128,
+          "serialized_bytes": 29491228,
+          "bit_exact": true,
+          "weights_per_pattern": 4
+        },
+        {
+          "source_bytes": 29360128,
+          "groups": 7340032,
+          "bytes_per_group": 4,
+          "unique_groups": 7310104,
+          "repeat_occurrences": 29928,
+          "max_frequency": 4,
+          "reference_bits": 23,
+          "dictionary_bytes": 29240416,
+          "reference_bytes": 21102592,
+          "serialized_bytes": 50343036,
+          "bit_exact": true,
+          "weights_per_pattern": 8
+        },
+        {
+          "source_bytes": 29360128,
+          "groups": 3670016,
+          "bytes_per_group": 8,
+          "unique_groups": 3670016,
+          "repeat_occurrences": 0,
+          "max_frequency": 1,
+          "reference_bits": 22,
+          "dictionary_bytes": 29360128,
+          "reference_bytes": 10092544,
+          "serialized_bytes": 39452700,
+          "bit_exact": true,
+          "weights_per_pattern": 16
+        },
+        {
+          "source_bytes": 29360128,
+          "groups": 1835008,
+          "bytes_per_group": 16,
+          "unique_groups": 1835008,
+          "repeat_occurrences": 0,
+          "max_frequency": 1,
+          "reference_bits": 21,
+          "dictionary_bytes": 29360128,
+          "reference_bytes": 4816896,
+          "serialized_bytes": 34177052,
+          "bit_exact": true,
+          "weights_per_pattern": 32
+        }
+      ],
+      "native_blocks": {
+        "source_bytes": 33030144,
+        "groups": 229376,
+        "bytes_per_group": 144,
+        "unique_groups": 229376,
+        "repeat_occurrences": 0,
+        "max_frequency": 1,
+        "reference_bits": 18,
+        "dictionary_bytes": 33030144,
+        "reference_bytes": 516096,
+        "serialized_bytes": 33546268,
+        "bit_exact": true
+      },
+      "metadata": {
+        "source_bytes": 3670016,
+        "groups": 229376,
+        "bytes_per_group": 16,
+        "unique_groups": 229376,
+        "repeat_occurrences": 0,
+        "max_frequency": 1,
+        "reference_bits": 18,
+        "dictionary_bytes": 3670016,
+        "reference_bytes": 516096,
+        "serialized_bytes": 4186140,
+        "bit_exact": true
+      },
+      "exact_fp32_values": {
+        "count": 58720256,
+        "unique_values": 1126772,
+        "fixed_reference_bits": 21,
+        "dictionary_bytes": 4507088,
+        "fixed_reference_bytes": 154140672,
+        "marginal_entropy_bits": 18.649312506384454,
+        "scope": "Counts and accounting for a simple global dictionary; not a universal compression bound."
+      }
+    },
+    {
+      "name": "ffn_down",
+      "source_bytes": 33030144,
+      "code_patterns": [
+        {
+          "source_bytes": 29360128,
+          "groups": 14680064,
+          "bytes_per_group": 2,
+          "unique_groups": 65536,
+          "repeat_occurrences": 14614528,
+          "max_frequency": 1979,
+          "reference_bits": 16,
+          "dictionary_bytes": 131072,
+          "reference_bytes": 29360128,
+          "serialized_bytes": 29491228,
+          "bit_exact": true,
+          "weights_per_pattern": 4
+        },
+        {
+          "source_bytes": 29360128,
+          "groups": 7340032,
+          "bytes_per_group": 4,
+          "unique_groups": 7309595,
+          "repeat_occurrences": 30437,
+          "max_frequency": 4,
+          "reference_bits": 23,
+          "dictionary_bytes": 29238380,
+          "reference_bytes": 21102592,
+          "serialized_bytes": 50341000,
+          "bit_exact": true,
+          "weights_per_pattern": 8
+        },
+        {
+          "source_bytes": 29360128,
+          "groups": 3670016,
+          "bytes_per_group": 8,
+          "unique_groups": 3670016,
+          "repeat_occurrences": 0,
+          "max_frequency": 1,
+          "reference_bits": 22,
+          "dictionary_bytes": 29360128,
+          "reference_bytes": 10092544,
+          "serialized_bytes": 39452700,
+          "bit_exact": true,
+          "weights_per_pattern": 16
+        },
+        {
+          "source_bytes": 29360128,
+          "groups": 1835008,
+          "bytes_per_group": 16,
+          "unique_groups": 1835008,
+          "repeat_occurrences": 0,
+          "max_frequency": 1,
+          "reference_bits": 21,
+          "dictionary_bytes": 29360128,
+          "reference_bytes": 4816896,
+          "serialized_bytes": 34177052,
+          "bit_exact": true,
+          "weights_per_pattern": 32
+        }
+      ],
+      "native_blocks": {
+        "source_bytes": 33030144,
+        "groups": 229376,
+        "bytes_per_group": 144,
+        "unique_groups": 229376,
+        "repeat_occurrences": 0,
+        "max_frequency": 1,
+        "reference_bits": 18,
+        "dictionary_bytes": 33030144,
+        "reference_bytes": 516096,
+        "serialized_bytes": 33546268,
+        "bit_exact": true
+      },
+      "metadata": {
+        "source_bytes": 3670016,
+        "groups": 229376,
+        "bytes_per_group": 16,
+        "unique_groups": 229376,
+        "repeat_occurrences": 0,
+        "max_frequency": 1,
+        "reference_bits": 18,
+        "dictionary_bytes": 3670016,
+        "reference_bytes": 516096,
+        "serialized_bytes": 4186140,
+        "bit_exact": true
+      },
+      "exact_fp32_values": {
+        "count": 58720256,
+        "unique_values": 1113767,
+        "fixed_reference_bits": 21,
+        "dictionary_bytes": 4455068,
+        "fixed_reference_bytes": 154140672,
+        "marginal_entropy_bits": 18.62907345689837,
+        "scope": "Counts and accounting for a simple global dictionary; not a universal compression bound."
+      }
+    }
+  ]
+}

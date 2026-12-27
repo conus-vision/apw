@@ -1,0 +1,1033 @@
+{
+  "status": "completed",
+  "config": {
+    "version": 1,
+    "expert_domains": [
+      "programming",
+      "arithmetic"
+    ],
+    "teacher_source": "original Q4_K_M",
+    "train_per_domain": 64,
+    "dev_per_domain": 24,
+    "calibration_per_domain": 8,
+    "seed": 92417,
+    "restore_candidates": 16,
+    "maximum_restored_chunks": 8,
+    "maximum_extra_native_bytes": 24000000,
+    "chunk_groups": 16384,
+    "restore_format": "Original Q4_K groups",
+    "base": "protected30",
+    "adapter_rank": 8,
+    "distillation_epochs": 2,
+    "distillation_batch_size": 4,
+    "maximum_learning_rate": 0.0005,
+    "selection": "Verified teacher answers; development answer NLL only; fresh and previous heldout answers excluded.",
+    "scope": "Precision restoration pilot on the same 80 FFN tensors; other quantized matrices remain at their original precision. Not a test of ternarizing every model tensor."
+  },
+  "calibration_ids": [
+    "recovery_train_programming_175",
+    "recovery_train_programming_136",
+    "recovery_train_programming_91",
+    "recovery_train_programming_52",
+    "recovery_train_programming_172",
+    "recovery_train_programming_191",
+    "recovery_train_programming_94",
+    "recovery_train_programming_120",
+    "recovery_train_arithmetic_248",
+    "recovery_train_arithmetic_374",
+    "recovery_train_arithmetic_361",
+    "recovery_train_arithmetic_251",
+    "recovery_train_arithmetic_192",
+    "recovery_train_arithmetic_211",
+    "recovery_train_arithmetic_203",
+    "recovery_train_arithmetic_210"
+  ],
+  "candidates": [
+    {
+      "tensor": "blk.18.ffn_down.weight",
+      "begin_group": 212992,
+      "end_group": 229376,
+      "extra_native_bytes": 899046,
+      "screen_score": 4.796013541346556e-09,
+      "teacher_nll": 0.9692060927213249,
+      "improvement": 0.019371585320618223,
+      "gain_per_byte": 2.154682332229744e-08
+    },
+    {
+      "tensor": "blk.4.ffn_down.weight",
+      "begin_group": 81920,
+      "end_group": 98304,
+      "extra_native_bytes": 850908,
+      "screen_score": 4.778460767637342e-09,
+      "teacher_nll": 0.9710629572302608,
+      "improvement": 0.01751472081168226,
+      "gain_per_byte": 2.0583565804625483e-08
+    },
+    {
+      "tensor": "blk.18.ffn_down.weight",
+      "begin_group": 147456,
+      "end_group": 163840,
+      "extra_native_bytes": 903774,
+      "screen_score": 4.778240113759883e-09,
+      "teacher_nll": 0.9974008697574421,
+      "improvement": -0.008823191715499057,
+      "gain_per_byte": -9.762608478999238e-09
+    },
+    {
+      "tensor": "blk.18.ffn_down.weight",
+      "begin_group": 65536,
+      "end_group": 81920,
+      "extra_native_bytes": 898384,
+      "screen_score": 4.774308475251762e-09,
+      "teacher_nll": 0.9883282366445509,
+      "improvement": 0.0002494413973921361,
+      "gain_per_byte": 2.776556543662132e-10
+    },
+    {
+      "tensor": "blk.4.ffn_down.weight",
+      "begin_group": 147456,
+      "end_group": 163840,
+      "extra_native_bytes": 847154,
+      "screen_score": 4.773484152189333e-09,
+      "teacher_nll": 0.9853746118181843,
+      "improvement": 0.003203066223758766,
+      "gain_per_byte": 3.780972790966891e-09
+    },
+    {
+      "tensor": "blk.4.ffn_down.weight",
+      "begin_group": 32768,
+      "end_group": 49152,
+      "extra_native_bytes": 851926,
+      "screen_score": 4.770677548996036e-09,
+      "teacher_nll": 0.9843047235981893,
+      "improvement": 0.0042729544437537514,
+      "gain_per_byte": 5.015640376926812e-09
+    },
+    {
+      "tensor": "blk.18.ffn_down.weight",
+      "begin_group": 131072,
+      "end_group": 147456,
+      "extra_native_bytes": 895378,
+      "screen_score": 4.769935585028972e-09,
+      "teacher_nll": 0.9816825041326426,
+      "improvement": 0.0068951739093005004,
+      "gain_per_byte": 7.700852499503562e-09
+    },
+    {
+      "tensor": "blk.18.ffn_down.weight",
+      "begin_group": 180224,
+      "end_group": 196608,
+      "extra_native_bytes": 892780,
+      "screen_score": 4.767275626144143e-09,
+      "teacher_nll": 0.9914848935806145,
+      "improvement": -0.0029072155386714593,
+      "gain_per_byte": -3.2563627530538985e-09
+    },
+    {
+      "tensor": "blk.20.ffn_down.weight",
+      "begin_group": 81920,
+      "end_group": 98304,
+      "extra_native_bytes": 798000,
+      "screen_score": 4.765846915916542e-09,
+      "teacher_nll": 0.9995225344674062,
+      "improvement": -0.010944856425463168,
+      "gain_per_byte": -1.371535892915184e-08
+    },
+    {
+      "tensor": "blk.4.ffn_down.weight",
+      "begin_group": 65536,
+      "end_group": 81920,
+      "extra_native_bytes": 845606,
+      "screen_score": 4.765081005707726e-09,
+      "teacher_nll": 0.9998716186668913,
+      "improvement": -0.011293940624948262,
+      "gain_per_byte": -1.3356031798435988e-08
+    },
+    {
+      "tensor": "blk.18.ffn_down.weight",
+      "begin_group": 16384,
+      "end_group": 32768,
+      "extra_native_bytes": 907402,
+      "screen_score": 4.764530690572306e-09,
+      "teacher_nll": 1.0193979477478285,
+      "improvement": -0.030820269705885472,
+      "gain_per_byte": -3.396539759212066e-08
+    },
+    {
+      "tensor": "blk.18.ffn_down.weight",
+      "begin_group": 81920,
+      "end_group": 98304,
+      "extra_native_bytes": 906898,
+      "screen_score": 4.764496187136586e-09,
+      "teacher_nll": 0.9714032189320709,
+      "improvement": 0.017174459109872142,
+      "gain_per_byte": 1.893758626645129e-08
+    },
+    {
+      "tensor": "blk.17.ffn_down.weight",
+      "begin_group": 212992,
+      "end_group": 229376,
+      "extra_native_bytes": 869614,
+      "screen_score": 4.7644564917618085e-09,
+      "teacher_nll": 1.0075774000862898,
+      "improvement": -0.018999722044346745,
+      "gain_per_byte": -2.184845465269274e-08
+    },
+    {
+      "tensor": "blk.17.ffn_down.weight",
+      "begin_group": 65536,
+      "end_group": 81920,
+      "extra_native_bytes": 872190,
+      "screen_score": 4.761850754346156e-09,
+      "teacher_nll": 0.9756902466386052,
+      "improvement": 0.012887431403337923,
+      "gain_per_byte": 1.4775944924085261e-08
+    },
+    {
+      "tensor": "blk.20.ffn_down.weight",
+      "begin_group": 180224,
+      "end_group": 196608,
+      "extra_native_bytes": 793086,
+      "screen_score": 4.760099422090443e-09,
+      "teacher_nll": 0.9974256647845446,
+      "improvement": -0.008847986742601566,
+      "gain_per_byte": -1.1156402638051316e-08
+    },
+    {
+      "tensor": "blk.20.ffn_down.weight",
+      "begin_group": 212992,
+      "end_group": 229376,
+      "extra_native_bytes": 788598,
+      "screen_score": 4.758259384360991e-09,
+      "teacher_nll": 0.9778711194709196,
+      "improvement": 0.010706558571023428,
+      "gain_per_byte": 1.3576700132416552e-08
+    }
+  ],
+  "prefixes": [
+    {
+      "chunks": 1,
+      "extra_native_bytes": 899046,
+      "teacher_nll": 0.9692060927213249
+    },
+    {
+      "chunks": 2,
+      "extra_native_bytes": 1749954,
+      "teacher_nll": 0.9522008183649031
+    },
+    {
+      "chunks": 4,
+      "extra_native_bytes": 3529042,
+      "teacher_nll": 0.9241837662155346
+    },
+    {
+      "chunks": 8,
+      "extra_native_bytes": 6912098,
+      "teacher_nll": 0.9020076525413384
+    }
+  ],
+  "scope": "Actual source-Q4 restoration in the same 80 FFN tensors; complete-model answer loss on teacher training examples. Not semantic ownership of weights, and not whole-model aggressive quantization.",
+  "baseline_teacher_nll": 0.9885776780419431,
+  "baseline_repeat_nll": 0.9885776780419431,
+  "chosen": [
+    {
+      "tensor": "blk.18.ffn_down.weight",
+      "begin_group": 212992,
+      "end_group": 229376,
+      "extra_native_bytes": 899046,
+      "screen_score": 4.796013541346556e-09,
+      "teacher_nll": 0.9692060927213249,
+      "improvement": 0.019371585320618223,
+      "gain_per_byte": 2.154682332229744e-08
+    },
+    {
+      "tensor": "blk.4.ffn_down.weight",
+      "begin_group": 81920,
+      "end_group": 98304,
+      "extra_native_bytes": 850908,
+      "screen_score": 4.778460767637342e-09,
+      "teacher_nll": 0.9710629572302608,
+      "improvement": 0.01751472081168226,
+      "gain_per_byte": 2.0583565804625483e-08
+    },
+    {
+      "tensor": "blk.18.ffn_down.weight",
+      "begin_group": 81920,
+      "end_group": 98304,
+      "extra_native_bytes": 906898,
+      "screen_score": 4.764496187136586e-09,
+      "teacher_nll": 0.9714032189320709,
+      "improvement": 0.017174459109872142,
+      "gain_per_byte": 1.893758626645129e-08
+    },
+    {
+      "tensor": "blk.17.ffn_down.weight",
+      "begin_group": 65536,
+      "end_group": 81920,
+      "extra_native_bytes": 872190,
+      "screen_score": 4.761850754346156e-09,
+      "teacher_nll": 0.9756902466386052,
+      "improvement": 0.012887431403337923,
+      "gain_per_byte": 1.4775944924085261e-08
+    },
+    {
+      "tensor": "blk.20.ffn_down.weight",
+      "begin_group": 212992,
+      "end_group": 229376,
+      "extra_native_bytes": 788598,
+      "screen_score": 4.758259384360991e-09,
+      "teacher_nll": 0.9778711194709196,
+      "improvement": 0.010706558571023428,
+      "gain_per_byte": 1.3576700132416552e-08
+    },
+    {
+      "tensor": "blk.18.ffn_down.weight",
+      "begin_group": 131072,
+      "end_group": 147456,
+      "extra_native_bytes": 895378,
+      "screen_score": 4.769935585028972e-09,
+      "teacher_nll": 0.9816825041326426,
+      "improvement": 0.0068951739093005004,
+      "gain_per_byte": 7.700852499503562e-09
+    },
+    {
+      "tensor": "blk.4.ffn_down.weight",
+      "begin_group": 32768,
+      "end_group": 49152,
+      "extra_native_bytes": 851926,
+      "screen_score": 4.770677548996036e-09,
+      "teacher_nll": 0.9843047235981893,
+      "improvement": 0.0042729544437537514,
+      "gain_per_byte": 5.015640376926812e-09
+    },
+    {
+      "tensor": "blk.4.ffn_down.weight",
+      "begin_group": 147456,
+      "end_group": 163840,
+      "extra_native_bytes": 847154,
+      "screen_score": 4.773484152189333e-09,
+      "teacher_nll": 0.9853746118181843,
+      "improvement": 0.003203066223758766,
+      "gain_per_byte": 3.780972790966891e-09
+    }
+  ],
+  "chosen_teacher_nll": 0.9020076525413384,
+  "group_counts": [
+    9187214,
+    5992962,
+    2898442,
+    271462
+  ],
+  "changed_groups": 130125,
+  "extra_native_bytes": 6912098,
+  "elapsed_s": 174.5612258000001,
+  "render": {
+    "name": "teacher_restore",
+    "evaluation_GGUF_bytes": 11673568384,
+    "changed_tensors": 80,
+    "unselected_bit_exact": true,
+    "reference": false,
+    "elapsed_s": 91.80746649999855
+  },
+  "reference": [
+    {
+      "id": "recovery_train_programming_175",
+      "tokens": [
+        128000,
+        128006,
+        882,
+        128007,
+        271,
+        3923,
+        1587,
+        420,
+        13325,
+        220,
+        18,
+        2082,
+        1194,
+        5380,
+        67,
+        16160,
+        87,
+        794,
+        1691,
+        1359,
+        88,
+        794,
+        19,
+        11308,
+        1194,
+        1528,
+        673,
+        446,
+        89,
+        498,
+        220,
+        19,
+        1192,
+        36227,
+        1193,
+        279,
+        4839,
+        4320,
+        48116,
+        11,
+        2085,
+        16540,
+        13,
+        128009,
+        128006,
+        78191,
+        128007,
+        271
+      ],
+      "native_top": [
+        {
+          "id": 63,
+          "token": "`",
+          "bytes": [
+            96
+          ],
+          "logprob": -0.47357961535453796
+        },
+        {
+          "id": 19,
+          "token": "4",
+          "bytes": [
+            52
+          ],
+          "logprob": -1.9781153202056885
+        },
+        {
+          "id": 1691,
+          "token": "21",
+          "bytes": [
+            50,
+            49
+          ],
+          "logprob": -2.472627878189087
+        },
+        {
+          "id": 6,
+          "token": "'",
+          "bytes": [
+            39
+          ],
+          "logprob": -3.359487771987915
+        },
+        {
+          "id": 4155,
+          "token": "None",
+          "bytes": [
+            78,
+            111,
+            110,
+            101
+          ],
+          "logprob": -4.02207612991333
+        }
+      ]
+    },
+    {
+      "id": "recovery_train_programming_91",
+      "tokens": [
+        128000,
+        128006,
+        882,
+        128007,
+        271,
+        3923,
+        1587,
+        420,
+        13325,
+        220,
+        18,
+        2082,
+        1194,
+        5380,
+        1374,
+        45486,
+        2625,
+        1032,
+        11,
+        24,
+        11,
+        21,
+        11147,
+        36227,
+        1193,
+        279,
+        4839,
+        4320,
+        48116,
+        11,
+        2085,
+        16540,
+        13,
+        128009,
+        128006,
+        78191,
+        128007,
+        271
+      ],
+      "native_top": [
+        {
+          "id": 58,
+          "token": "[",
+          "bytes": [
+            91
+          ],
+          "logprob": -0.09153914451599121
+        },
+        {
+          "id": 63,
+          "token": "`",
+          "bytes": [
+            96
+          ],
+          "logprob": -3.0959737300872803
+        },
+        {
+          "id": 14196,
+          "token": "``",
+          "bytes": [
+            96,
+            96
+          ],
+          "logprob": -3.807077169418335
+        },
+        {
+          "id": 78744,
+          "token": " `[",
+          "bytes": [
+            32,
+            96,
+            91
+          ],
+          "logprob": -4.7777533531188965
+        },
+        {
+          "id": 681,
+          "token": "['",
+          "bytes": [
+            91,
+            39
+          ],
+          "logprob": -6.444207668304443
+        }
+      ]
+    },
+    {
+      "id": "recovery_train_programming_172",
+      "tokens": [
+        128000,
+        128006,
+        882,
+        128007,
+        271,
+        3923,
+        1587,
+        420,
+        13325,
+        220,
+        18,
+        2082,
+        1194,
+        5380,
+        1374,
+        59702,
+        2120,
+        9,
+        24,
+        369,
+        865,
+        304,
+        2134,
+        7,
+        19,
+        6054,
+        36227,
+        1193,
+        279,
+        4839,
+        4320,
+        48116,
+        11,
+        2085,
+        16540,
+        13,
+        128009,
+        128006,
+        78191,
+        128007,
+        271
+      ],
+      "native_top": [
+        {
+          "id": 7,
+          "token": "(",
+          "bytes": [
+            40
+          ],
+          "logprob": -0.004174708854407072
+        },
+        {
+          "id": 82656,
+          "token": "`(",
+          "bytes": [
+            96,
+            40
+          ],
+          "logprob": -6.167260646820068
+        },
+        {
+          "id": 27,
+          "token": "<",
+          "bytes": [
+            60
+          ],
+          "logprob": -7.817080974578857
+        },
+        {
+          "id": 1209,
+          "token": "((",
+          "bytes": [
+            40,
+            40
+          ],
+          "logprob": -8.50666332244873
+        },
+        {
+          "id": 29806,
+          "token": "<(",
+          "bytes": [
+            60,
+            40
+          ],
+          "logprob": -8.656195640563965
+        }
+      ]
+    },
+    {
+      "id": "recovery_train_programming_94",
+      "tokens": [
+        128000,
+        128006,
+        882,
+        128007,
+        271,
+        3923,
+        1587,
+        420,
+        13325,
+        220,
+        18,
+        2082,
+        1194,
+        5380,
+        64,
+        5941,
+        508,
+        11,
+        20,
+        11,
+        16,
+        5378,
+        1194,
+        2948,
+        8452,
+        1535,
+        2479,
+        2948,
+        1192,
+        36227,
+        1193,
+        279,
+        4839,
+        4320,
+        48116,
+        11,
+        2085,
+        16540,
+        13,
+        128009,
+        128006,
+        78191,
+        128007,
+        271
+      ],
+      "native_top": [
+        {
+          "id": 63,
+          "token": "`",
+          "bytes": [
+            96
+          ],
+          "logprob": -0.9656366109848022
+        },
+        {
+          "id": 14196,
+          "token": "``",
+          "bytes": [
+            96,
+            96
+          ],
+          "logprob": -1.3621248006820679
+        },
+        {
+          "id": 508,
+          "token": "20",
+          "bytes": [
+            50,
+            48
+          ],
+          "logprob": -1.7912286520004272
+        },
+        {
+          "id": 16,
+          "token": "1",
+          "bytes": [
+            49
+          ],
+          "logprob": -1.8496010303497314
+        },
+        {
+          "id": 20,
+          "token": "5",
+          "bytes": [
+            53
+          ],
+          "logprob": -4.79843282699585
+        }
+      ]
+    },
+    {
+      "id": "recovery_train_arithmetic_248",
+      "tokens": [
+        128000,
+        128006,
+        882,
+        128007,
+        271,
+        3923,
+        374,
+        220,
+        605,
+        53363,
+        5380,
+        36227,
+        1193,
+        279,
+        4839,
+        4320,
+        48116,
+        11,
+        2085,
+        16540,
+        13,
+        128009,
+        128006,
+        78191,
+        128007,
+        271
+      ],
+      "native_top": [
+        {
+          "id": 1041,
+          "token": "100",
+          "bytes": [
+            49,
+            48,
+            48
+          ],
+          "logprob": -0.0013979306677356362
+        },
+        {
+          "id": 4278,
+          "token": "102",
+          "bytes": [
+            49,
+            48,
+            50
+          ],
+          "logprob": -6.89879035949707
+        },
+        {
+          "id": 605,
+          "token": "10",
+          "bytes": [
+            49,
+            48
+          ],
+          "logprob": -8.017070770263672
+        },
+        {
+          "id": 1227,
+          "token": "64",
+          "bytes": [
+            54,
+            52
+          ],
+          "logprob": -10.295463562011719
+        },
+        {
+          "id": 1135,
+          "token": "50",
+          "bytes": [
+            53,
+            48
+          ],
+          "logprob": -12.685647964477539
+        }
+      ]
+    },
+    {
+      "id": "recovery_train_arithmetic_361",
+      "tokens": [
+        128000,
+        128006,
+        882,
+        128007,
+        271,
+        12792,
+        579,
+        220,
+        2983,
+        555,
+        220,
+        17,
+        627,
+        36227,
+        1193,
+        279,
+        4839,
+        4320,
+        48116,
+        11,
+        2085,
+        16540,
+        13,
+        128009,
+        128006,
+        78191,
+        128007,
+        271
+      ],
+      "native_top": [
+        {
+          "id": 1691,
+          "token": "21",
+          "bytes": [
+            50,
+            49
+          ],
+          "logprob": -0.00023934128694236279
+        },
+        {
+          "id": 508,
+          "token": "20",
+          "bytes": [
+            50,
+            48
+          ],
+          "logprob": -8.50328540802002
+        },
+        {
+          "id": 2983,
+          "token": "42",
+          "bytes": [
+            52,
+            50
+          ],
+          "logprob": -11.201748847961426
+        },
+        {
+          "id": 1313,
+          "token": "22",
+          "bytes": [
+            50,
+            50
+          ],
+          "logprob": -11.779419898986816
+        },
+        {
+          "id": 17,
+          "token": "2",
+          "bytes": [
+            50
+          ],
+          "logprob": -12.405577659606934
+        }
+      ]
+    },
+    {
+      "id": "recovery_train_arithmetic_192",
+      "tokens": [
+        128000,
+        128006,
+        882,
+        128007,
+        271,
+        3923,
+        374,
+        220,
+        1135,
+        3346,
+        315,
+        220,
+        6860,
+        5380,
+        36227,
+        1193,
+        279,
+        4839,
+        4320,
+        48116,
+        11,
+        2085,
+        16540,
+        13,
+        128009,
+        128006,
+        78191,
+        128007,
+        271
+      ],
+      "native_top": [
+        {
+          "id": 2031,
+          "token": "70",
+          "bytes": [
+            55,
+            48
+          ],
+          "logprob": -0.0007594130584038794
+        },
+        {
+          "id": 1135,
+          "token": "50",
+          "bytes": [
+            53,
+            48
+          ],
+          "logprob": -7.292595386505127
+        },
+        {
+          "id": 6028,
+          "token": "71",
+          "bytes": [
+            55,
+            49
+          ],
+          "logprob": -9.913227081298828
+        },
+        {
+          "id": 2075,
+          "token": "75",
+          "bytes": [
+            55,
+            53
+          ],
+          "logprob": -12.603178024291992
+        },
+        {
+          "id": 1490,
+          "token": "80",
+          "bytes": [
+            56,
+            48
+          ],
+          "logprob": -12.650445938110352
+        }
+      ]
+    },
+    {
+      "id": "recovery_train_arithmetic_203",
+      "tokens": [
+        128000,
+        128006,
+        882,
+        128007,
+        271,
+        32,
+        3830,
+        5727,
+        220,
+        24,
+        97438,
+        13,
+        2650,
+        1690,
+        97438,
+        527,
+        304,
+        220,
+        17,
+        15039,
+        5380,
+        36227,
+        1193,
+        279,
+        4839,
+        4320,
+        48116,
+        11,
+        2085,
+        16540,
+        13,
+        128009,
+        128006,
+        78191,
+        128007,
+        271
+      ],
+      "native_top": [
+        {
+          "id": 24,
+          "token": "9",
+          "bytes": [
+            57
+          ],
+          "logprob": -0.0460088811814785
+        },
+        {
+          "id": 1544,
+          "token": "27",
+          "bytes": [
+            50,
+            55
+          ],
+          "logprob": -4.437969207763672
+        },
+        {
+          "id": 972,
+          "token": "18",
+          "bytes": [
+            49,
+            56
+          ],
+          "logprob": -4.632030487060547
+        },
+        {
+          "id": 868,
+          "token": "15",
+          "bytes": [
+            49,
+            53
+          ],
+          "logprob": -5.100774765014648
+        },
+        {
+          "id": 17,
+          "token": "2",
+          "bytes": [
+            50
+          ],
+          "logprob": -5.359645843505859
+        }
+      ]
+    }
+  ],
+  "render_completed": true
+}

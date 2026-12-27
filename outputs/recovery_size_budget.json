@@ -1,0 +1,13 @@
+{
+  "original_bytes": 4920738944,
+  "base_compressed_bytes": 3445883710,
+  "adapter_gguf_bytes": 23604160,
+  "adapter_zstd9_bytes": 21672597,
+  "total_with_uncompressed_adapter": 3469487870,
+  "total_with_compressed_adapter": 3467556307,
+  "total_saving_pct": 29.492543508522285,
+  "total_compressed_saving_pct": 29.53179702353257,
+  "adapter_sha256": "7a1ac2443c647006727ff5c7211e83f9afe3eeef54b7be1a023b1b1cdb8f7ecc",
+  "adapter_lossless_roundtrip": true,
+  "scope": "Complete frozen mixed-base representation plus a standalone GGUF adapter, including adapter headers. Expanded evaluation GGUF is not the compact runtime format."
+}

@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "cli_profiles": [
+    0,
+    1,
+    2,
+    0
+  ],
+  "repeat_exact": true,
+  "portable_model_and_adapter_paths": true,
+  "runtime_folder": "${APW_ROOT}/work/llama-vram-build/bin",
+  "model": "${APW_WORK}/llama_vram_v2_q6_to_q3.gguf"
+}

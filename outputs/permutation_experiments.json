@@ -1,0 +1,759 @@
+{
+  "date": "2026-12-27",
+  "source": "real Llama 3.1 8B block 15 SwiGLU, GGUF-derived FP16",
+  "shapes": {
+    "ffn_gate": [
+      14336,
+      4096
+    ],
+    "ffn_up": [
+      14336,
+      4096
+    ],
+    "ffn_down": [
+      4096,
+      14336
+    ]
+  },
+  "identity": "down[:,p] @ (SiLU(gate[p,:] @ x) * (up[p,:] @ x)) = original output",
+  "results": [
+    {
+      "name": "original",
+      "max_abs_ffn_output_difference": 8.326672684688674e-17,
+      "output_allclose": true,
+      "runtime_coordinate_map_bytes": 0,
+      "sampled_down_weights": 1835008,
+      "dictionary32": {
+        "kind": "local_dictionary",
+        "block": 32,
+        "bits": 4,
+        "n": 1835008,
+        "unique_per_block_mean": 13.025530133928571,
+        "unique_per_block_max": 16,
+        "codebook_bytes": 1493872,
+        "offset_bytes": 229380,
+        "bytes": 2640760,
+        "bpw": 11.512799944196429
+      },
+      "anchor8": {
+        "kind": "anchor_residual",
+        "low_bits": 8,
+        "anchor_bits": 7,
+        "anchor_count": 100,
+        "bits": 15,
+        "n": 1835008,
+        "bytes": 3440844,
+        "bpw": 15.000889369419642
+      },
+      "direct_delta_no_map": [
+        {
+          "block": 64,
+          "bits": 16,
+          "bytes": 3842056,
+          "bpw": 16.750034877232142,
+          "exception_count": 0,
+          "map_bytes": 0,
+          "roundtrip_exact": true
+        },
+        {
+          "block": 256,
+          "bits": 16,
+          "bytes": 3713032,
+          "bpw": 16.187534877232142,
+          "exception_count": 0,
+          "map_bytes": 0,
+          "roundtrip_exact": true
+        },
+        {
+          "block": 1024,
+          "bits": 16,
+          "bytes": 3680776,
+          "bpw": 16.046909877232142,
+          "exception_count": 0,
+          "map_bytes": 0,
+          "roundtrip_exact": true
+        }
+      ],
+      "sorted_delta": [
+        {
+          "block": 64,
+          "delta_bits": 10,
+          "n": 1835008,
+          "exception_count": 87327,
+          "exception_fraction": 0.04758943830217634,
+          "payload_bytes": 2815108,
+          "map_bytes": 1376260,
+          "total_bytes": 4191368,
+          "payload_bpw": 12.272896902901786,
+          "map_bpw": 6.000017438616071,
+          "total_bpw": 18.272914341517858
+        },
+        {
+          "block": 256,
+          "delta_bits": 8,
+          "n": 1835008,
+          "exception_count": 92626,
+          "exception_fraction": 0.05047716413225446,
+          "payload_bytes": 2248528,
+          "map_bytes": 1835012,
+          "total_bytes": 4083540,
+          "payload_bpw": 9.802804129464286,
+          "map_bpw": 8.000017438616071,
+          "total_bpw": 17.802821568080358
+        },
+        {
+          "block": 1024,
+          "delta_bits": 6,
+          "n": 1835008,
+          "exception_count": 98670,
+          "exception_fraction": 0.05377088274274554,
+          "payload_bytes": 1781696,
+          "map_bytes": 2293764,
+          "total_bytes": 4075460,
+          "payload_bpw": 7.767578125,
+          "map_bpw": 10.000017438616071,
+          "total_bpw": 17.767595563616073
+        }
+      ],
+      "gate_up_local_compression_note": "Rows are only permuted; per-row aligned local codec sizes are unchanged."
+    },
+    {
+      "name": "columns_by_mean",
+      "max_abs_ffn_output_difference": 9.71445146547012e-17,
+      "output_allclose": true,
+      "runtime_coordinate_map_bytes": 0,
+      "sampled_down_weights": 1835008,
+      "dictionary32": {
+        "kind": "local_dictionary",
+        "block": 32,
+        "bits": 5,
+        "n": 1835008,
+        "unique_per_block_mean": 31.861275809151785,
+        "unique_per_block_max": 32,
+        "codebook_bytes": 3654106,
+        "offset_bytes": 229380,
+        "bytes": 5030370,
+        "bpw": 21.930672781808035
+      },
+      "anchor8": {
+        "kind": "anchor_residual",
+        "low_bits": 8,
+        "anchor_bits": 7,
+        "anchor_count": 100,
+        "bits": 15,
+        "n": 1835008,
+        "bytes": 3440844,
+        "bpw": 15.000889369419642
+      },
+      "direct_delta_no_map": [
+        {
+          "block": 64,
+          "bits": 16,
+          "bytes": 3842056,
+          "bpw": 16.750034877232142,
+          "exception_count": 0,
+          "map_bytes": 0,
+          "roundtrip_exact": true
+        },
+        {
+          "block": 256,
+          "bits": 16,
+          "bytes": 3713032,
+          "bpw": 16.187534877232142,
+          "exception_count": 0,
+          "map_bytes": 0,
+          "roundtrip_exact": true
+        },
+        {
+          "block": 1024,
+          "bits": 16,
+          "bytes": 3680776,
+          "bpw": 16.046909877232142,
+          "exception_count": 0,
+          "map_bytes": 0,
+          "roundtrip_exact": true
+        }
+      ],
+      "sorted_delta": [
+        {
+          "block": 64,
+          "delta_bits": 10,
+          "n": 1835008,
+          "exception_count": 86203,
+          "exception_fraction": 0.04697690691266741,
+          "payload_bytes": 2810612,
+          "map_bytes": 1376260,
+          "total_bytes": 4186872,
+          "payload_bpw": 12.2532958984375,
+          "map_bpw": 6.000017438616071,
+          "total_bpw": 18.253313337053573
+        },
+        {
+          "block": 256,
+          "delta_bits": 8,
+          "n": 1835008,
+          "exception_count": 90572,
+          "exception_fraction": 0.049357822963169644,
+          "payload_bytes": 2240312,
+          "map_bytes": 1835012,
+          "total_bytes": 4075324,
+          "payload_bpw": 9.766985212053571,
+          "map_bpw": 8.000017438616071,
+          "total_bpw": 17.767002650669642
+        },
+        {
+          "block": 1024,
+          "delta_bits": 6,
+          "n": 1835008,
+          "exception_count": 95292,
+          "exception_fraction": 0.051930018833705356,
+          "payload_bytes": 1768184,
+          "map_bytes": 2293764,
+          "total_bytes": 4061948,
+          "payload_bpw": 7.708670479910714,
+          "map_bpw": 10.000017438616071,
+          "total_bpw": 17.708687918526785
+        }
+      ],
+      "gate_up_local_compression_note": "Rows are only permuted; per-row aligned local codec sizes are unchanged."
+    },
+    {
+      "name": "columns_by_energy",
+      "max_abs_ffn_output_difference": 6.938893903907228e-17,
+      "output_allclose": true,
+      "runtime_coordinate_map_bytes": 0,
+      "sampled_down_weights": 1835008,
+      "dictionary32": {
+        "kind": "local_dictionary",
+        "block": 32,
+        "bits": 5,
+        "n": 1835008,
+        "unique_per_block_mean": 31.858067103794642,
+        "unique_per_block_max": 32,
+        "codebook_bytes": 3653738,
+        "offset_bytes": 229380,
+        "bytes": 5030002,
+        "bpw": 21.929068429129465
+      },
+      "anchor8": {
+        "kind": "anchor_residual",
+        "low_bits": 8,
+        "anchor_bits": 7,
+        "anchor_count": 100,
+        "bits": 15,
+        "n": 1835008,
+        "bytes": 3440844,
+        "bpw": 15.000889369419642
+      },
+      "direct_delta_no_map": [
+        {
+          "block": 64,
+          "bits": 16,
+          "bytes": 3842056,
+          "bpw": 16.750034877232142,
+          "exception_count": 0,
+          "map_bytes": 0,
+          "roundtrip_exact": true
+        },
+        {
+          "block": 256,
+          "bits": 16,
+          "bytes": 3713032,
+          "bpw": 16.187534877232142,
+          "exception_count": 0,
+          "map_bytes": 0,
+          "roundtrip_exact": true
+        },
+        {
+          "block": 1024,
+          "bits": 16,
+          "bytes": 3680776,
+          "bpw": 16.046909877232142,
+          "exception_count": 0,
+          "map_bytes": 0,
+          "roundtrip_exact": true
+        }
+      ],
+      "sorted_delta": [
+        {
+          "block": 64,
+          "delta_bits": 10,
+          "n": 1835008,
+          "exception_count": 85774,
+          "exception_fraction": 0.04674312046595982,
+          "payload_bytes": 2808896,
+          "map_bytes": 1376260,
+          "total_bytes": 4185156,
+          "payload_bpw": 12.245814732142858,
+          "map_bpw": 6.000017438616071,
+          "total_bpw": 18.245832170758927
+        },
+        {
+          "block": 256,
+          "delta_bits": 8,
+          "n": 1835008,
+          "exception_count": 89903,
+          "exception_fraction": 0.04899324689592634,
+          "payload_bytes": 2237636,
+          "map_bytes": 1835012,
+          "total_bytes": 4072648,
+          "payload_bpw": 9.755318777901786,
+          "map_bpw": 8.000017438616071,
+          "total_bpw": 17.755336216517858
+        },
+        {
+          "block": 1024,
+          "delta_bits": 6,
+          "n": 1835008,
+          "exception_count": 94552,
+          "exception_fraction": 0.05152675083705357,
+          "payload_bytes": 1765224,
+          "map_bytes": 2293764,
+          "total_bytes": 4058988,
+          "payload_bpw": 7.695765904017857,
+          "map_bpw": 10.000017438616071,
+          "total_bpw": 17.695783342633927
+        }
+      ],
+      "gate_up_local_compression_note": "Rows are only permuted; per-row aligned local codec sizes are unchanged."
+    },
+    {
+      "name": "columns_by_principal_component",
+      "max_abs_ffn_output_difference": 1.1102230246251565e-16,
+      "output_allclose": true,
+      "runtime_coordinate_map_bytes": 0,
+      "sampled_down_weights": 1835008,
+      "dictionary32": {
+        "kind": "local_dictionary",
+        "block": 32,
+        "bits": 5,
+        "n": 1835008,
+        "unique_per_block_mean": 31.854788643973215,
+        "unique_per_block_max": 32,
+        "codebook_bytes": 3653362,
+        "offset_bytes": 229380,
+        "bytes": 5029626,
+        "bpw": 21.92742919921875
+      },
+      "anchor8": {
+        "kind": "anchor_residual",
+        "low_bits": 8,
+        "anchor_bits": 7,
+        "anchor_count": 100,
+        "bits": 15,
+        "n": 1835008,
+        "bytes": 3440844,
+        "bpw": 15.000889369419642
+      },
+      "direct_delta_no_map": [
+        {
+          "block": 64,
+          "bits": 16,
+          "bytes": 3842056,
+          "bpw": 16.750034877232142,
+          "exception_count": 0,
+          "map_bytes": 0,
+          "roundtrip_exact": true
+        },
+        {
+          "block": 256,
+          "bits": 16,
+          "bytes": 3713032,
+          "bpw": 16.187534877232142,
+          "exception_count": 0,
+          "map_bytes": 0,
+          "roundtrip_exact": true
+        },
+        {
+          "block": 1024,
+          "bits": 16,
+          "bytes": 3680776,
+          "bpw": 16.046909877232142,
+          "exception_count": 0,
+          "map_bytes": 0,
+          "roundtrip_exact": true
+        }
+      ],
+      "sorted_delta": [
+        {
+          "block": 64,
+          "delta_bits": 10,
+          "n": 1835008,
+          "exception_count": 85926,
+          "exception_fraction": 0.046825953892299106,
+          "payload_bytes": 2809504,
+          "map_bytes": 1376260,
+          "total_bytes": 4185764,
+          "payload_bpw": 12.248465401785714,
+          "map_bpw": 6.000017438616071,
+          "total_bpw": 18.248482840401785
+        },
+        {
+          "block": 256,
+          "delta_bits": 8,
+          "n": 1835008,
+          "exception_count": 90401,
+          "exception_fraction": 0.04926463535853794,
+          "payload_bytes": 2239628,
+          "map_bytes": 1835012,
+          "total_bytes": 4074640,
+          "payload_bpw": 9.764003208705358,
+          "map_bpw": 8.000017438616071,
+          "total_bpw": 17.764020647321427
+        },
+        {
+          "block": 1024,
+          "delta_bits": 6,
+          "n": 1835008,
+          "exception_count": 95201,
+          "exception_fraction": 0.05188042776925223,
+          "payload_bytes": 1767820,
+          "map_bytes": 2293764,
+          "total_bytes": 4061584,
+          "payload_bpw": 7.707083565848214,
+          "map_bpw": 10.000017438616071,
+          "total_bpw": 17.707101004464285
+        }
+      ],
+      "gate_up_local_compression_note": "Rows are only permuted; per-row aligned local codec sizes are unchanged."
+    },
+    {
+      "name": "columns_by_morton_four_components",
+      "max_abs_ffn_output_difference": 9.71445146547012e-17,
+      "output_allclose": true,
+      "runtime_coordinate_map_bytes": 0,
+      "sampled_down_weights": 1835008,
+      "dictionary32": {
+        "kind": "local_dictionary",
+        "block": 32,
+        "bits": 5,
+        "n": 1835008,
+        "unique_per_block_mean": 31.861049107142858,
+        "unique_per_block_max": 32,
+        "codebook_bytes": 3654080,
+        "offset_bytes": 229380,
+        "bytes": 5030344,
+        "bpw": 21.930559430803573
+      },
+      "anchor8": {
+        "kind": "anchor_residual",
+        "low_bits": 8,
+        "anchor_bits": 7,
+        "anchor_count": 100,
+        "bits": 15,
+        "n": 1835008,
+        "bytes": 3440844,
+        "bpw": 15.000889369419642
+      },
+      "direct_delta_no_map": [
+        {
+          "block": 64,
+          "bits": 16,
+          "bytes": 3842056,
+          "bpw": 16.750034877232142,
+          "exception_count": 0,
+          "map_bytes": 0,
+          "roundtrip_exact": true
+        },
+        {
+          "block": 256,
+          "bits": 16,
+          "bytes": 3713032,
+          "bpw": 16.187534877232142,
+          "exception_count": 0,
+          "map_bytes": 0,
+          "roundtrip_exact": true
+        },
+        {
+          "block": 1024,
+          "bits": 16,
+          "bytes": 3680776,
+          "bpw": 16.046909877232142,
+          "exception_count": 0,
+          "map_bytes": 0,
+          "roundtrip_exact": true
+        }
+      ],
+      "sorted_delta": [
+        {
+          "block": 64,
+          "delta_bits": 10,
+          "n": 1835008,
+          "exception_count": 85978,
+          "exception_fraction": 0.04685429164341518,
+          "payload_bytes": 2809712,
+          "map_bytes": 1376260,
+          "total_bytes": 4185972,
+          "payload_bpw": 12.249372209821429,
+          "map_bpw": 6.000017438616071,
+          "total_bpw": 18.2493896484375
+        },
+        {
+          "block": 256,
+          "delta_bits": 8,
+          "n": 1835008,
+          "exception_count": 90759,
+          "exception_fraction": 0.04945972987583706,
+          "payload_bytes": 2241060,
+          "map_bytes": 1835012,
+          "total_bytes": 4076072,
+          "payload_bpw": 9.770246233258929,
+          "map_bpw": 8.000017438616071,
+          "total_bpw": 17.770263671875
+        },
+        {
+          "block": 1024,
+          "delta_bits": 6,
+          "n": 1835008,
+          "exception_count": 95506,
+          "exception_fraction": 0.05204663957868304,
+          "payload_bytes": 1769040,
+          "map_bytes": 2293764,
+          "total_bytes": 4062804,
+          "payload_bpw": 7.71240234375,
+          "map_bpw": 10.000017438616071,
+          "total_bpw": 17.712419782366073
+        }
+      ],
+      "gate_up_local_compression_note": "Rows are only permuted; per-row aligned local codec sizes are unchanged."
+    },
+    {
+      "name": "groups_of_32_by_magnitude",
+      "max_abs_ffn_output_difference": 1.8041124150158794e-16,
+      "output_allclose": true,
+      "runtime_coordinate_map_bytes": 0,
+      "sampled_down_weights": 1835008,
+      "dictionary32": {
+        "kind": "local_dictionary",
+        "block": 32,
+        "bits": 4,
+        "n": 1835008,
+        "unique_per_block_mean": 13.025530133928571,
+        "unique_per_block_max": 16,
+        "codebook_bytes": 1493872,
+        "offset_bytes": 229380,
+        "bytes": 2640760,
+        "bpw": 11.512799944196429
+      },
+      "anchor8": {
+        "kind": "anchor_residual",
+        "low_bits": 8,
+        "anchor_bits": 7,
+        "anchor_count": 100,
+        "bits": 15,
+        "n": 1835008,
+        "bytes": 3440844,
+        "bpw": 15.000889369419642
+      },
+      "direct_delta_no_map": [
+        {
+          "block": 64,
+          "bits": 16,
+          "bytes": 3842056,
+          "bpw": 16.750034877232142,
+          "exception_count": 0,
+          "map_bytes": 0,
+          "roundtrip_exact": true
+        },
+        {
+          "block": 256,
+          "bits": 16,
+          "bytes": 3713032,
+          "bpw": 16.187534877232142,
+          "exception_count": 0,
+          "map_bytes": 0,
+          "roundtrip_exact": true
+        },
+        {
+          "block": 1024,
+          "bits": 16,
+          "bytes": 3680776,
+          "bpw": 16.046909877232142,
+          "exception_count": 0,
+          "map_bytes": 0,
+          "roundtrip_exact": true
+        }
+      ],
+      "sorted_delta": [
+        {
+          "block": 64,
+          "delta_bits": 10,
+          "n": 1835008,
+          "exception_count": 87142,
+          "exception_fraction": 0.047488621303013394,
+          "payload_bytes": 2814368,
+          "map_bytes": 1376260,
+          "total_bytes": 4190628,
+          "payload_bpw": 12.269670758928571,
+          "map_bpw": 6.000017438616071,
+          "total_bpw": 18.269688197544642
+        },
+        {
+          "block": 256,
+          "delta_bits": 8,
+          "n": 1835008,
+          "exception_count": 92760,
+          "exception_fraction": 0.05055018833705357,
+          "payload_bytes": 2249064,
+          "map_bytes": 1835012,
+          "total_bytes": 4084076,
+          "payload_bpw": 9.805140904017858,
+          "map_bpw": 8.000017438616071,
+          "total_bpw": 17.805158342633927
+        },
+        {
+          "block": 1024,
+          "delta_bits": 6,
+          "n": 1835008,
+          "exception_count": 98479,
+          "exception_fraction": 0.05366679600306919,
+          "payload_bytes": 1780932,
+          "map_bytes": 2293764,
+          "total_bytes": 4074696,
+          "payload_bpw": 7.764247349330357,
+          "map_bpw": 10.000017438616071,
+          "total_bpw": 17.764264787946427
+        }
+      ],
+      "gate_up_local_compression_note": "Rows are only permuted; per-row aligned local codec sizes are unchanged."
+    },
+    {
+      "name": "random_control",
+      "max_abs_ffn_output_difference": 7.632783294297951e-17,
+      "output_allclose": true,
+      "runtime_coordinate_map_bytes": 0,
+      "sampled_down_weights": 1835008,
+      "dictionary32": {
+        "kind": "local_dictionary",
+        "block": 32,
+        "bits": 5,
+        "n": 1835008,
+        "unique_per_block_mean": 31.8626708984375,
+        "unique_per_block_max": 32,
+        "codebook_bytes": 3654266,
+        "offset_bytes": 229380,
+        "bytes": 5030530,
+        "bpw": 21.931370326450892
+      },
+      "anchor8": {
+        "kind": "anchor_residual",
+        "low_bits": 8,
+        "anchor_bits": 7,
+        "anchor_count": 100,
+        "bits": 15,
+        "n": 1835008,
+        "bytes": 3440844,
+        "bpw": 15.000889369419642
+      },
+      "direct_delta_no_map": [
+        {
+          "block": 64,
+          "bits": 16,
+          "bytes": 3842056,
+          "bpw": 16.750034877232142,
+          "exception_count": 0,
+          "map_bytes": 0,
+          "roundtrip_exact": true
+        },
+        {
+          "block": 256,
+          "bits": 16,
+          "bytes": 3713032,
+          "bpw": 16.187534877232142,
+          "exception_count": 0,
+          "map_bytes": 0,
+          "roundtrip_exact": true
+        },
+        {
+          "block": 1024,
+          "bits": 16,
+          "bytes": 3680776,
+          "bpw": 16.046909877232142,
+          "exception_count": 0,
+          "map_bytes": 0,
+          "roundtrip_exact": true
+        }
+      ],
+      "sorted_delta": [
+        {
+          "block": 64,
+          "delta_bits": 10,
+          "n": 1835008,
+          "exception_count": 85756,
+          "exception_fraction": 0.046733311244419644,
+          "payload_bytes": 2808824,
+          "map_bytes": 1376260,
+          "total_bytes": 4185084,
+          "payload_bpw": 12.245500837053571,
+          "map_bpw": 6.000017438616071,
+          "total_bpw": 18.245518275669642
+        },
+        {
+          "block": 256,
+          "delta_bits": 8,
+          "n": 1835008,
+          "exception_count": 90525,
+          "exception_fraction": 0.04933220999581473,
+          "payload_bytes": 2240124,
+          "map_bytes": 1835012,
+          "total_bytes": 4075136,
+          "payload_bpw": 9.766165597098214,
+          "map_bpw": 8.000017438616071,
+          "total_bpw": 17.766183035714285
+        },
+        {
+          "block": 1024,
+          "delta_bits": 6,
+          "n": 1835008,
+          "exception_count": 95483,
+          "exception_fraction": 0.05203410557338169,
+          "payload_bytes": 1768948,
+          "map_bytes": 2293764,
+          "total_bytes": 4062712,
+          "payload_bpw": 7.712001255580357,
+          "map_bpw": 10.000017438616071,
+          "total_bpw": 17.712018694196427
+        }
+      ],
+      "gate_up_local_compression_note": "Rows are only permuted; per-row aligned local codec sizes are unchanged."
+    }
+  ],
+  "independent_sort_counterexample": {
+    "W": [
+      [
+        1.0,
+        100.0
+      ],
+      [
+        100.0,
+        1.0
+      ]
+    ],
+    "x": [
+      2.0,
+      3.0
+    ],
+    "original_y": [
+      302.0,
+      203.0
+    ],
+    "independently_sorted_y_without_compensation": [
+      302.0,
+      302.0
+    ]
+  },
+  "formula_permutation": {
+    "N": 1024,
+    "multiplier": 73,
+    "shift": 19,
+    "inverse_multiplier": 505,
+    "roundtrip_exact": true,
+    "note": "Stores three small parameters but does not sort arbitrary weights."
+  },
+  "limitations": [
+    "Heuristic permutation candidates, not global optimum.",
+    "Size profiles use 128 uniformly sampled rows of down; full FFN functional check uses every channel.",
+    "This FFN symmetry does not automatically authorize arbitrary permutations across attention, residual paths or RoPE.",
+    "No whole-model checkpoint conversion performed."
+  ]
+}

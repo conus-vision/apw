@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "symbol_tree_roundtrips": 18,
+  "matrix_tree_identical_groups": 1,
+  "matrix_tree_distinct_groups": 4
+}

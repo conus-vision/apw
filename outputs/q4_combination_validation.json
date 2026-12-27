@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "transform_roundtrips": 15,
+  "serialized_roundtrips": 15,
+  "fixtures": 3
+}

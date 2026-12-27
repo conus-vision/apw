@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "records": [
+    {
+      "kind": 0,
+      "native_values_equal": true
+    },
+    {
+      "kind": 1,
+      "native_values_equal": true
+    },
+    {
+      "kind": 2,
+      "native_values_equal": true
+    },
+    {
+      "kind": 3,
+      "native_values_equal": true
+    },
+    {
+      "kind": 4,
+      "native_values_equal": true
+    },
+    {
+      "mixed_values_equal": true
+    },
+    {
+      "ans_roundtrip_sizes": [
+        1,
+        31,
+        32,
+        33,
+        511,
+        512,
+        16383,
+        16384,
+        16501
+      ]
+    }
+  ],
+  "owned_peak_bytes": 11374640,
+  "memory": {
+    "free": 22527606784,
+    "total": 24146083840,
+    "used": 1618477056
+  }
+}

@@ -1,0 +1,487 @@
+{
+  "profiles": [
+    {
+      "name": "Llama GGUF-derived FP16; first 1M weights",
+      "n": 1048576,
+      "candidates": [
+        {
+          "kind": "local_dictionary",
+          "block": 16,
+          "bits": 4,
+          "n": 1048576,
+          "unique_per_block_mean": 9.610275268554688,
+          "unique_per_block_max": 14,
+          "codebook_bytes": 1259638,
+          "offset_bytes": 262148,
+          "bytes": 2046078,
+          "bpw": 15.610336303710938
+        },
+        {
+          "kind": "local_dictionary",
+          "block": 32,
+          "bits": 4,
+          "n": 1048576,
+          "unique_per_block_mean": 13.06890869140625,
+          "unique_per_block_max": 16,
+          "codebook_bytes": 856484,
+          "offset_bytes": 131076,
+          "bytes": 1511852,
+          "bpw": 11.534515380859375
+        },
+        {
+          "kind": "local_dictionary",
+          "block": 64,
+          "bits": 5,
+          "n": 1048576,
+          "unique_per_block_mean": 26.07080078125,
+          "unique_per_block_max": 32,
+          "codebook_bytes": 854288,
+          "offset_bytes": 65540,
+          "bytes": 1575192,
+          "bpw": 12.01776123046875
+        },
+        {
+          "kind": "local_dictionary",
+          "block": 128,
+          "bits": 6,
+          "n": 1048576,
+          "unique_per_block_mean": 51.8983154296875,
+          "unique_per_block_max": 61,
+          "codebook_bytes": 850302,
+          "offset_bytes": 32772,
+          "bytes": 1669510,
+          "bpw": 12.737350463867188
+        },
+        {
+          "kind": "local_dictionary",
+          "block": 256,
+          "bits": 7,
+          "n": 1048576,
+          "unique_per_block_mean": 102.88525390625,
+          "unique_per_block_max": 116,
+          "codebook_bytes": 842836,
+          "offset_bytes": 16388,
+          "bytes": 1776732,
+          "bpw": 13.555389404296875
+        },
+        {
+          "kind": "anchor_residual",
+          "low_bits": 4,
+          "anchor_bits": 11,
+          "anchor_count": 1587,
+          "bits": 15,
+          "n": 1048576,
+          "bytes": 1969258,
+          "bpw": 15.024246215820312
+        },
+        {
+          "kind": "anchor_residual",
+          "low_bits": 6,
+          "anchor_bits": 9,
+          "anchor_count": 403,
+          "bits": 15,
+          "n": 1048576,
+          "bytes": 1966890,
+          "bpw": 15.006179809570312
+        },
+        {
+          "kind": "anchor_residual",
+          "low_bits": 8,
+          "anchor_bits": 7,
+          "anchor_count": 104,
+          "bits": 15,
+          "n": 1048576,
+          "bytes": 1966292,
+          "bpw": 15.001617431640625
+        },
+        {
+          "kind": "anchor_residual",
+          "low_bits": 10,
+          "anchor_bits": 5,
+          "anchor_count": 26,
+          "bits": 15,
+          "n": 1048576,
+          "bytes": 1966136,
+          "bpw": 15.00042724609375
+        },
+        {
+          "kind": "anchor_residual",
+          "low_bits": 12,
+          "anchor_bits": 3,
+          "anchor_count": 8,
+          "bits": 15,
+          "n": 1048576,
+          "bytes": 1966100,
+          "bpw": 15.000152587890625
+        }
+      ]
+    },
+    {
+      "name": "Synthetic Gaussian FP16 control; not a trained LLM",
+      "n": 1048576,
+      "candidates": [
+        {
+          "kind": "local_dictionary",
+          "block": 16,
+          "bits": 4,
+          "n": 1048576,
+          "unique_per_block_mean": 15.98651123046875,
+          "unique_per_block_max": 16,
+          "codebook_bytes": 2095384,
+          "offset_bytes": 262148,
+          "bytes": 2881824,
+          "bpw": 21.986572265625
+        },
+        {
+          "kind": "local_dictionary",
+          "block": 32,
+          "bits": 5,
+          "n": 1048576,
+          "unique_per_block_mean": 31.941986083984375,
+          "unique_per_block_max": 32,
+          "codebook_bytes": 2093350,
+          "offset_bytes": 131076,
+          "bytes": 2879790,
+          "bpw": 21.971054077148438
+        },
+        {
+          "kind": "local_dictionary",
+          "block": 64,
+          "bits": 6,
+          "n": 1048576,
+          "unique_per_block_mean": 63.76922607421875,
+          "unique_per_block_max": 64,
+          "codebook_bytes": 2089590,
+          "offset_bytes": 65540,
+          "bytes": 2941566,
+          "bpw": 22.442367553710938
+        },
+        {
+          "kind": "local_dictionary",
+          "block": 128,
+          "bits": 7,
+          "n": 1048576,
+          "unique_per_block_mean": 127.0869140625,
+          "unique_per_block_max": 128,
+          "codebook_bytes": 2082192,
+          "offset_bytes": 32772,
+          "bytes": 3032472,
+          "bpw": 23.13592529296875
+        },
+        {
+          "kind": "local_dictionary",
+          "block": 256,
+          "bits": 8,
+          "n": 1048576,
+          "unique_per_block_mean": 252.375732421875,
+          "unique_per_block_max": 256,
+          "codebook_bytes": 2067462,
+          "offset_bytes": 16388,
+          "bytes": 3132430,
+          "bpw": 23.898544311523438
+        },
+        {
+          "kind": "anchor_residual",
+          "low_bits": 4,
+          "anchor_bits": 11,
+          "anchor_count": 1468,
+          "bits": 15,
+          "n": 1048576,
+          "bytes": 1969020,
+          "bpw": 15.022430419921875
+        },
+        {
+          "kind": "anchor_residual",
+          "low_bits": 6,
+          "anchor_bits": 9,
+          "anchor_count": 369,
+          "bits": 15,
+          "n": 1048576,
+          "bytes": 1966822,
+          "bpw": 15.005661010742188
+        },
+        {
+          "kind": "anchor_residual",
+          "low_bits": 8,
+          "anchor_bits": 7,
+          "anchor_count": 93,
+          "bits": 15,
+          "n": 1048576,
+          "bytes": 1966270,
+          "bpw": 15.001449584960938
+        },
+        {
+          "kind": "anchor_residual",
+          "low_bits": 10,
+          "anchor_bits": 5,
+          "anchor_count": 24,
+          "bits": 15,
+          "n": 1048576,
+          "bytes": 1966132,
+          "bpw": 15.000396728515625
+        },
+        {
+          "kind": "anchor_residual",
+          "low_bits": 12,
+          "anchor_bits": 3,
+          "anchor_count": 6,
+          "bits": 15,
+          "n": 1048576,
+          "bytes": 1966096,
+          "bpw": 15.0001220703125
+        }
+      ]
+    },
+    {
+      "name": "MiniLM original FP32 checkpoint rounded to FP16; non-GGUF control",
+      "n": 1769472,
+      "candidates": [
+        {
+          "kind": "local_dictionary",
+          "block": 16,
+          "bits": 4,
+          "n": 1769472,
+          "unique_per_block_mean": 15.986870659722221,
+          "unique_per_block_max": 16,
+          "codebook_bytes": 3536040,
+          "offset_bytes": 442372,
+          "bytes": 4863152,
+          "bpw": 21.986906828703702
+        },
+        {
+          "kind": "local_dictionary",
+          "block": 32,
+          "bits": 5,
+          "n": 1769472,
+          "unique_per_block_mean": 31.945457175925927,
+          "unique_per_block_max": 32,
+          "codebook_bytes": 3532912,
+          "offset_bytes": 221188,
+          "bytes": 4860024,
+          "bpw": 21.972764756944443
+        },
+        {
+          "kind": "local_dictionary",
+          "block": 64,
+          "bits": 6,
+          "n": 1769472,
+          "unique_per_block_mean": 63.777090567129626,
+          "unique_per_block_max": 64,
+          "codebook_bytes": 3526618,
+          "offset_bytes": 110596,
+          "bytes": 4964322,
+          "bpw": 22.44430881076389
+        },
+        {
+          "kind": "local_dictionary",
+          "block": 128,
+          "bits": 7,
+          "n": 1769472,
+          "unique_per_block_mean": 127.095703125,
+          "unique_per_block_max": 128,
+          "codebook_bytes": 3513942,
+          "offset_bytes": 55300,
+          "bytes": 5117534,
+          "bpw": 23.13699905960648
+        },
+        {
+          "kind": "local_dictionary",
+          "block": 256,
+          "bits": 8,
+          "n": 1769472,
+          "unique_per_block_mean": 252.44097222222223,
+          "unique_per_block_max": 256,
+          "codebook_bytes": 3489744,
+          "offset_bytes": 27652,
+          "bytes": 5286872,
+          "bpw": 23.90259693287037
+        },
+        {
+          "kind": "anchor_residual",
+          "low_bits": 4,
+          "anchor_bits": 11,
+          "anchor_count": 1833,
+          "bits": 15,
+          "n": 1769472,
+          "bytes": 3321430,
+          "bpw": 15.01659252025463
+        },
+        {
+          "kind": "anchor_residual",
+          "low_bits": 6,
+          "anchor_bits": 9,
+          "anchor_count": 471,
+          "bits": 15,
+          "n": 1769472,
+          "bytes": 3318706,
+          "bpw": 15.004276982060185
+        },
+        {
+          "kind": "anchor_residual",
+          "low_bits": 8,
+          "anchor_bits": 7,
+          "anchor_count": 123,
+          "bits": 15,
+          "n": 1769472,
+          "bytes": 3318010,
+          "bpw": 15.001130280671296
+        },
+        {
+          "kind": "anchor_residual",
+          "low_bits": 10,
+          "anchor_bits": 6,
+          "anchor_count": 33,
+          "bits": 16,
+          "n": 1769472,
+          "bytes": 3539014,
+          "bpw": 16.000316478587962
+        },
+        {
+          "kind": "anchor_residual",
+          "low_bits": 12,
+          "anchor_bits": 4,
+          "anchor_count": 9,
+          "bits": 16,
+          "n": 1769472,
+          "bytes": 3538966,
+          "bpw": 16.000099464699073
+        }
+      ]
+    }
+  ],
+  "validation": [
+    {
+      "n": 1048576,
+      "all_roundtrips_exact": true
+    },
+    {
+      "n": 1048576,
+      "all_roundtrips_exact": true
+    },
+    {
+      "n": 1769472,
+      "all_roundtrips_exact": true
+    }
+  ],
+  "full_matrix_candidates": [
+    {
+      "kind": "local_dictionary",
+      "block": 16,
+      "bits": 4,
+      "n": 16777216,
+      "unique_per_block_mean": 9.603058815002441,
+      "unique_per_block_max": 15,
+      "codebook_bytes": 20139074,
+      "offset_bytes": 4194308,
+      "bytes": 32721994,
+      "bpw": 15.603062629699707
+    },
+    {
+      "kind": "local_dictionary",
+      "block": 32,
+      "bits": 4,
+      "n": 16777216,
+      "unique_per_block_mean": 13.063234329223633,
+      "unique_per_block_max": 16,
+      "codebook_bytes": 13697794,
+      "offset_bytes": 2097156,
+      "bytes": 24183562,
+      "bpw": 11.531620979309082
+    },
+    {
+      "kind": "local_dictionary",
+      "block": 64,
+      "bits": 5,
+      "n": 16777216,
+      "unique_per_block_mean": 26.06285858154297,
+      "unique_per_block_max": 32,
+      "codebook_bytes": 13664444,
+      "offset_bytes": 1048580,
+      "bytes": 25198788,
+      "bpw": 12.015718460083008
+    },
+    {
+      "kind": "local_dictionary",
+      "block": 128,
+      "bits": 6,
+      "n": 16777216,
+      "unique_per_block_mean": 51.88011932373047,
+      "unique_per_block_max": 62,
+      "codebook_bytes": 13600062,
+      "offset_bytes": 524292,
+      "bytes": 26707270,
+      "bpw": 12.735018730163574
+    },
+    {
+      "kind": "local_dictionary",
+      "block": 256,
+      "bits": 7,
+      "n": 16777216,
+      "unique_per_block_mean": 102.80374145507812,
+      "unique_per_block_max": 119,
+      "codebook_bytes": 13474692,
+      "offset_bytes": 262148,
+      "bytes": 28416908,
+      "bpw": 13.550237655639648
+    },
+    {
+      "kind": "anchor_residual",
+      "low_bits": 4,
+      "anchor_bits": 11,
+      "anchor_count": 1692,
+      "bits": 15,
+      "n": 16777216,
+      "bytes": 31460668,
+      "bpw": 15.001615524291992
+    },
+    {
+      "kind": "anchor_residual",
+      "low_bits": 6,
+      "anchor_bits": 9,
+      "anchor_count": 433,
+      "bits": 15,
+      "n": 16777216,
+      "bytes": 31458150,
+      "bpw": 15.000414848327637
+    },
+    {
+      "kind": "anchor_residual",
+      "low_bits": 8,
+      "anchor_bits": 7,
+      "anchor_count": 110,
+      "bits": 15,
+      "n": 16777216,
+      "bytes": 31457504,
+      "bpw": 15.000106811523438
+    },
+    {
+      "kind": "anchor_residual",
+      "low_bits": 10,
+      "anchor_bits": 5,
+      "anchor_count": 28,
+      "bits": 15,
+      "n": 16777216,
+      "bytes": 31457340,
+      "bpw": 15.000028610229492
+    },
+    {
+      "kind": "anchor_residual",
+      "low_bits": 12,
+      "anchor_bits": 3,
+      "anchor_count": 8,
+      "bits": 15,
+      "n": 16777216,
+      "bytes": 31457300,
+      "bpw": 15.000009536743164
+    }
+  ],
+  "MiniLM_tensor_names": [
+    "encoder.layer.0.attention.output.dense.weight",
+    "encoder.layer.0.attention.self.key.weight",
+    "encoder.layer.0.attention.self.query.weight",
+    "encoder.layer.0.attention.self.value.weight",
+    "encoder.layer.0.intermediate.dense.weight",
+    "encoder.layer.0.output.dense.weight"
+  ],
+  "note": "No coordinate map; original order is preserved. These codecs preserve FP16 bits exactly. FP16 preprocessing is not exact preservation of the source FP32/GGUF."
+}

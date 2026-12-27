@@ -1,0 +1,19 @@
+{
+  "forced_modes": {
+    "raw16": 32,
+    "constant": 8,
+    "key_base": 32,
+    "numeric_base": 24,
+    "linear_code": 23,
+    "quadratic_code": 19,
+    "adjacent_delta": 19,
+    "local_dictionary": 32,
+    "exponent_dictionary": 32,
+    "linear_numeric": 22,
+    "endpoint_grid": 32,
+    "fitted_affine_grid": 32
+  },
+  "coefficient_fixtures": 4,
+  "whole_file_fixtures": 2,
+  "passed": true
+}

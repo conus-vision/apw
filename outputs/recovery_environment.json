@@ -1,0 +1,14 @@
+{
+  "python": "3.13.1 (tags/v3.13.1:0671451, Dec  3 2024, 19:06:28) [MSC v.1942 64 bit (AMD64)]",
+  "torch": "2.9.0+cpu",
+  "torch_cuda_available": false,
+  "os": "Windows",
+  "gpu": "NVIDIA GeForce RTX 4090, 23028 MiB, 621.47",
+  "host_ram_bytes": 66197352448,
+  "training_backend": "CPU PyTorch autograd with FP16 cuBLAS GEMMs and FP32 accumulations via installed Ollama CUDA 12 DLLs",
+  "unavailable_routes": [
+    "WSL returned access denied",
+    "pip CUDA wheel network socket blocked (WinError 10013)"
+  ],
+  "global_packages_modified": false
+}

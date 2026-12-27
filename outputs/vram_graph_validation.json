@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "first_token_match": true,
+  "build_s": 0.6009890000023006,
+  "prefill_s": 15.175325100000919,
+  "decode_tps": 2.464844538557824,
+  "memory": {
+    "cuda": {
+      "free": 18702401536,
+      "total": 24146083840,
+      "used": 5443682304
+    },
+    "owned_live": 3790724947,
+    "owned_peak": 3790724947,
+    "uploaded": 3607526559,
+    "downloaded": 40,
+    "dxgi_status": 0,
+    "dxgi": {
+      "local_used": 4198498304,
+      "local_budget": 22900899840,
+      "local_reservable": 11584667648,
+      "nonlocal_used": 79691776,
+      "nonlocal_budget": 32293369856,
+      "nonlocal_reservable": 16280902656
+    },
+    "allocation_categories": {
+      "compressed_or_native_weights": 3512243735,
+      "page_descriptors": 4424672,
+      "selectors_ranks_specs": 13799376,
+      "ANS_tables": 9895936,
+      "norm_parameters": 1064960,
+      "rope_parameters": 256,
+      "precision_patch_native": 18874368,
+      "patch_descriptors": 128,
+      "math_specs": 36816,
+      "both_adapters_fp16": 47185920,
+      "native_scratch": 24084480,
+      "planar_scratch": 24084480,
+      "activation_buffers": 783392,
+      "activation_half": 28688,
+      "argmax": 4,
+      "KV_FP32": 134217728,
+      "token_position_state": 8
+    },
+    "mode": "mixed_ans",
+    "profile": "base",
+    "context": 512,
+    "fused": true,
+    "cache_kind": "none",
+    "cache_allocated": 0,
+    "counters": {
+      "weight_requests": 36597,
+      "native_hits": 0,
+      "fp16_hits": 0,
+      "entropy_decodes": 36597,
+      "dequantizations": 0
+    },
+    "weight_upload_bytes_since_ready": 0,
+    "token_position_upload_bytes": 384,
+    "cuda_graphs": 2
+  }
+}

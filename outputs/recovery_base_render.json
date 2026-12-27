@@ -1,0 +1,8 @@
+{
+  "name": "protected30",
+  "evaluation_GGUF_bytes": 11673568384,
+  "changed_tensors": 80,
+  "unselected_bit_exact": true,
+  "reference": false,
+  "elapsed_s": 71.48983729999964
+}

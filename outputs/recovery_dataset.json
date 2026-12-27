@@ -1,0 +1,7623 @@
+{
+  "version": 1,
+  "seed_policy": "Fixed independent seeds; exact question text disjoint from all previous questions and across splits.",
+  "method": "Synthetic Python outputs are executed locally; arithmetic answers are constructed. English exact short answers. Same template families span splits with different inputs: in-distribution pilot, not a broad capability benchmark.",
+  "questions": [
+    {
+      "id": "recovery_train_programming_0",
+      "split": "train",
+      "domain": "programming",
+      "family": 0,
+      "question": "What does this Python 3 code print?\na=list(range(21)); print(a[-6:])",
+      "choices": [
+        "[15, 16, 17, 18, 19, 20]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_1",
+      "split": "train",
+      "domain": "programming",
+      "family": 1,
+      "question": "What does this Python 3 code print?\nprint(sum(x for x in range(2) if x % 6 == 0))",
+      "choices": [
+        "0",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_2",
+      "split": "train",
+      "domain": "programming",
+      "family": 2,
+      "question": "What does this Python 3 code print?\nd={x:x*x for x in range(26)}; print(d[16])",
+      "choices": [
+        "256",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_3",
+      "split": "train",
+      "domain": "programming",
+      "family": 3,
+      "question": "What does this Python 3 code print?\na=[20,21,22]; b=list(a); b.pop(); print(len(a), len(b))",
+      "choices": [
+        "3 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_4",
+      "split": "train",
+      "domain": "programming",
+      "family": 4,
+      "question": "What does this Python 3 code print?\nprint(31 // 7, 31 % 7)",
+      "choices": [
+        "4 3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_5",
+      "split": "train",
+      "domain": "programming",
+      "family": 5,
+      "question": "What does this Python 3 code print?\nprint(\"gabca\".replace(\"a\", \"x\", 10))",
+      "choices": [
+        "gxbcx",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_6",
+      "split": "train",
+      "domain": "programming",
+      "family": 6,
+      "question": "What does this Python 3 code print?\nprint(len(set([19,20,19,22,20])))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_7",
+      "split": "train",
+      "domain": "programming",
+      "family": 7,
+      "question": "What does this Python 3 code print?\nprint([x+15 for x in range(1)])",
+      "choices": [
+        "[15]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_8",
+      "split": "train",
+      "domain": "programming",
+      "family": 8,
+      "question": "What does this Python 3 code print?\na=[14,6]; b=a; b.append(2); print(len(a))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_9",
+      "split": "train",
+      "domain": "programming",
+      "family": 9,
+      "question": "What does this Python 3 code print?\nprint([21,3,5,22,4][1:4:2])",
+      "choices": [
+        "[3, 22]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_10",
+      "split": "train",
+      "domain": "programming",
+      "family": 10,
+      "question": "What does this Python 3 code print?\nprint(18 + 2 * 1)",
+      "choices": [
+        "20",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_11",
+      "split": "train",
+      "domain": "programming",
+      "family": 11,
+      "question": "What does this Python 3 code print?\nprint(sorted([13,10,7]))",
+      "choices": [
+        "[7, 10, 13]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_12",
+      "split": "train",
+      "domain": "programming",
+      "family": 12,
+      "question": "What does this Python 3 code print?\nprint(tuple(x*5 for x in range(7)))",
+      "choices": [
+        "(0, 5, 10, 15, 20, 25, 30)",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_13",
+      "split": "train",
+      "domain": "programming",
+      "family": 13,
+      "question": "What does this Python 3 code print?\nprint(\"fxy\" * 1)",
+      "choices": [
+        "fxy",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_14",
+      "split": "train",
+      "domain": "programming",
+      "family": 14,
+      "question": "What does this Python 3 code print?\na=[15,2,4]; print(a.pop(), len(a))",
+      "choices": [
+        "4 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_15",
+      "split": "train",
+      "domain": "programming",
+      "family": 15,
+      "question": "What does this Python 3 code print?\nd={\"x\":18,\"y\":5}; print(d.get(\"z\", 6))",
+      "choices": [
+        "6",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_16",
+      "split": "train",
+      "domain": "programming",
+      "family": 0,
+      "question": "What does this Python 3 code print?\na=list(range(18)); print(a[-6:])",
+      "choices": [
+        "[12, 13, 14, 15, 16, 17]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_17",
+      "split": "train",
+      "domain": "programming",
+      "family": 1,
+      "question": "What does this Python 3 code print?\nprint(sum(x for x in range(5) if x % 10 == 0))",
+      "choices": [
+        "0",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_18",
+      "split": "train",
+      "domain": "programming",
+      "family": 2,
+      "question": "What does this Python 3 code print?\nd={x:x*x for x in range(19)}; print(d[15])",
+      "choices": [
+        "225",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_19",
+      "split": "train",
+      "domain": "programming",
+      "family": 3,
+      "question": "What does this Python 3 code print?\na=[16,17,18]; b=list(a); b.pop(); print(len(a), len(b))",
+      "choices": [
+        "3 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_20",
+      "split": "train",
+      "domain": "programming",
+      "family": 4,
+      "question": "What does this Python 3 code print?\nprint(30 // 6, 30 % 6)",
+      "choices": [
+        "5 0",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_21",
+      "split": "train",
+      "domain": "programming",
+      "family": 5,
+      "question": "What does this Python 3 code print?\nprint(\"eabca\".replace(\"a\", \"x\", 2))",
+      "choices": [
+        "exbcx",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_22",
+      "split": "train",
+      "domain": "programming",
+      "family": 6,
+      "question": "What does this Python 3 code print?\nprint(len(set([22,23,22,29,23])))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_23",
+      "split": "train",
+      "domain": "programming",
+      "family": 7,
+      "question": "What does this Python 3 code print?\nprint([x+12 for x in range(7)])",
+      "choices": [
+        "[12, 13, 14, 15, 16, 17, 18]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_24",
+      "split": "train",
+      "domain": "programming",
+      "family": 8,
+      "question": "What does this Python 3 code print?\na=[15,6]; b=a; b.append(1); print(len(a))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_25",
+      "split": "train",
+      "domain": "programming",
+      "family": 9,
+      "question": "What does this Python 3 code print?\nprint([16,10,7,17,11][1:4:2])",
+      "choices": [
+        "[10, 17]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_26",
+      "split": "train",
+      "domain": "programming",
+      "family": 10,
+      "question": "What does this Python 3 code print?\nprint(20 + 8 * 2)",
+      "choices": [
+        "36",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_27",
+      "split": "train",
+      "domain": "programming",
+      "family": 11,
+      "question": "What does this Python 3 code print?\nprint(sorted([12,4,4]))",
+      "choices": [
+        "[4, 4, 12]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_28",
+      "split": "train",
+      "domain": "programming",
+      "family": 12,
+      "question": "What does this Python 3 code print?\nprint(tuple(x*7 for x in range(7)))",
+      "choices": [
+        "(0, 7, 14, 21, 28, 35, 42)",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_29",
+      "split": "train",
+      "domain": "programming",
+      "family": 13,
+      "question": "What does this Python 3 code print?\nprint(\"exy\" * 1)",
+      "choices": [
+        "exy",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_30",
+      "split": "train",
+      "domain": "programming",
+      "family": 14,
+      "question": "What does this Python 3 code print?\na=[12,8,3]; print(a.pop(), len(a))",
+      "choices": [
+        "3 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_31",
+      "split": "train",
+      "domain": "programming",
+      "family": 15,
+      "question": "What does this Python 3 code print?\nd={\"x\":12,\"y\":2}; print(d.get(\"z\", 7))",
+      "choices": [
+        "7",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_32",
+      "split": "train",
+      "domain": "programming",
+      "family": 0,
+      "question": "What does this Python 3 code print?\na=list(range(11)); print(a[-1:])",
+      "choices": [
+        "[10]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_33",
+      "split": "train",
+      "domain": "programming",
+      "family": 1,
+      "question": "What does this Python 3 code print?\nprint(sum(x for x in range(10) if x % 5 == 0))",
+      "choices": [
+        "5",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_34",
+      "split": "train",
+      "domain": "programming",
+      "family": 2,
+      "question": "What does this Python 3 code print?\nd={x:x*x for x in range(30)}; print(d[22])",
+      "choices": [
+        "484",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_35",
+      "split": "train",
+      "domain": "programming",
+      "family": 3,
+      "question": "What does this Python 3 code print?\na=[7,8,9]; b=list(a); b.pop(); print(len(a), len(b))",
+      "choices": [
+        "3 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_36",
+      "split": "train",
+      "domain": "programming",
+      "family": 4,
+      "question": "What does this Python 3 code print?\nprint(20 // 2, 20 % 2)",
+      "choices": [
+        "10 0",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_37",
+      "split": "train",
+      "domain": "programming",
+      "family": 5,
+      "question": "What does this Python 3 code print?\nprint(\"habca\".replace(\"a\", \"x\", 7))",
+      "choices": [
+        "hxbcx",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_38",
+      "split": "train",
+      "domain": "programming",
+      "family": 6,
+      "question": "What does this Python 3 code print?\nprint(len(set([15,16,15,22,16])))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_39",
+      "split": "train",
+      "domain": "programming",
+      "family": 7,
+      "question": "What does this Python 3 code print?\nprint([x+21 for x in range(1)])",
+      "choices": [
+        "[21]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_40",
+      "split": "train",
+      "domain": "programming",
+      "family": 8,
+      "question": "What does this Python 3 code print?\na=[10,2]; b=a; b.append(5); print(len(a))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_41",
+      "split": "train",
+      "domain": "programming",
+      "family": 9,
+      "question": "What does this Python 3 code print?\nprint([14,2,2,15,3][1:4:2])",
+      "choices": [
+        "[2, 15]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_42",
+      "split": "train",
+      "domain": "programming",
+      "family": 10,
+      "question": "What does this Python 3 code print?\nprint(12 + 3 * 5)",
+      "choices": [
+        "27",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_43",
+      "split": "train",
+      "domain": "programming",
+      "family": 11,
+      "question": "What does this Python 3 code print?\nprint(sorted([2,4,4]))",
+      "choices": [
+        "[2, 4, 4]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_44",
+      "split": "train",
+      "domain": "programming",
+      "family": 12,
+      "question": "What does this Python 3 code print?\nprint(tuple(x*9 for x in range(3)))",
+      "choices": [
+        "(0, 9, 18)",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_45",
+      "split": "train",
+      "domain": "programming",
+      "family": 13,
+      "question": "What does this Python 3 code print?\nprint(\"hxy\" * 3)",
+      "choices": [
+        "hxyhxyhxy",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_46",
+      "split": "train",
+      "domain": "programming",
+      "family": 14,
+      "question": "What does this Python 3 code print?\na=[2,6,4]; print(a.pop(), len(a))",
+      "choices": [
+        "4 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_47",
+      "split": "train",
+      "domain": "programming",
+      "family": 15,
+      "question": "What does this Python 3 code print?\nd={\"x\":9,\"y\":4}; print(d.get(\"z\", 3))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_48",
+      "split": "train",
+      "domain": "programming",
+      "family": 0,
+      "question": "What does this Python 3 code print?\na=list(range(19)); print(a[-6:])",
+      "choices": [
+        "[13, 14, 15, 16, 17, 18]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_49",
+      "split": "train",
+      "domain": "programming",
+      "family": 1,
+      "question": "What does this Python 3 code print?\nprint(sum(x for x in range(15) if x % 2 == 0))",
+      "choices": [
+        "56",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_50",
+      "split": "train",
+      "domain": "programming",
+      "family": 2,
+      "question": "What does this Python 3 code print?\nd={x:x*x for x in range(24)}; print(d[18])",
+      "choices": [
+        "324",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_51",
+      "split": "train",
+      "domain": "programming",
+      "family": 3,
+      "question": "What does this Python 3 code print?\na=[22,23,24]; b=list(a); b.pop(); print(len(a), len(b))",
+      "choices": [
+        "3 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_52",
+      "split": "train",
+      "domain": "programming",
+      "family": 4,
+      "question": "What does this Python 3 code print?\nprint(19 // 5, 19 % 5)",
+      "choices": [
+        "3 4",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_53",
+      "split": "train",
+      "domain": "programming",
+      "family": 5,
+      "question": "What does this Python 3 code print?\nprint(\"cabca\".replace(\"a\", \"x\", 8))",
+      "choices": [
+        "cxbcx",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_54",
+      "split": "train",
+      "domain": "programming",
+      "family": 6,
+      "question": "What does this Python 3 code print?\nprint(len(set([20,21,20,27,21])))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_55",
+      "split": "train",
+      "domain": "programming",
+      "family": 7,
+      "question": "What does this Python 3 code print?\nprint([x+22 for x in range(7)])",
+      "choices": [
+        "[22, 23, 24, 25, 26, 27, 28]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_56",
+      "split": "train",
+      "domain": "programming",
+      "family": 8,
+      "question": "What does this Python 3 code print?\na=[2,5]; b=a; b.append(2); print(len(a))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_57",
+      "split": "train",
+      "domain": "programming",
+      "family": 9,
+      "question": "What does this Python 3 code print?\nprint([14,9,3,15,10][1:4:2])",
+      "choices": [
+        "[9, 15]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_58",
+      "split": "train",
+      "domain": "programming",
+      "family": 10,
+      "question": "What does this Python 3 code print?\nprint(10 + 7 * 6)",
+      "choices": [
+        "52",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_59",
+      "split": "train",
+      "domain": "programming",
+      "family": 11,
+      "question": "What does this Python 3 code print?\nprint(sorted([17,3,5]))",
+      "choices": [
+        "[3, 5, 17]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_60",
+      "split": "train",
+      "domain": "programming",
+      "family": 12,
+      "question": "What does this Python 3 code print?\nprint(tuple(x*2 for x in range(1)))",
+      "choices": [
+        "(0,)",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_61",
+      "split": "train",
+      "domain": "programming",
+      "family": 13,
+      "question": "What does this Python 3 code print?\nprint(\"dxy\" * 3)",
+      "choices": [
+        "dxydxydxy",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_62",
+      "split": "train",
+      "domain": "programming",
+      "family": 14,
+      "question": "What does this Python 3 code print?\na=[19,8,5]; print(a.pop(), len(a))",
+      "choices": [
+        "5 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_63",
+      "split": "train",
+      "domain": "programming",
+      "family": 15,
+      "question": "What does this Python 3 code print?\nd={\"x\":3,\"y\":3}; print(d.get(\"z\", 4))",
+      "choices": [
+        "4",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_64",
+      "split": "train",
+      "domain": "programming",
+      "family": 0,
+      "question": "What does this Python 3 code print?\na=list(range(5)); print(a[-4:])",
+      "choices": [
+        "[1, 2, 3, 4]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_65",
+      "split": "train",
+      "domain": "programming",
+      "family": 1,
+      "question": "What does this Python 3 code print?\nprint(sum(x for x in range(2) if x % 2 == 0))",
+      "choices": [
+        "0",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_66",
+      "split": "train",
+      "domain": "programming",
+      "family": 2,
+      "question": "What does this Python 3 code print?\nd={x:x*x for x in range(33)}; print(d[22])",
+      "choices": [
+        "484",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_67",
+      "split": "train",
+      "domain": "programming",
+      "family": 3,
+      "question": "What does this Python 3 code print?\na=[19,20,21]; b=list(a); b.pop(); print(len(a), len(b))",
+      "choices": [
+        "3 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_68",
+      "split": "train",
+      "domain": "programming",
+      "family": 4,
+      "question": "What does this Python 3 code print?\nprint(24 // 6, 24 % 6)",
+      "choices": [
+        "4 0",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_69",
+      "split": "train",
+      "domain": "programming",
+      "family": 5,
+      "question": "What does this Python 3 code print?\nprint(\"eabca\".replace(\"a\", \"x\", 3))",
+      "choices": [
+        "exbcx",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_70",
+      "split": "train",
+      "domain": "programming",
+      "family": 6,
+      "question": "What does this Python 3 code print?\nprint(len(set([23,24,23,27,24])))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_71",
+      "split": "train",
+      "domain": "programming",
+      "family": 7,
+      "question": "What does this Python 3 code print?\nprint([x+12 for x in range(4)])",
+      "choices": [
+        "[12, 13, 14, 15]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_72",
+      "split": "train",
+      "domain": "programming",
+      "family": 8,
+      "question": "What does this Python 3 code print?\na=[15,9]; b=a; b.append(1); print(len(a))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_73",
+      "split": "train",
+      "domain": "programming",
+      "family": 9,
+      "question": "What does this Python 3 code print?\nprint([19,4,2,20,5][1:4:2])",
+      "choices": [
+        "[4, 20]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_74",
+      "split": "train",
+      "domain": "programming",
+      "family": 10,
+      "question": "What does this Python 3 code print?\nprint(13 + 5 * 3)",
+      "choices": [
+        "28",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_75",
+      "split": "train",
+      "domain": "programming",
+      "family": 11,
+      "question": "What does this Python 3 code print?\nprint(sorted([17,6,6]))",
+      "choices": [
+        "[6, 6, 17]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_76",
+      "split": "train",
+      "domain": "programming",
+      "family": 12,
+      "question": "What does this Python 3 code print?\nprint(tuple(x*5 for x in range(5)))",
+      "choices": [
+        "(0, 5, 10, 15, 20)",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_77",
+      "split": "train",
+      "domain": "programming",
+      "family": 13,
+      "question": "What does this Python 3 code print?\nprint(\"exy\" * 3)",
+      "choices": [
+        "exyexyexy",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_78",
+      "split": "train",
+      "domain": "programming",
+      "family": 14,
+      "question": "What does this Python 3 code print?\na=[15,6,1]; print(a.pop(), len(a))",
+      "choices": [
+        "1 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_79",
+      "split": "train",
+      "domain": "programming",
+      "family": 15,
+      "question": "What does this Python 3 code print?\nd={\"x\":3,\"y\":9}; print(d.get(\"z\", 2))",
+      "choices": [
+        "2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_80",
+      "split": "train",
+      "domain": "programming",
+      "family": 0,
+      "question": "What does this Python 3 code print?\na=list(range(13)); print(a[-5:])",
+      "choices": [
+        "[8, 9, 10, 11, 12]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_81",
+      "split": "train",
+      "domain": "programming",
+      "family": 1,
+      "question": "What does this Python 3 code print?\nprint(sum(x for x in range(7) if x % 3 == 0))",
+      "choices": [
+        "9",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_82",
+      "split": "train",
+      "domain": "programming",
+      "family": 2,
+      "question": "What does this Python 3 code print?\nd={x:x*x for x in range(8)}; print(d[5])",
+      "choices": [
+        "25",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_83",
+      "split": "train",
+      "domain": "programming",
+      "family": 3,
+      "question": "What does this Python 3 code print?\na=[17,18,19]; b=list(a); b.pop(); print(len(a), len(b))",
+      "choices": [
+        "3 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_84",
+      "split": "train",
+      "domain": "programming",
+      "family": 4,
+      "question": "What does this Python 3 code print?\nprint(20 // 10, 20 % 10)",
+      "choices": [
+        "2 0",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_85",
+      "split": "train",
+      "domain": "programming",
+      "family": 5,
+      "question": "What does this Python 3 code print?\nprint(\"cabca\".replace(\"a\", \"x\", 4))",
+      "choices": [
+        "cxbcx",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_86",
+      "split": "train",
+      "domain": "programming",
+      "family": 6,
+      "question": "What does this Python 3 code print?\nprint(len(set([11,12,11,13,12])))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_87",
+      "split": "train",
+      "domain": "programming",
+      "family": 7,
+      "question": "What does this Python 3 code print?\nprint([x+6 for x in range(7)])",
+      "choices": [
+        "[6, 7, 8, 9, 10, 11, 12]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_88",
+      "split": "train",
+      "domain": "programming",
+      "family": 8,
+      "question": "What does this Python 3 code print?\na=[18,10]; b=a; b.append(4); print(len(a))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_89",
+      "split": "train",
+      "domain": "programming",
+      "family": 9,
+      "question": "What does this Python 3 code print?\nprint([23,8,1,24,9][1:4:2])",
+      "choices": [
+        "[8, 24]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_90",
+      "split": "train",
+      "domain": "programming",
+      "family": 10,
+      "question": "What does this Python 3 code print?\nprint(11 + 9 * 5)",
+      "choices": [
+        "56",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_91",
+      "split": "train",
+      "domain": "programming",
+      "family": 11,
+      "question": "What does this Python 3 code print?\nprint(sorted([13,9,6]))",
+      "choices": [
+        "[6, 9, 13]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_92",
+      "split": "train",
+      "domain": "programming",
+      "family": 12,
+      "question": "What does this Python 3 code print?\nprint(tuple(x*5 for x in range(3)))",
+      "choices": [
+        "(0, 5, 10)",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_93",
+      "split": "train",
+      "domain": "programming",
+      "family": 13,
+      "question": "What does this Python 3 code print?\nprint(\"hxy\" * 1)",
+      "choices": [
+        "hxy",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_94",
+      "split": "train",
+      "domain": "programming",
+      "family": 14,
+      "question": "What does this Python 3 code print?\na=[20,5,1]; print(a.pop(), len(a))",
+      "choices": [
+        "1 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_95",
+      "split": "train",
+      "domain": "programming",
+      "family": 15,
+      "question": "What does this Python 3 code print?\nd={\"x\":21,\"y\":10}; print(d.get(\"z\", 6))",
+      "choices": [
+        "6",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_96",
+      "split": "train",
+      "domain": "programming",
+      "family": 0,
+      "question": "What does this Python 3 code print?\na=list(range(8)); print(a[-4:])",
+      "choices": [
+        "[4, 5, 6, 7]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_97",
+      "split": "train",
+      "domain": "programming",
+      "family": 1,
+      "question": "What does this Python 3 code print?\nprint(sum(x for x in range(10) if x % 4 == 0))",
+      "choices": [
+        "12",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_98",
+      "split": "train",
+      "domain": "programming",
+      "family": 2,
+      "question": "What does this Python 3 code print?\nd={x:x*x for x in range(15)}; print(d[8])",
+      "choices": [
+        "64",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_99",
+      "split": "train",
+      "domain": "programming",
+      "family": 3,
+      "question": "What does this Python 3 code print?\na=[6,7,8]; b=list(a); b.pop(); print(len(a), len(b))",
+      "choices": [
+        "3 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_100",
+      "split": "train",
+      "domain": "programming",
+      "family": 4,
+      "question": "What does this Python 3 code print?\nprint(22 // 10, 22 % 10)",
+      "choices": [
+        "2 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_101",
+      "split": "train",
+      "domain": "programming",
+      "family": 5,
+      "question": "What does this Python 3 code print?\nprint(\"babca\".replace(\"a\", \"x\", 9))",
+      "choices": [
+        "bxbcx",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_102",
+      "split": "train",
+      "domain": "programming",
+      "family": 6,
+      "question": "What does this Python 3 code print?\nprint(len(set([4,5,4,7,5])))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_103",
+      "split": "train",
+      "domain": "programming",
+      "family": 7,
+      "question": "What does this Python 3 code print?\nprint([x+19 for x in range(7)])",
+      "choices": [
+        "[19, 20, 21, 22, 23, 24, 25]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_104",
+      "split": "train",
+      "domain": "programming",
+      "family": 8,
+      "question": "What does this Python 3 code print?\na=[23,10]; b=a; b.append(4); print(len(a))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_105",
+      "split": "train",
+      "domain": "programming",
+      "family": 9,
+      "question": "What does this Python 3 code print?\nprint([16,3,2,17,4][1:4:2])",
+      "choices": [
+        "[3, 17]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_106",
+      "split": "train",
+      "domain": "programming",
+      "family": 10,
+      "question": "What does this Python 3 code print?\nprint(15 + 8 * 4)",
+      "choices": [
+        "47",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_107",
+      "split": "train",
+      "domain": "programming",
+      "family": 11,
+      "question": "What does this Python 3 code print?\nprint(sorted([16,7,4]))",
+      "choices": [
+        "[4, 7, 16]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_108",
+      "split": "train",
+      "domain": "programming",
+      "family": 12,
+      "question": "What does this Python 3 code print?\nprint(tuple(x*3 for x in range(4)))",
+      "choices": [
+        "(0, 3, 6, 9)",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_109",
+      "split": "train",
+      "domain": "programming",
+      "family": 13,
+      "question": "What does this Python 3 code print?\nprint(\"exy\" * 2)",
+      "choices": [
+        "exyexy",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_110",
+      "split": "train",
+      "domain": "programming",
+      "family": 14,
+      "question": "What does this Python 3 code print?\na=[5,4,1]; print(a.pop(), len(a))",
+      "choices": [
+        "1 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_111",
+      "split": "train",
+      "domain": "programming",
+      "family": 15,
+      "question": "What does this Python 3 code print?\nd={\"x\":13,\"y\":2}; print(d.get(\"z\", 3))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_112",
+      "split": "train",
+      "domain": "programming",
+      "family": 0,
+      "question": "What does this Python 3 code print?\na=list(range(13)); print(a[-2:])",
+      "choices": [
+        "[11, 12]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_113",
+      "split": "train",
+      "domain": "programming",
+      "family": 1,
+      "question": "What does this Python 3 code print?\nprint(sum(x for x in range(6) if x % 9 == 0))",
+      "choices": [
+        "0",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_114",
+      "split": "train",
+      "domain": "programming",
+      "family": 2,
+      "question": "What does this Python 3 code print?\nd={x:x*x for x in range(15)}; print(d[12])",
+      "choices": [
+        "144",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_115",
+      "split": "train",
+      "domain": "programming",
+      "family": 3,
+      "question": "What does this Python 3 code print?\na=[14,15,16]; b=list(a); b.pop(); print(len(a), len(b))",
+      "choices": [
+        "3 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_116",
+      "split": "train",
+      "domain": "programming",
+      "family": 4,
+      "question": "What does this Python 3 code print?\nprint(28 // 3, 28 % 3)",
+      "choices": [
+        "9 1",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_117",
+      "split": "train",
+      "domain": "programming",
+      "family": 5,
+      "question": "What does this Python 3 code print?\nprint(\"dabca\".replace(\"a\", \"x\", 8))",
+      "choices": [
+        "dxbcx",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_118",
+      "split": "train",
+      "domain": "programming",
+      "family": 6,
+      "question": "What does this Python 3 code print?\nprint(len(set([16,17,16,20,17])))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_119",
+      "split": "train",
+      "domain": "programming",
+      "family": 7,
+      "question": "What does this Python 3 code print?\nprint([x+17 for x in range(3)])",
+      "choices": [
+        "[17, 18, 19]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_120",
+      "split": "train",
+      "domain": "programming",
+      "family": 8,
+      "question": "What does this Python 3 code print?\na=[23,7]; b=a; b.append(1); print(len(a))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_121",
+      "split": "train",
+      "domain": "programming",
+      "family": 9,
+      "question": "What does this Python 3 code print?\nprint([2,8,4,3,9][1:4:2])",
+      "choices": [
+        "[8, 3]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_122",
+      "split": "train",
+      "domain": "programming",
+      "family": 10,
+      "question": "What does this Python 3 code print?\nprint(23 + 6 * 4)",
+      "choices": [
+        "47",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_123",
+      "split": "train",
+      "domain": "programming",
+      "family": 11,
+      "question": "What does this Python 3 code print?\nprint(sorted([22,6,7]))",
+      "choices": [
+        "[6, 7, 22]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_124",
+      "split": "train",
+      "domain": "programming",
+      "family": 12,
+      "question": "What does this Python 3 code print?\nprint(tuple(x*10 for x in range(2)))",
+      "choices": [
+        "(0, 10)",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_125",
+      "split": "train",
+      "domain": "programming",
+      "family": 13,
+      "question": "What does this Python 3 code print?\nprint(\"fxy\" * 2)",
+      "choices": [
+        "fxyfxy",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_126",
+      "split": "train",
+      "domain": "programming",
+      "family": 14,
+      "question": "What does this Python 3 code print?\na=[13,3,1]; print(a.pop(), len(a))",
+      "choices": [
+        "1 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_127",
+      "split": "train",
+      "domain": "programming",
+      "family": 15,
+      "question": "What does this Python 3 code print?\nd={\"x\":2,\"y\":6}; print(d.get(\"z\", 4))",
+      "choices": [
+        "4",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_128",
+      "split": "train",
+      "domain": "programming",
+      "family": 0,
+      "question": "What does this Python 3 code print?\na=list(range(10)); print(a[-4:])",
+      "choices": [
+        "[6, 7, 8, 9]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_129",
+      "split": "train",
+      "domain": "programming",
+      "family": 1,
+      "question": "What does this Python 3 code print?\nprint(sum(x for x in range(13) if x % 2 == 0))",
+      "choices": [
+        "42",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_130",
+      "split": "train",
+      "domain": "programming",
+      "family": 2,
+      "question": "What does this Python 3 code print?\nd={x:x*x for x in range(18)}; print(d[14])",
+      "choices": [
+        "196",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_131",
+      "split": "train",
+      "domain": "programming",
+      "family": 3,
+      "question": "What does this Python 3 code print?\na=[13,14,15]; b=list(a); b.pop(); print(len(a), len(b))",
+      "choices": [
+        "3 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_132",
+      "split": "train",
+      "domain": "programming",
+      "family": 4,
+      "question": "What does this Python 3 code print?\nprint(25 // 2, 25 % 2)",
+      "choices": [
+        "12 1",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_133",
+      "split": "train",
+      "domain": "programming",
+      "family": 5,
+      "question": "What does this Python 3 code print?\nprint(\"dabca\".replace(\"a\", \"x\", 9))",
+      "choices": [
+        "dxbcx",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_134",
+      "split": "train",
+      "domain": "programming",
+      "family": 6,
+      "question": "What does this Python 3 code print?\nprint(len(set([7,8,7,14,8])))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_135",
+      "split": "train",
+      "domain": "programming",
+      "family": 7,
+      "question": "What does this Python 3 code print?\nprint([x+21 for x in range(4)])",
+      "choices": [
+        "[21, 22, 23, 24]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_136",
+      "split": "train",
+      "domain": "programming",
+      "family": 8,
+      "question": "What does this Python 3 code print?\na=[13,4]; b=a; b.append(2); print(len(a))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_137",
+      "split": "train",
+      "domain": "programming",
+      "family": 9,
+      "question": "What does this Python 3 code print?\nprint([2,10,3,3,11][1:4:2])",
+      "choices": [
+        "[10, 3]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_138",
+      "split": "train",
+      "domain": "programming",
+      "family": 10,
+      "question": "What does this Python 3 code print?\nprint(11 + 9 * 1)",
+      "choices": [
+        "20",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_139",
+      "split": "train",
+      "domain": "programming",
+      "family": 11,
+      "question": "What does this Python 3 code print?\nprint(sorted([22,10,6]))",
+      "choices": [
+        "[6, 10, 22]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_140",
+      "split": "train",
+      "domain": "programming",
+      "family": 12,
+      "question": "What does this Python 3 code print?\nprint(tuple(x*4 for x in range(5)))",
+      "choices": [
+        "(0, 4, 8, 12, 16)",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_141",
+      "split": "train",
+      "domain": "programming",
+      "family": 13,
+      "question": "What does this Python 3 code print?\nprint(\"gxy\" * 1)",
+      "choices": [
+        "gxy",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_142",
+      "split": "train",
+      "domain": "programming",
+      "family": 14,
+      "question": "What does this Python 3 code print?\na=[2,5,6]; print(a.pop(), len(a))",
+      "choices": [
+        "6 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_143",
+      "split": "train",
+      "domain": "programming",
+      "family": 15,
+      "question": "What does this Python 3 code print?\nd={\"x\":13,\"y\":10}; print(d.get(\"z\", 4))",
+      "choices": [
+        "4",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_144",
+      "split": "train",
+      "domain": "programming",
+      "family": 0,
+      "question": "What does this Python 3 code print?\na=list(range(2)); print(a[-3:])",
+      "choices": [
+        "[0, 1]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_145",
+      "split": "train",
+      "domain": "programming",
+      "family": 1,
+      "question": "What does this Python 3 code print?\nprint(sum(x for x in range(21) if x % 7 == 0))",
+      "choices": [
+        "21",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_146",
+      "split": "train",
+      "domain": "programming",
+      "family": 2,
+      "question": "What does this Python 3 code print?\nd={x:x*x for x in range(21)}; print(d[11])",
+      "choices": [
+        "121",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_147",
+      "split": "train",
+      "domain": "programming",
+      "family": 3,
+      "question": "What does this Python 3 code print?\na=[8,9,10]; b=list(a); b.pop(); print(len(a), len(b))",
+      "choices": [
+        "3 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_148",
+      "split": "train",
+      "domain": "programming",
+      "family": 4,
+      "question": "What does this Python 3 code print?\nprint(21 // 5, 21 % 5)",
+      "choices": [
+        "4 1",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_149",
+      "split": "train",
+      "domain": "programming",
+      "family": 5,
+      "question": "What does this Python 3 code print?\nprint(\"dabca\".replace(\"a\", \"x\", 6))",
+      "choices": [
+        "dxbcx",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_150",
+      "split": "train",
+      "domain": "programming",
+      "family": 6,
+      "question": "What does this Python 3 code print?\nprint(len(set([8,9,8,9,9])))",
+      "choices": [
+        "2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_151",
+      "split": "train",
+      "domain": "programming",
+      "family": 7,
+      "question": "What does this Python 3 code print?\nprint([x+9 for x in range(3)])",
+      "choices": [
+        "[9, 10, 11]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_152",
+      "split": "train",
+      "domain": "programming",
+      "family": 8,
+      "question": "What does this Python 3 code print?\na=[11,10]; b=a; b.append(7); print(len(a))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_153",
+      "split": "train",
+      "domain": "programming",
+      "family": 9,
+      "question": "What does this Python 3 code print?\nprint([2,9,4,3,10][1:4:2])",
+      "choices": [
+        "[9, 3]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_154",
+      "split": "train",
+      "domain": "programming",
+      "family": 10,
+      "question": "What does this Python 3 code print?\nprint(19 + 10 * 1)",
+      "choices": [
+        "29",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_155",
+      "split": "train",
+      "domain": "programming",
+      "family": 11,
+      "question": "What does this Python 3 code print?\nprint(sorted([8,2,3]))",
+      "choices": [
+        "[2, 3, 8]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_156",
+      "split": "train",
+      "domain": "programming",
+      "family": 12,
+      "question": "What does this Python 3 code print?\nprint(tuple(x*2 for x in range(3)))",
+      "choices": [
+        "(0, 2, 4)",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_157",
+      "split": "train",
+      "domain": "programming",
+      "family": 13,
+      "question": "What does this Python 3 code print?\nprint(\"fxy\" * 3)",
+      "choices": [
+        "fxyfxyfxy",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_158",
+      "split": "train",
+      "domain": "programming",
+      "family": 14,
+      "question": "What does this Python 3 code print?\na=[17,3,7]; print(a.pop(), len(a))",
+      "choices": [
+        "7 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_159",
+      "split": "train",
+      "domain": "programming",
+      "family": 15,
+      "question": "What does this Python 3 code print?\nd={\"x\":4,\"y\":9}; print(d.get(\"z\", 6))",
+      "choices": [
+        "6",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_160",
+      "split": "train",
+      "domain": "programming",
+      "family": 0,
+      "question": "What does this Python 3 code print?\na=list(range(16)); print(a[-7:])",
+      "choices": [
+        "[9, 10, 11, 12, 13, 14, 15]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_161",
+      "split": "train",
+      "domain": "programming",
+      "family": 1,
+      "question": "What does this Python 3 code print?\nprint(sum(x for x in range(2) if x % 4 == 0))",
+      "choices": [
+        "0",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_162",
+      "split": "train",
+      "domain": "programming",
+      "family": 2,
+      "question": "What does this Python 3 code print?\nd={x:x*x for x in range(18)}; print(d[10])",
+      "choices": [
+        "100",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_163",
+      "split": "train",
+      "domain": "programming",
+      "family": 3,
+      "question": "What does this Python 3 code print?\na=[15,16,17]; b=list(a); b.pop(); print(len(a), len(b))",
+      "choices": [
+        "3 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_164",
+      "split": "train",
+      "domain": "programming",
+      "family": 4,
+      "question": "What does this Python 3 code print?\nprint(15 // 6, 15 % 6)",
+      "choices": [
+        "2 3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_165",
+      "split": "train",
+      "domain": "programming",
+      "family": 5,
+      "question": "What does this Python 3 code print?\nprint(\"habca\".replace(\"a\", \"x\", 10))",
+      "choices": [
+        "hxbcx",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_166",
+      "split": "train",
+      "domain": "programming",
+      "family": 6,
+      "question": "What does this Python 3 code print?\nprint(len(set([23,24,23,29,24])))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_167",
+      "split": "train",
+      "domain": "programming",
+      "family": 7,
+      "question": "What does this Python 3 code print?\nprint([x+2 for x in range(4)])",
+      "choices": [
+        "[2, 3, 4, 5]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_168",
+      "split": "train",
+      "domain": "programming",
+      "family": 8,
+      "question": "What does this Python 3 code print?\na=[16,7]; b=a; b.append(4); print(len(a))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_169",
+      "split": "train",
+      "domain": "programming",
+      "family": 9,
+      "question": "What does this Python 3 code print?\nprint([3,5,2,4,6][1:4:2])",
+      "choices": [
+        "[5, 4]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_170",
+      "split": "train",
+      "domain": "programming",
+      "family": 10,
+      "question": "What does this Python 3 code print?\nprint(7 + 8 * 1)",
+      "choices": [
+        "15",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_171",
+      "split": "train",
+      "domain": "programming",
+      "family": 11,
+      "question": "What does this Python 3 code print?\nprint(sorted([16,7,5]))",
+      "choices": [
+        "[5, 7, 16]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_172",
+      "split": "train",
+      "domain": "programming",
+      "family": 12,
+      "question": "What does this Python 3 code print?\nprint(tuple(x*9 for x in range(4)))",
+      "choices": [
+        "(0, 9, 18, 27)",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_173",
+      "split": "train",
+      "domain": "programming",
+      "family": 13,
+      "question": "What does this Python 3 code print?\nprint(\"bxy\" * 3)",
+      "choices": [
+        "bxybxybxy",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_174",
+      "split": "train",
+      "domain": "programming",
+      "family": 14,
+      "question": "What does this Python 3 code print?\na=[20,7,1]; print(a.pop(), len(a))",
+      "choices": [
+        "1 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_175",
+      "split": "train",
+      "domain": "programming",
+      "family": 15,
+      "question": "What does this Python 3 code print?\nd={\"x\":21,\"y\":4}; print(d.get(\"z\", 4))",
+      "choices": [
+        "4",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_176",
+      "split": "train",
+      "domain": "programming",
+      "family": 0,
+      "question": "What does this Python 3 code print?\na=list(range(11)); print(a[-6:])",
+      "choices": [
+        "[5, 6, 7, 8, 9, 10]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_177",
+      "split": "train",
+      "domain": "programming",
+      "family": 1,
+      "question": "What does this Python 3 code print?\nprint(sum(x for x in range(22) if x % 7 == 0))",
+      "choices": [
+        "42",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_178",
+      "split": "train",
+      "domain": "programming",
+      "family": 2,
+      "question": "What does this Python 3 code print?\nd={x:x*x for x in range(20)}; print(d[12])",
+      "choices": [
+        "144",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_179",
+      "split": "train",
+      "domain": "programming",
+      "family": 3,
+      "question": "What does this Python 3 code print?\na=[21,22,23]; b=list(a); b.pop(); print(len(a), len(b))",
+      "choices": [
+        "3 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_180",
+      "split": "train",
+      "domain": "programming",
+      "family": 4,
+      "question": "What does this Python 3 code print?\nprint(12 // 5, 12 % 5)",
+      "choices": [
+        "2 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_181",
+      "split": "train",
+      "domain": "programming",
+      "family": 5,
+      "question": "What does this Python 3 code print?\nprint(\"cabca\".replace(\"a\", \"x\", 6))",
+      "choices": [
+        "cxbcx",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_182",
+      "split": "train",
+      "domain": "programming",
+      "family": 6,
+      "question": "What does this Python 3 code print?\nprint(len(set([8,9,8,14,9])))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_183",
+      "split": "train",
+      "domain": "programming",
+      "family": 7,
+      "question": "What does this Python 3 code print?\nprint([x+22 for x in range(1)])",
+      "choices": [
+        "[22]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_184",
+      "split": "train",
+      "domain": "programming",
+      "family": 8,
+      "question": "What does this Python 3 code print?\na=[11,3]; b=a; b.append(5); print(len(a))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_185",
+      "split": "train",
+      "domain": "programming",
+      "family": 9,
+      "question": "What does this Python 3 code print?\nprint([19,10,4,20,11][1:4:2])",
+      "choices": [
+        "[10, 20]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_186",
+      "split": "train",
+      "domain": "programming",
+      "family": 10,
+      "question": "What does this Python 3 code print?\nprint(12 + 4 * 6)",
+      "choices": [
+        "36",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_187",
+      "split": "train",
+      "domain": "programming",
+      "family": 11,
+      "question": "What does this Python 3 code print?\nprint(sorted([10,2,5]))",
+      "choices": [
+        "[2, 5, 10]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_188",
+      "split": "train",
+      "domain": "programming",
+      "family": 12,
+      "question": "What does this Python 3 code print?\nprint(tuple(x*5 for x in range(2)))",
+      "choices": [
+        "(0, 5)",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_189",
+      "split": "train",
+      "domain": "programming",
+      "family": 13,
+      "question": "What does this Python 3 code print?\nprint(\"dxy\" * 2)",
+      "choices": [
+        "dxydxy",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_190",
+      "split": "train",
+      "domain": "programming",
+      "family": 14,
+      "question": "What does this Python 3 code print?\na=[19,6,7]; print(a.pop(), len(a))",
+      "choices": [
+        "7 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_programming_191",
+      "split": "train",
+      "domain": "programming",
+      "family": 15,
+      "question": "What does this Python 3 code print?\nd={\"x\":17,\"y\":6}; print(d.get(\"z\", 6))",
+      "choices": [
+        "6",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_192",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 0,
+      "question": "What is 50 percent of 140?",
+      "choices": [
+        "70",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_193",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 1,
+      "question": "A vehicle travels at 30 kilometers per hour for 9 hours. How many kilometers does it travel?",
+      "choices": [
+        "270",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_194",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 2,
+      "question": "One notebook costs 3 dollars. You buy 4 notebooks and pay with 19 dollars. How many dollars of change do you get?",
+      "choices": [
+        "7",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_195",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 3,
+      "question": "A recipe uses 23 eggs for one cake. How many eggs are needed for 10 cakes?",
+      "choices": [
+        "230",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_196",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 4,
+      "question": "Calculate 5 + 10 * 7.",
+      "choices": [
+        "75",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_197",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 5,
+      "question": "Calculate (21 + 5) * 2.",
+      "choices": [
+        "52",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_198",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 6,
+      "question": "Solve for x: 2 * x + 1 = 37.",
+      "choices": [
+        "18",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_199",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 7,
+      "question": "What is the area of a rectangle with sides 4 and 3?",
+      "choices": [
+        "12",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_200",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 8,
+      "question": "What is 18 squared?",
+      "choices": [
+        "324",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_201",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 9,
+      "question": "Divide 18 by 6.",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_202",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 10,
+      "question": "There are 21 apples shared equally among 7 people. How many apples does each person get?",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_203",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 11,
+      "question": "A box contains 9 pencils. How many pencils are in 2 boxes?",
+      "choices": [
+        "18",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_204",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 12,
+      "question": "Calculate 27 - 2 - 7.",
+      "choices": [
+        "18",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_205",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 13,
+      "question": "What is the perimeter of a rectangle with sides 18 and 10?",
+      "choices": [
+        "56",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_206",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 14,
+      "question": "Calculate 54 + 4.",
+      "choices": [
+        "58",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_207",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 15,
+      "question": "What is half of 42?",
+      "choices": [
+        "21",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_208",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 0,
+      "question": "What is 45 percent of 80?",
+      "choices": [
+        "36",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_209",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 1,
+      "question": "A vehicle travels at 132 kilometers per hour for 3 hours. How many kilometers does it travel?",
+      "choices": [
+        "396",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_210",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 2,
+      "question": "One notebook costs 5 dollars. You buy 3 notebooks and pay with 23 dollars. How many dollars of change do you get?",
+      "choices": [
+        "8",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_211",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 3,
+      "question": "A recipe uses 16 eggs for one cake. How many eggs are needed for 8 cakes?",
+      "choices": [
+        "128",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_212",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 4,
+      "question": "Calculate 23 + 2 * 7.",
+      "choices": [
+        "37",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_213",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 5,
+      "question": "Calculate (23 + 4) * 5.",
+      "choices": [
+        "135",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_214",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 6,
+      "question": "Solve for x: 2 * x + 6 = 32.",
+      "choices": [
+        "13",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_215",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 7,
+      "question": "What is the area of a rectangle with sides 15 and 5?",
+      "choices": [
+        "75",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_216",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 8,
+      "question": "What is 23 squared?",
+      "choices": [
+        "529",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_217",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 9,
+      "question": "Divide 32 by 2.",
+      "choices": [
+        "16",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_218",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 10,
+      "question": "There are 42 apples shared equally among 3 people. How many apples does each person get?",
+      "choices": [
+        "14",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_219",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 11,
+      "question": "A box contains 7 pencils. How many pencils are in 6 boxes?",
+      "choices": [
+        "42",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_220",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 12,
+      "question": "Calculate 30 - 5 - 4.",
+      "choices": [
+        "21",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_221",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 13,
+      "question": "What is the perimeter of a rectangle with sides 19 and 7?",
+      "choices": [
+        "52",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_222",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 14,
+      "question": "Calculate 189 + 2.",
+      "choices": [
+        "191",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_223",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 15,
+      "question": "What is half of 28?",
+      "choices": [
+        "14",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_224",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 0,
+      "question": "What is 20 percent of 180?",
+      "choices": [
+        "36",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_225",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 1,
+      "question": "A vehicle travels at 78 kilometers per hour for 8 hours. How many kilometers does it travel?",
+      "choices": [
+        "624",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_226",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 2,
+      "question": "One notebook costs 6 dollars. You buy 2 notebooks and pay with 20 dollars. How many dollars of change do you get?",
+      "choices": [
+        "8",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_227",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 3,
+      "question": "A recipe uses 20 eggs for one cake. How many eggs are needed for 4 cakes?",
+      "choices": [
+        "80",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_228",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 4,
+      "question": "Calculate 3 + 8 * 7.",
+      "choices": [
+        "59",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_229",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 5,
+      "question": "Calculate (21 + 5) * 7.",
+      "choices": [
+        "182",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_230",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 6,
+      "question": "Solve for x: 8 * x + 7 = 183.",
+      "choices": [
+        "22",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_231",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 7,
+      "question": "What is the area of a rectangle with sides 9 and 2?",
+      "choices": [
+        "18",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_232",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 8,
+      "question": "What is 19 squared?",
+      "choices": [
+        "361",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_233",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 9,
+      "question": "Divide 66 by 6.",
+      "choices": [
+        "11",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_234",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 10,
+      "question": "There are 130 apples shared equally among 10 people. How many apples does each person get?",
+      "choices": [
+        "13",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_235",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 11,
+      "question": "A box contains 18 pencils. How many pencils are in 10 boxes?",
+      "choices": [
+        "180",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_236",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 12,
+      "question": "Calculate 18 - 2 - 7.",
+      "choices": [
+        "9",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_237",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 13,
+      "question": "What is the perimeter of a rectangle with sides 20 and 4?",
+      "choices": [
+        "48",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_238",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 14,
+      "question": "Calculate 30 + 2.",
+      "choices": [
+        "32",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_239",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 15,
+      "question": "What is half of 10?",
+      "choices": [
+        "5",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_240",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 0,
+      "question": "What is 15 percent of 220?",
+      "choices": [
+        "33",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_241",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 1,
+      "question": "A vehicle travels at 84 kilometers per hour for 4 hours. How many kilometers does it travel?",
+      "choices": [
+        "336",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_242",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 2,
+      "question": "One notebook costs 3 dollars. You buy 1 notebooks and pay with 7 dollars. How many dollars of change do you get?",
+      "choices": [
+        "4",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_243",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 3,
+      "question": "A recipe uses 4 eggs for one cake. How many eggs are needed for 5 cakes?",
+      "choices": [
+        "20",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_244",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 4,
+      "question": "Calculate 22 + 6 * 6.",
+      "choices": [
+        "58",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_245",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 5,
+      "question": "Calculate (14 + 7) * 3.",
+      "choices": [
+        "63",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_246",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 6,
+      "question": "Solve for x: 8 * x + 7 = 151.",
+      "choices": [
+        "18",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_247",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 7,
+      "question": "What is the area of a rectangle with sides 16 and 2?",
+      "choices": [
+        "32",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_248",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 8,
+      "question": "What is 10 squared?",
+      "choices": [
+        "100",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_249",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 9,
+      "question": "Divide 120 by 8.",
+      "choices": [
+        "15",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_250",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 10,
+      "question": "There are 33 apples shared equally among 3 people. How many apples does each person get?",
+      "choices": [
+        "11",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_251",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 11,
+      "question": "A box contains 12 pencils. How many pencils are in 8 boxes?",
+      "choices": [
+        "96",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_252",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 12,
+      "question": "Calculate 35 - 10 - 2.",
+      "choices": [
+        "23",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_253",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 13,
+      "question": "What is the perimeter of a rectangle with sides 3 and 6?",
+      "choices": [
+        "18",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_254",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 14,
+      "question": "Calculate 120 + 7.",
+      "choices": [
+        "127",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_255",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 15,
+      "question": "What is half of 36?",
+      "choices": [
+        "18",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_256",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 0,
+      "question": "What is 40 percent of 100?",
+      "choices": [
+        "40",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_257",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 1,
+      "question": "A vehicle travels at 126 kilometers per hour for 3 hours. How many kilometers does it travel?",
+      "choices": [
+        "378",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_258",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 2,
+      "question": "One notebook costs 22 dollars. You buy 6 notebooks and pay with 160 dollars. How many dollars of change do you get?",
+      "choices": [
+        "28",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_259",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 3,
+      "question": "A recipe uses 3 eggs for one cake. How many eggs are needed for 3 cakes?",
+      "choices": [
+        "9",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_260",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 4,
+      "question": "Calculate 7 + 6 * 6.",
+      "choices": [
+        "43",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_261",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 5,
+      "question": "Calculate (8 + 6) * 2.",
+      "choices": [
+        "28",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_262",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 6,
+      "question": "Solve for x: 3 * x + 5 = 32.",
+      "choices": [
+        "9",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_263",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 7,
+      "question": "What is the area of a rectangle with sides 16 and 4?",
+      "choices": [
+        "64",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_264",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 8,
+      "question": "What is 4 squared?",
+      "choices": [
+        "16",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_265",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 9,
+      "question": "Divide 162 by 9.",
+      "choices": [
+        "18",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_266",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 10,
+      "question": "There are 75 apples shared equally among 5 people. How many apples does each person get?",
+      "choices": [
+        "15",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_267",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 11,
+      "question": "A box contains 14 pencils. How many pencils are in 6 boxes?",
+      "choices": [
+        "84",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_268",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 12,
+      "question": "Calculate 23 - 2 - 2.",
+      "choices": [
+        "19",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_269",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 13,
+      "question": "What is the perimeter of a rectangle with sides 16 and 2?",
+      "choices": [
+        "36",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_270",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 14,
+      "question": "Calculate 63 + 6.",
+      "choices": [
+        "69",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_271",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 15,
+      "question": "What is half of 16?",
+      "choices": [
+        "8",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_272",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 0,
+      "question": "What is 20 percent of 40?",
+      "choices": [
+        "8",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_273",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 1,
+      "question": "A vehicle travels at 78 kilometers per hour for 10 hours. How many kilometers does it travel?",
+      "choices": [
+        "780",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_274",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 2,
+      "question": "One notebook costs 11 dollars. You buy 1 notebooks and pay with 23 dollars. How many dollars of change do you get?",
+      "choices": [
+        "12",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_275",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 3,
+      "question": "A recipe uses 13 eggs for one cake. How many eggs are needed for 2 cakes?",
+      "choices": [
+        "26",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_276",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 4,
+      "question": "Calculate 20 + 5 * 7.",
+      "choices": [
+        "55",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_277",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 5,
+      "question": "Calculate (19 + 5) * 1.",
+      "choices": [
+        "24",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_278",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 6,
+      "question": "Solve for x: 9 * x + 7 = 133.",
+      "choices": [
+        "14",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_279",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 7,
+      "question": "What is the area of a rectangle with sides 17 and 8?",
+      "choices": [
+        "136",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_280",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 8,
+      "question": "What is 2 squared?",
+      "choices": [
+        "4",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_281",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 9,
+      "question": "Divide 33 by 3.",
+      "choices": [
+        "11",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_282",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 10,
+      "question": "There are 161 apples shared equally among 7 people. How many apples does each person get?",
+      "choices": [
+        "23",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_283",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 11,
+      "question": "A box contains 12 pencils. How many pencils are in 4 boxes?",
+      "choices": [
+        "48",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_284",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 12,
+      "question": "Calculate 18 - 4 - 5.",
+      "choices": [
+        "9",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_285",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 13,
+      "question": "What is the perimeter of a rectangle with sides 5 and 2?",
+      "choices": [
+        "14",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_286",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 14,
+      "question": "Calculate 33 + 5.",
+      "choices": [
+        "38",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_287",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 15,
+      "question": "What is half of 30?",
+      "choices": [
+        "15",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_288",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 0,
+      "question": "What is 35 percent of 340?",
+      "choices": [
+        "119",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_289",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 1,
+      "question": "A vehicle travels at 138 kilometers per hour for 6 hours. How many kilometers does it travel?",
+      "choices": [
+        "828",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_290",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 2,
+      "question": "One notebook costs 18 dollars. You buy 3 notebooks and pay with 75 dollars. How many dollars of change do you get?",
+      "choices": [
+        "21",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_291",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 3,
+      "question": "A recipe uses 21 eggs for one cake. How many eggs are needed for 10 cakes?",
+      "choices": [
+        "210",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_292",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 4,
+      "question": "Calculate 10 + 8 * 3.",
+      "choices": [
+        "34",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_293",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 5,
+      "question": "Calculate (11 + 5) * 4.",
+      "choices": [
+        "64",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_294",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 6,
+      "question": "Solve for x: 9 * x + 5 = 176.",
+      "choices": [
+        "19",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_295",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 7,
+      "question": "What is the area of a rectangle with sides 8 and 10?",
+      "choices": [
+        "80",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_296",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 8,
+      "question": "What is 13 squared?",
+      "choices": [
+        "169",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_297",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 9,
+      "question": "Divide 152 by 8.",
+      "choices": [
+        "19",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_298",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 10,
+      "question": "There are 80 apples shared equally among 5 people. How many apples does each person get?",
+      "choices": [
+        "16",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_299",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 11,
+      "question": "A box contains 4 pencils. How many pencils are in 5 boxes?",
+      "choices": [
+        "20",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_300",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 12,
+      "question": "Calculate 8 - 4 - 2.",
+      "choices": [
+        "2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_301",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 13,
+      "question": "What is the perimeter of a rectangle with sides 4 and 5?",
+      "choices": [
+        "18",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_302",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 14,
+      "question": "Calculate 72 + 6.",
+      "choices": [
+        "78",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_303",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 15,
+      "question": "What is half of 14?",
+      "choices": [
+        "7",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_304",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 0,
+      "question": "What is 20 percent of 380?",
+      "choices": [
+        "76",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_305",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 1,
+      "question": "A vehicle travels at 114 kilometers per hour for 4 hours. How many kilometers does it travel?",
+      "choices": [
+        "456",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_306",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 2,
+      "question": "One notebook costs 2 dollars. You buy 3 notebooks and pay with 11 dollars. How many dollars of change do you get?",
+      "choices": [
+        "5",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_307",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 3,
+      "question": "A recipe uses 6 eggs for one cake. How many eggs are needed for 10 cakes?",
+      "choices": [
+        "60",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_308",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 4,
+      "question": "Calculate 23 + 2 * 6.",
+      "choices": [
+        "35",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_309",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 5,
+      "question": "Calculate (6 + 7) * 6.",
+      "choices": [
+        "78",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_310",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 6,
+      "question": "Solve for x: 3 * x + 7 = 13.",
+      "choices": [
+        "2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_311",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 7,
+      "question": "What is the area of a rectangle with sides 21 and 10?",
+      "choices": [
+        "210",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_312",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 8,
+      "question": "What is 22 squared?",
+      "choices": [
+        "484",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_313",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 9,
+      "question": "Divide 56 by 4.",
+      "choices": [
+        "14",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_314",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 10,
+      "question": "There are 119 apples shared equally among 7 people. How many apples does each person get?",
+      "choices": [
+        "17",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_315",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 11,
+      "question": "A box contains 6 pencils. How many pencils are in 5 boxes?",
+      "choices": [
+        "30",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_316",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 12,
+      "question": "Calculate 29 - 9 - 6.",
+      "choices": [
+        "14",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_317",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 13,
+      "question": "What is the perimeter of a rectangle with sides 10 and 6?",
+      "choices": [
+        "32",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_318",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 14,
+      "question": "Calculate 168 + 4.",
+      "choices": [
+        "172",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_319",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 15,
+      "question": "What is half of 38?",
+      "choices": [
+        "19",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_320",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 0,
+      "question": "What is 10 percent of 380?",
+      "choices": [
+        "38",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_321",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 1,
+      "question": "A vehicle travels at 36 kilometers per hour for 8 hours. How many kilometers does it travel?",
+      "choices": [
+        "288",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_322",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 2,
+      "question": "One notebook costs 23 dollars. You buy 5 notebooks and pay with 143 dollars. How many dollars of change do you get?",
+      "choices": [
+        "28",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_323",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 3,
+      "question": "A recipe uses 22 eggs for one cake. How many eggs are needed for 6 cakes?",
+      "choices": [
+        "132",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_324",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 4,
+      "question": "Calculate 2 + 4 * 3.",
+      "choices": [
+        "14",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_325",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 5,
+      "question": "Calculate (13 + 5) * 3.",
+      "choices": [
+        "54",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_326",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 6,
+      "question": "Solve for x: 6 * x + 6 = 18.",
+      "choices": [
+        "2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_327",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 7,
+      "question": "What is the area of a rectangle with sides 6 and 6?",
+      "choices": [
+        "36",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_328",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 8,
+      "question": "What is 14 squared?",
+      "choices": [
+        "196",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_329",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 9,
+      "question": "Divide 42 by 6.",
+      "choices": [
+        "7",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_330",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 10,
+      "question": "There are 16 apples shared equally among 2 people. How many apples does each person get?",
+      "choices": [
+        "8",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_331",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 11,
+      "question": "A box contains 19 pencils. How many pencils are in 7 boxes?",
+      "choices": [
+        "133",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_332",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 12,
+      "question": "Calculate 12 - 2 - 7.",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_333",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 13,
+      "question": "What is the perimeter of a rectangle with sides 17 and 2?",
+      "choices": [
+        "38",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_334",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 14,
+      "question": "Calculate 48 + 3.",
+      "choices": [
+        "51",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_335",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 15,
+      "question": "What is half of 8?",
+      "choices": [
+        "4",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_336",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 0,
+      "question": "What is 15 percent of 460?",
+      "choices": [
+        "69",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_337",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 1,
+      "question": "A vehicle travels at 138 kilometers per hour for 10 hours. How many kilometers does it travel?",
+      "choices": [
+        "1380",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_338",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 2,
+      "question": "One notebook costs 12 dollars. You buy 2 notebooks and pay with 38 dollars. How many dollars of change do you get?",
+      "choices": [
+        "14",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_339",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 3,
+      "question": "A recipe uses 3 eggs for one cake. How many eggs are needed for 10 cakes?",
+      "choices": [
+        "30",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_340",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 4,
+      "question": "Calculate 21 + 9 * 5.",
+      "choices": [
+        "66",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_341",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 5,
+      "question": "Calculate (14 + 5) * 2.",
+      "choices": [
+        "38",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_342",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 6,
+      "question": "Solve for x: 9 * x + 6 = 168.",
+      "choices": [
+        "18",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_343",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 7,
+      "question": "What is the area of a rectangle with sides 5 and 3?",
+      "choices": [
+        "15",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_344",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 8,
+      "question": "What is 6 squared?",
+      "choices": [
+        "36",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_345",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 9,
+      "question": "Divide 63 by 3.",
+      "choices": [
+        "21",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_346",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 10,
+      "question": "There are 90 apples shared equally among 10 people. How many apples does each person get?",
+      "choices": [
+        "9",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_347",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 11,
+      "question": "A box contains 11 pencils. How many pencils are in 10 boxes?",
+      "choices": [
+        "110",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_348",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 12,
+      "question": "Calculate 12 - 3 - 6.",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_349",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 13,
+      "question": "What is the perimeter of a rectangle with sides 15 and 10?",
+      "choices": [
+        "50",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_350",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 14,
+      "question": "Calculate 88 + 4.",
+      "choices": [
+        "92",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_351",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 15,
+      "question": "What is half of 26?",
+      "choices": [
+        "13",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_352",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 0,
+      "question": "What is 35 percent of 240?",
+      "choices": [
+        "84",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_353",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 1,
+      "question": "A vehicle travels at 42 kilometers per hour for 6 hours. How many kilometers does it travel?",
+      "choices": [
+        "252",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_354",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 2,
+      "question": "One notebook costs 14 dollars. You buy 3 notebooks and pay with 59 dollars. How many dollars of change do you get?",
+      "choices": [
+        "17",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_355",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 3,
+      "question": "A recipe uses 5 eggs for one cake. How many eggs are needed for 2 cakes?",
+      "choices": [
+        "10",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_356",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 4,
+      "question": "Calculate 18 + 2 * 3.",
+      "choices": [
+        "24",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_357",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 5,
+      "question": "Calculate (8 + 4) * 1.",
+      "choices": [
+        "12",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_358",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 6,
+      "question": "Solve for x: 5 * x + 5 = 100.",
+      "choices": [
+        "19",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_359",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 7,
+      "question": "What is the area of a rectangle with sides 14 and 10?",
+      "choices": [
+        "140",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_360",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 8,
+      "question": "What is 17 squared?",
+      "choices": [
+        "289",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_361",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 9,
+      "question": "Divide 42 by 2.",
+      "choices": [
+        "21",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_362",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 10,
+      "question": "There are 154 apples shared equally among 7 people. How many apples does each person get?",
+      "choices": [
+        "22",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_363",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 11,
+      "question": "A box contains 22 pencils. How many pencils are in 5 boxes?",
+      "choices": [
+        "110",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_364",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 12,
+      "question": "Calculate 18 - 6 - 6.",
+      "choices": [
+        "6",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_365",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 13,
+      "question": "What is the perimeter of a rectangle with sides 16 and 4?",
+      "choices": [
+        "40",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_366",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 14,
+      "question": "Calculate 45 + 3.",
+      "choices": [
+        "48",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_367",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 15,
+      "question": "What is half of 46?",
+      "choices": [
+        "23",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_368",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 0,
+      "question": "What is 15 percent of 440?",
+      "choices": [
+        "66",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_369",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 1,
+      "question": "A vehicle travels at 48 kilometers per hour for 5 hours. How many kilometers does it travel?",
+      "choices": [
+        "240",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_370",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 2,
+      "question": "One notebook costs 7 dollars. You buy 5 notebooks and pay with 47 dollars. How many dollars of change do you get?",
+      "choices": [
+        "12",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_371",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 3,
+      "question": "A recipe uses 22 eggs for one cake. How many eggs are needed for 10 cakes?",
+      "choices": [
+        "220",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_372",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 4,
+      "question": "Calculate 14 + 4 * 1.",
+      "choices": [
+        "18",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_373",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 5,
+      "question": "Calculate (7 + 5) * 6.",
+      "choices": [
+        "72",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_374",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 6,
+      "question": "Solve for x: 2 * x + 5 = 11.",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_375",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 7,
+      "question": "What is the area of a rectangle with sides 8 and 9?",
+      "choices": [
+        "72",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_376",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 8,
+      "question": "What is 16 squared?",
+      "choices": [
+        "256",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_377",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 9,
+      "question": "Divide 50 by 5.",
+      "choices": [
+        "10",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_378",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 10,
+      "question": "There are 36 apples shared equally among 9 people. How many apples does each person get?",
+      "choices": [
+        "4",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_379",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 11,
+      "question": "A box contains 2 pencils. How many pencils are in 6 boxes?",
+      "choices": [
+        "12",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_380",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 12,
+      "question": "Calculate 21 - 5 - 4.",
+      "choices": [
+        "12",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_381",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 13,
+      "question": "What is the perimeter of a rectangle with sides 22 and 4?",
+      "choices": [
+        "52",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_382",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 14,
+      "question": "Calculate 42 + 7.",
+      "choices": [
+        "49",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_train_arithmetic_383",
+      "split": "train",
+      "domain": "arithmetic",
+      "family": 15,
+      "question": "What is half of 32?",
+      "choices": [
+        "16",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_384",
+      "split": "dev",
+      "domain": "programming",
+      "family": 0,
+      "question": "What does this Python 3 code print?\na=list(range(4)); print(a[-2:])",
+      "choices": [
+        "[2, 3]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_385",
+      "split": "dev",
+      "domain": "programming",
+      "family": 1,
+      "question": "What does this Python 3 code print?\nprint(sum(x for x in range(4) if x % 3 == 0))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_386",
+      "split": "dev",
+      "domain": "programming",
+      "family": 2,
+      "question": "What does this Python 3 code print?\nd={x:x*x for x in range(25)}; print(d[18])",
+      "choices": [
+        "324",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_387",
+      "split": "dev",
+      "domain": "programming",
+      "family": 3,
+      "question": "What does this Python 3 code print?\na=[10,11,12]; b=list(a); b.pop(); print(len(a), len(b))",
+      "choices": [
+        "3 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_388",
+      "split": "dev",
+      "domain": "programming",
+      "family": 4,
+      "question": "What does this Python 3 code print?\nprint(13 // 2, 13 % 2)",
+      "choices": [
+        "6 1",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_389",
+      "split": "dev",
+      "domain": "programming",
+      "family": 5,
+      "question": "What does this Python 3 code print?\nprint(\"babca\".replace(\"a\", \"x\", 4))",
+      "choices": [
+        "bxbcx",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_390",
+      "split": "dev",
+      "domain": "programming",
+      "family": 6,
+      "question": "What does this Python 3 code print?\nprint(len(set([16,17,16,22,17])))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_391",
+      "split": "dev",
+      "domain": "programming",
+      "family": 7,
+      "question": "What does this Python 3 code print?\nprint([x+16 for x in range(3)])",
+      "choices": [
+        "[16, 17, 18]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_392",
+      "split": "dev",
+      "domain": "programming",
+      "family": 8,
+      "question": "What does this Python 3 code print?\na=[12,9]; b=a; b.append(1); print(len(a))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_393",
+      "split": "dev",
+      "domain": "programming",
+      "family": 9,
+      "question": "What does this Python 3 code print?\nprint([22,5,3,23,6][1:4:2])",
+      "choices": [
+        "[5, 23]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_394",
+      "split": "dev",
+      "domain": "programming",
+      "family": 10,
+      "question": "What does this Python 3 code print?\nprint(6 + 10 * 1)",
+      "choices": [
+        "16",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_395",
+      "split": "dev",
+      "domain": "programming",
+      "family": 11,
+      "question": "What does this Python 3 code print?\nprint(sorted([3,3,3]))",
+      "choices": [
+        "[3, 3, 3]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_396",
+      "split": "dev",
+      "domain": "programming",
+      "family": 12,
+      "question": "What does this Python 3 code print?\nprint(tuple(x*2 for x in range(6)))",
+      "choices": [
+        "(0, 2, 4, 6, 8, 10)",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_397",
+      "split": "dev",
+      "domain": "programming",
+      "family": 13,
+      "question": "What does this Python 3 code print?\nprint(\"gxy\" * 2)",
+      "choices": [
+        "gxygxy",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_398",
+      "split": "dev",
+      "domain": "programming",
+      "family": 14,
+      "question": "What does this Python 3 code print?\na=[11,5,6]; print(a.pop(), len(a))",
+      "choices": [
+        "6 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_399",
+      "split": "dev",
+      "domain": "programming",
+      "family": 15,
+      "question": "What does this Python 3 code print?\nd={\"x\":4,\"y\":10}; print(d.get(\"z\", 1))",
+      "choices": [
+        "1",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_400",
+      "split": "dev",
+      "domain": "programming",
+      "family": 0,
+      "question": "What does this Python 3 code print?\na=list(range(21)); print(a[-1:])",
+      "choices": [
+        "[20]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_401",
+      "split": "dev",
+      "domain": "programming",
+      "family": 1,
+      "question": "What does this Python 3 code print?\nprint(sum(x for x in range(6) if x % 7 == 0))",
+      "choices": [
+        "0",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_402",
+      "split": "dev",
+      "domain": "programming",
+      "family": 2,
+      "question": "What does this Python 3 code print?\nd={x:x*x for x in range(24)}; print(d[19])",
+      "choices": [
+        "361",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_403",
+      "split": "dev",
+      "domain": "programming",
+      "family": 3,
+      "question": "What does this Python 3 code print?\na=[11,12,13]; b=list(a); b.pop(); print(len(a), len(b))",
+      "choices": [
+        "3 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_404",
+      "split": "dev",
+      "domain": "programming",
+      "family": 4,
+      "question": "What does this Python 3 code print?\nprint(30 // 7, 30 % 7)",
+      "choices": [
+        "4 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_405",
+      "split": "dev",
+      "domain": "programming",
+      "family": 5,
+      "question": "What does this Python 3 code print?\nprint(\"gabca\".replace(\"a\", \"x\", 3))",
+      "choices": [
+        "gxbcx",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_406",
+      "split": "dev",
+      "domain": "programming",
+      "family": 6,
+      "question": "What does this Python 3 code print?\nprint(len(set([4,5,4,10,5])))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_407",
+      "split": "dev",
+      "domain": "programming",
+      "family": 7,
+      "question": "What does this Python 3 code print?\nprint([x+13 for x in range(7)])",
+      "choices": [
+        "[13, 14, 15, 16, 17, 18, 19]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_408",
+      "split": "dev",
+      "domain": "programming",
+      "family": 8,
+      "question": "What does this Python 3 code print?\na=[14,8]; b=a; b.append(5); print(len(a))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_409",
+      "split": "dev",
+      "domain": "programming",
+      "family": 9,
+      "question": "What does this Python 3 code print?\nprint([18,10,7,19,11][1:4:2])",
+      "choices": [
+        "[10, 19]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_410",
+      "split": "dev",
+      "domain": "programming",
+      "family": 10,
+      "question": "What does this Python 3 code print?\nprint(5 + 9 * 2)",
+      "choices": [
+        "23",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_411",
+      "split": "dev",
+      "domain": "programming",
+      "family": 11,
+      "question": "What does this Python 3 code print?\nprint(sorted([7,6,6]))",
+      "choices": [
+        "[6, 6, 7]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_412",
+      "split": "dev",
+      "domain": "programming",
+      "family": 12,
+      "question": "What does this Python 3 code print?\nprint(tuple(x*8 for x in range(6)))",
+      "choices": [
+        "(0, 8, 16, 24, 32, 40)",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_413",
+      "split": "dev",
+      "domain": "programming",
+      "family": 13,
+      "question": "What does this Python 3 code print?\nprint(\"bxy\" * 2)",
+      "choices": [
+        "bxybxy",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_414",
+      "split": "dev",
+      "domain": "programming",
+      "family": 14,
+      "question": "What does this Python 3 code print?\na=[11,2,2]; print(a.pop(), len(a))",
+      "choices": [
+        "2 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_programming_415",
+      "split": "dev",
+      "domain": "programming",
+      "family": 15,
+      "question": "What does this Python 3 code print?\nd={\"x\":6,\"y\":10}; print(d.get(\"z\", 7))",
+      "choices": [
+        "7",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_416",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 0,
+      "question": "What is 35 percent of 40?",
+      "choices": [
+        "14",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_417",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 1,
+      "question": "A vehicle travels at 120 kilometers per hour for 3 hours. How many kilometers does it travel?",
+      "choices": [
+        "360",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_418",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 2,
+      "question": "One notebook costs 20 dollars. You buy 6 notebooks and pay with 146 dollars. How many dollars of change do you get?",
+      "choices": [
+        "26",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_419",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 3,
+      "question": "A recipe uses 7 eggs for one cake. How many eggs are needed for 8 cakes?",
+      "choices": [
+        "56",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_420",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 4,
+      "question": "Calculate 11 + 4 * 7.",
+      "choices": [
+        "39",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_421",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 5,
+      "question": "Calculate (20 + 10) * 6.",
+      "choices": [
+        "180",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_422",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 6,
+      "question": "Solve for x: 5 * x + 4 = 49.",
+      "choices": [
+        "9",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_423",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 7,
+      "question": "What is the area of a rectangle with sides 9 and 9?",
+      "choices": [
+        "81",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_424",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 8,
+      "question": "What is 9 squared?",
+      "choices": [
+        "81",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_425",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 9,
+      "question": "Divide 180 by 10.",
+      "choices": [
+        "18",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_426",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 10,
+      "question": "There are 160 apples shared equally among 8 people. How many apples does each person get?",
+      "choices": [
+        "20",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_427",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 11,
+      "question": "A box contains 8 pencils. How many pencils are in 2 boxes?",
+      "choices": [
+        "16",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_428",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 12,
+      "question": "Calculate 23 - 7 - 5.",
+      "choices": [
+        "11",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_429",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 13,
+      "question": "What is the perimeter of a rectangle with sides 14 and 6?",
+      "choices": [
+        "40",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_430",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 14,
+      "question": "Calculate 54 + 7.",
+      "choices": [
+        "61",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_431",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 15,
+      "question": "What is half of 20?",
+      "choices": [
+        "10",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_432",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 0,
+      "question": "What is 40 percent of 60?",
+      "choices": [
+        "24",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_433",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 1,
+      "question": "A vehicle travels at 78 kilometers per hour for 5 hours. How many kilometers does it travel?",
+      "choices": [
+        "390",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_434",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 2,
+      "question": "One notebook costs 22 dollars. You buy 7 notebooks and pay with 183 dollars. How many dollars of change do you get?",
+      "choices": [
+        "29",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_435",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 3,
+      "question": "A recipe uses 7 eggs for one cake. How many eggs are needed for 2 cakes?",
+      "choices": [
+        "14",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_436",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 4,
+      "question": "Calculate 17 + 8 * 4.",
+      "choices": [
+        "49",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_437",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 5,
+      "question": "Calculate (12 + 8) * 3.",
+      "choices": [
+        "60",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_438",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 6,
+      "question": "Solve for x: 10 * x + 3 = 43.",
+      "choices": [
+        "4",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_439",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 7,
+      "question": "What is the area of a rectangle with sides 14 and 7?",
+      "choices": [
+        "98",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_440",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 8,
+      "question": "What is 11 squared?",
+      "choices": [
+        "121",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_441",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 9,
+      "question": "Divide 144 by 9.",
+      "choices": [
+        "16",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_442",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 10,
+      "question": "There are 40 apples shared equally among 5 people. How many apples does each person get?",
+      "choices": [
+        "8",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_443",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 11,
+      "question": "A box contains 23 pencils. How many pencils are in 5 boxes?",
+      "choices": [
+        "115",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_444",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 12,
+      "question": "Calculate 27 - 9 - 6.",
+      "choices": [
+        "12",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_445",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 13,
+      "question": "What is the perimeter of a rectangle with sides 9 and 8?",
+      "choices": [
+        "34",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_446",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 14,
+      "question": "Calculate 50 + 1.",
+      "choices": [
+        "51",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_dev_arithmetic_447",
+      "split": "dev",
+      "domain": "arithmetic",
+      "family": 15,
+      "question": "What is half of 44?",
+      "choices": [
+        "22",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_448",
+      "split": "test",
+      "domain": "programming",
+      "family": 0,
+      "question": "What does this Python 3 code print?\na=list(range(20)); print(a[-5:])",
+      "choices": [
+        "[15, 16, 17, 18, 19]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_449",
+      "split": "test",
+      "domain": "programming",
+      "family": 1,
+      "question": "What does this Python 3 code print?\nprint(sum(x for x in range(19) if x % 6 == 0))",
+      "choices": [
+        "36",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_450",
+      "split": "test",
+      "domain": "programming",
+      "family": 2,
+      "question": "What does this Python 3 code print?\nd={x:x*x for x in range(32)}; print(d[21])",
+      "choices": [
+        "441",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_451",
+      "split": "test",
+      "domain": "programming",
+      "family": 3,
+      "question": "What does this Python 3 code print?\na=[9,10,11]; b=list(a); b.pop(); print(len(a), len(b))",
+      "choices": [
+        "3 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_452",
+      "split": "test",
+      "domain": "programming",
+      "family": 4,
+      "question": "What does this Python 3 code print?\nprint(32 // 10, 32 % 10)",
+      "choices": [
+        "3 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_453",
+      "split": "test",
+      "domain": "programming",
+      "family": 5,
+      "question": "What does this Python 3 code print?\nprint(\"eabca\".replace(\"a\", \"x\", 4))",
+      "choices": [
+        "exbcx",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_454",
+      "split": "test",
+      "domain": "programming",
+      "family": 6,
+      "question": "What does this Python 3 code print?\nprint(len(set([7,8,7,8,8])))",
+      "choices": [
+        "2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_455",
+      "split": "test",
+      "domain": "programming",
+      "family": 7,
+      "question": "What does this Python 3 code print?\nprint([x+3 for x in range(5)])",
+      "choices": [
+        "[3, 4, 5, 6, 7]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_456",
+      "split": "test",
+      "domain": "programming",
+      "family": 8,
+      "question": "What does this Python 3 code print?\na=[21,8]; b=a; b.append(7); print(len(a))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_457",
+      "split": "test",
+      "domain": "programming",
+      "family": 9,
+      "question": "What does this Python 3 code print?\nprint([2,4,2,3,5][1:4:2])",
+      "choices": [
+        "[4, 3]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_458",
+      "split": "test",
+      "domain": "programming",
+      "family": 10,
+      "question": "What does this Python 3 code print?\nprint(4 + 7 * 1)",
+      "choices": [
+        "11",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_459",
+      "split": "test",
+      "domain": "programming",
+      "family": 11,
+      "question": "What does this Python 3 code print?\nprint(sorted([13,4,6]))",
+      "choices": [
+        "[4, 6, 13]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_460",
+      "split": "test",
+      "domain": "programming",
+      "family": 12,
+      "question": "What does this Python 3 code print?\nprint(tuple(x*6 for x in range(2)))",
+      "choices": [
+        "(0, 6)",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_461",
+      "split": "test",
+      "domain": "programming",
+      "family": 13,
+      "question": "What does this Python 3 code print?\nprint(\"cxy\" * 3)",
+      "choices": [
+        "cxycxycxy",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_462",
+      "split": "test",
+      "domain": "programming",
+      "family": 14,
+      "question": "What does this Python 3 code print?\na=[18,3,7]; print(a.pop(), len(a))",
+      "choices": [
+        "7 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_463",
+      "split": "test",
+      "domain": "programming",
+      "family": 15,
+      "question": "What does this Python 3 code print?\nd={\"x\":10,\"y\":6}; print(d.get(\"z\", 3))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_464",
+      "split": "test",
+      "domain": "programming",
+      "family": 0,
+      "question": "What does this Python 3 code print?\na=list(range(23)); print(a[-2:])",
+      "choices": [
+        "[21, 22]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_465",
+      "split": "test",
+      "domain": "programming",
+      "family": 1,
+      "question": "What does this Python 3 code print?\nprint(sum(x for x in range(18) if x % 9 == 0))",
+      "choices": [
+        "9",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_466",
+      "split": "test",
+      "domain": "programming",
+      "family": 2,
+      "question": "What does this Python 3 code print?\nd={x:x*x for x in range(7)}; print(d[1])",
+      "choices": [
+        "1",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_467",
+      "split": "test",
+      "domain": "programming",
+      "family": 3,
+      "question": "What does this Python 3 code print?\na=[23,24,25]; b=list(a); b.pop(); print(len(a), len(b))",
+      "choices": [
+        "3 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_468",
+      "split": "test",
+      "domain": "programming",
+      "family": 4,
+      "question": "What does this Python 3 code print?\nprint(13 // 10, 13 % 10)",
+      "choices": [
+        "1 3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_469",
+      "split": "test",
+      "domain": "programming",
+      "family": 5,
+      "question": "What does this Python 3 code print?\nprint(\"fabca\".replace(\"a\", \"x\", 8))",
+      "choices": [
+        "fxbcx",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_470",
+      "split": "test",
+      "domain": "programming",
+      "family": 6,
+      "question": "What does this Python 3 code print?\nprint(len(set([18,19,18,19,19])))",
+      "choices": [
+        "2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_471",
+      "split": "test",
+      "domain": "programming",
+      "family": 7,
+      "question": "What does this Python 3 code print?\nprint([x+8 for x in range(3)])",
+      "choices": [
+        "[8, 9, 10]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_472",
+      "split": "test",
+      "domain": "programming",
+      "family": 8,
+      "question": "What does this Python 3 code print?\na=[10,3]; b=a; b.append(2); print(len(a))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_473",
+      "split": "test",
+      "domain": "programming",
+      "family": 9,
+      "question": "What does this Python 3 code print?\nprint([10,7,2,11,8][1:4:2])",
+      "choices": [
+        "[7, 11]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_474",
+      "split": "test",
+      "domain": "programming",
+      "family": 10,
+      "question": "What does this Python 3 code print?\nprint(2 + 7 * 4)",
+      "choices": [
+        "30",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_475",
+      "split": "test",
+      "domain": "programming",
+      "family": 11,
+      "question": "What does this Python 3 code print?\nprint(sorted([18,8,6]))",
+      "choices": [
+        "[6, 8, 18]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_476",
+      "split": "test",
+      "domain": "programming",
+      "family": 12,
+      "question": "What does this Python 3 code print?\nprint(tuple(x*5 for x in range(4)))",
+      "choices": [
+        "(0, 5, 10, 15)",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_477",
+      "split": "test",
+      "domain": "programming",
+      "family": 13,
+      "question": "What does this Python 3 code print?\nprint(\"bxy\" * 1)",
+      "choices": [
+        "bxy",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_478",
+      "split": "test",
+      "domain": "programming",
+      "family": 14,
+      "question": "What does this Python 3 code print?\na=[21,5,6]; print(a.pop(), len(a))",
+      "choices": [
+        "6 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_479",
+      "split": "test",
+      "domain": "programming",
+      "family": 15,
+      "question": "What does this Python 3 code print?\nd={\"x\":7,\"y\":5}; print(d.get(\"z\", 1))",
+      "choices": [
+        "1",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_480",
+      "split": "test",
+      "domain": "programming",
+      "family": 0,
+      "question": "What does this Python 3 code print?\na=list(range(2)); print(a[-1:])",
+      "choices": [
+        "[1]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_481",
+      "split": "test",
+      "domain": "programming",
+      "family": 1,
+      "question": "What does this Python 3 code print?\nprint(sum(x for x in range(7) if x % 7 == 0))",
+      "choices": [
+        "0",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_482",
+      "split": "test",
+      "domain": "programming",
+      "family": 2,
+      "question": "What does this Python 3 code print?\nd={x:x*x for x in range(31)}; print(d[20])",
+      "choices": [
+        "400",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_483",
+      "split": "test",
+      "domain": "programming",
+      "family": 3,
+      "question": "What does this Python 3 code print?\na=[18,19,20]; b=list(a); b.pop(); print(len(a), len(b))",
+      "choices": [
+        "3 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_484",
+      "split": "test",
+      "domain": "programming",
+      "family": 4,
+      "question": "What does this Python 3 code print?\nprint(14 // 6, 14 % 6)",
+      "choices": [
+        "2 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_485",
+      "split": "test",
+      "domain": "programming",
+      "family": 5,
+      "question": "What does this Python 3 code print?\nprint(\"fabca\".replace(\"a\", \"x\", 6))",
+      "choices": [
+        "fxbcx",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_486",
+      "split": "test",
+      "domain": "programming",
+      "family": 6,
+      "question": "What does this Python 3 code print?\nprint(len(set([15,16,15,19,16])))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_487",
+      "split": "test",
+      "domain": "programming",
+      "family": 7,
+      "question": "What does this Python 3 code print?\nprint([x+9 for x in range(5)])",
+      "choices": [
+        "[9, 10, 11, 12, 13]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_488",
+      "split": "test",
+      "domain": "programming",
+      "family": 8,
+      "question": "What does this Python 3 code print?\na=[16,7]; b=a; b.append(1); print(len(a))",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_489",
+      "split": "test",
+      "domain": "programming",
+      "family": 9,
+      "question": "What does this Python 3 code print?\nprint([16,10,6,17,11][1:4:2])",
+      "choices": [
+        "[10, 17]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_490",
+      "split": "test",
+      "domain": "programming",
+      "family": 10,
+      "question": "What does this Python 3 code print?\nprint(6 + 7 * 4)",
+      "choices": [
+        "34",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_491",
+      "split": "test",
+      "domain": "programming",
+      "family": 11,
+      "question": "What does this Python 3 code print?\nprint(sorted([18,3,4]))",
+      "choices": [
+        "[3, 4, 18]",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_492",
+      "split": "test",
+      "domain": "programming",
+      "family": 12,
+      "question": "What does this Python 3 code print?\nprint(tuple(x*4 for x in range(7)))",
+      "choices": [
+        "(0, 4, 8, 12, 16, 20, 24)",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_493",
+      "split": "test",
+      "domain": "programming",
+      "family": 13,
+      "question": "What does this Python 3 code print?\nprint(\"gxy\" * 3)",
+      "choices": [
+        "gxygxygxy",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_494",
+      "split": "test",
+      "domain": "programming",
+      "family": 14,
+      "question": "What does this Python 3 code print?\na=[21,3,5]; print(a.pop(), len(a))",
+      "choices": [
+        "5 2",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_programming_495",
+      "split": "test",
+      "domain": "programming",
+      "family": 15,
+      "question": "What does this Python 3 code print?\nd={\"x\":19,\"y\":3}; print(d.get(\"z\", 7))",
+      "choices": [
+        "7",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_496",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 0,
+      "question": "What is 45 percent of 440?",
+      "choices": [
+        "198",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_497",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 1,
+      "question": "A vehicle travels at 30 kilometers per hour for 3 hours. How many kilometers does it travel?",
+      "choices": [
+        "90",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_498",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 2,
+      "question": "One notebook costs 14 dollars. You buy 7 notebooks and pay with 119 dollars. How many dollars of change do you get?",
+      "choices": [
+        "21",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_499",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 3,
+      "question": "A recipe uses 13 eggs for one cake. How many eggs are needed for 8 cakes?",
+      "choices": [
+        "104",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_500",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 4,
+      "question": "Calculate 18 + 3 * 3.",
+      "choices": [
+        "27",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_501",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 5,
+      "question": "Calculate (13 + 4) * 7.",
+      "choices": [
+        "119",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_502",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 6,
+      "question": "Solve for x: 10 * x + 7 = 197.",
+      "choices": [
+        "19",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_503",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 7,
+      "question": "What is the area of a rectangle with sides 12 and 4?",
+      "choices": [
+        "48",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_504",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 8,
+      "question": "What is 8 squared?",
+      "choices": [
+        "64",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_505",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 9,
+      "question": "Divide 210 by 10.",
+      "choices": [
+        "21",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_506",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 10,
+      "question": "There are 150 apples shared equally among 10 people. How many apples does each person get?",
+      "choices": [
+        "15",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_507",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 11,
+      "question": "A box contains 7 pencils. How many pencils are in 10 boxes?",
+      "choices": [
+        "70",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_508",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 12,
+      "question": "Calculate 20 - 10 - 3.",
+      "choices": [
+        "7",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_509",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 13,
+      "question": "What is the perimeter of a rectangle with sides 14 and 5?",
+      "choices": [
+        "38",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_510",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 14,
+      "question": "Calculate 27 + 1.",
+      "choices": [
+        "28",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_511",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 15,
+      "question": "What is half of 12?",
+      "choices": [
+        "6",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_512",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 0,
+      "question": "What is 40 percent of 300?",
+      "choices": [
+        "120",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_513",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 1,
+      "question": "A vehicle travels at 18 kilometers per hour for 10 hours. How many kilometers does it travel?",
+      "choices": [
+        "180",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_514",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 2,
+      "question": "One notebook costs 15 dollars. You buy 3 notebooks and pay with 63 dollars. How many dollars of change do you get?",
+      "choices": [
+        "18",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_515",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 3,
+      "question": "A recipe uses 5 eggs for one cake. How many eggs are needed for 7 cakes?",
+      "choices": [
+        "35",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_516",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 4,
+      "question": "Calculate 5 + 10 * 4.",
+      "choices": [
+        "45",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_517",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 5,
+      "question": "Calculate (7 + 9) * 7.",
+      "choices": [
+        "112",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_518",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 6,
+      "question": "Solve for x: 5 * x + 2 = 22.",
+      "choices": [
+        "4",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_519",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 7,
+      "question": "What is the area of a rectangle with sides 11 and 10?",
+      "choices": [
+        "110",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_520",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 8,
+      "question": "What is 20 squared?",
+      "choices": [
+        "400",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_521",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 9,
+      "question": "Divide 153 by 9.",
+      "choices": [
+        "17",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_522",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 10,
+      "question": "There are 35 apples shared equally among 5 people. How many apples does each person get?",
+      "choices": [
+        "7",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_523",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 11,
+      "question": "A box contains 10 pencils. How many pencils are in 9 boxes?",
+      "choices": [
+        "90",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_524",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 12,
+      "question": "Calculate 29 - 9 - 2.",
+      "choices": [
+        "18",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_525",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 13,
+      "question": "What is the perimeter of a rectangle with sides 8 and 9?",
+      "choices": [
+        "34",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_526",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 14,
+      "question": "Calculate 90 + 1.",
+      "choices": [
+        "91",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_527",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 15,
+      "question": "What is half of 6?",
+      "choices": [
+        "3",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_528",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 0,
+      "question": "What is 10 percent of 320?",
+      "choices": [
+        "32",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_529",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 1,
+      "question": "A vehicle travels at 96 kilometers per hour for 10 hours. How many kilometers does it travel?",
+      "choices": [
+        "960",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_530",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 2,
+      "question": "One notebook costs 21 dollars. You buy 4 notebooks and pay with 109 dollars. How many dollars of change do you get?",
+      "choices": [
+        "25",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_531",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 3,
+      "question": "A recipe uses 16 eggs for one cake. How many eggs are needed for 4 cakes?",
+      "choices": [
+        "64",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_532",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 4,
+      "question": "Calculate 4 + 5 * 1.",
+      "choices": [
+        "9",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_533",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 5,
+      "question": "Calculate (14 + 2) * 3.",
+      "choices": [
+        "48",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_534",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 6,
+      "question": "Solve for x: 3 * x + 7 = 52.",
+      "choices": [
+        "15",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_535",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 7,
+      "question": "What is the area of a rectangle with sides 16 and 8?",
+      "choices": [
+        "128",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_536",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 8,
+      "question": "What is 15 squared?",
+      "choices": [
+        "225",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_537",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 9,
+      "question": "Divide 184 by 8.",
+      "choices": [
+        "23",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_538",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 10,
+      "question": "There are 35 apples shared equally among 7 people. How many apples does each person get?",
+      "choices": [
+        "5",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_539",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 11,
+      "question": "A box contains 22 pencils. How many pencils are in 4 boxes?",
+      "choices": [
+        "88",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_540",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 12,
+      "question": "Calculate 16 - 2 - 7.",
+      "choices": [
+        "7",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_541",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 13,
+      "question": "What is the perimeter of a rectangle with sides 15 and 2?",
+      "choices": [
+        "34",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_542",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 14,
+      "question": "Calculate 88 + 1.",
+      "choices": [
+        "89",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "recovery_test_arithmetic_543",
+      "split": "test",
+      "domain": "arithmetic",
+      "family": 15,
+      "question": "What is half of 24?",
+      "choices": [
+        "12",
+        "unused1",
+        "unused2",
+        "unused3"
+      ],
+      "answer": "A"
+    }
+  ]
+}

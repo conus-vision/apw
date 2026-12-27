@@ -1,0 +1,167 @@
+{
+  "status": "completed",
+  "source": "blk.15.ffn_down.weight",
+  "full": [
+    {
+      "bytes": 30937687,
+      "source_bytes": 33030144,
+      "group": 128,
+      "profiles": 8,
+      "kind": 0,
+      "table_bytes": 6144,
+      "index_bytes": 172032,
+      "code_bytes": 27782167,
+      "metadata_bytes": 2977327,
+      "saving_pct": 6.334992060585631,
+      "bit_exact": true,
+      "seconds": 4.474935199999891,
+      "training": [
+        {
+          "iteration": 0,
+          "used_profiles": 8
+        },
+        {
+          "iteration": 1,
+          "used_profiles": 8
+        },
+        {
+          "iteration": 2,
+          "used_profiles": 8
+        },
+        {
+          "iteration": 3,
+          "used_profiles": 8
+        },
+        {
+          "iteration": 4,
+          "used_profiles": 8
+        },
+        {
+          "iteration": 5,
+          "used_profiles": 8
+        }
+      ]
+    },
+    {
+      "bytes": 30881582,
+      "source_bytes": 33030144,
+      "group": 512,
+      "profiles": 8,
+      "kind": 0,
+      "table_bytes": 6144,
+      "index_bytes": 43008,
+      "code_bytes": 27855086,
+      "metadata_bytes": 2977327,
+      "saving_pct": 6.50485205271888,
+      "bit_exact": true,
+      "seconds": 4.2577076000006855,
+      "training": [
+        {
+          "iteration": 0,
+          "used_profiles": 8
+        },
+        {
+          "iteration": 1,
+          "used_profiles": 8
+        },
+        {
+          "iteration": 2,
+          "used_profiles": 8
+        },
+        {
+          "iteration": 3,
+          "used_profiles": 8
+        },
+        {
+          "iteration": 4,
+          "used_profiles": 8
+        },
+        {
+          "iteration": 5,
+          "used_profiles": 8
+        }
+      ]
+    },
+    {
+      "bytes": 30875019,
+      "source_bytes": 33030144,
+      "group": 512,
+      "profiles": 8,
+      "kind": 1,
+      "table_bytes": 65536,
+      "index_bytes": 43008,
+      "code_bytes": 27789131,
+      "metadata_bytes": 2977327,
+      "saving_pct": 6.524721781412756,
+      "bit_exact": true,
+      "seconds": 4.749174100000346,
+      "training": [
+        {
+          "iteration": 0,
+          "used_profiles": 8
+        },
+        {
+          "iteration": 1,
+          "used_profiles": 8
+        },
+        {
+          "iteration": 2,
+          "used_profiles": 8
+        },
+        {
+          "iteration": 3,
+          "used_profiles": 8
+        },
+        {
+          "iteration": 4,
+          "used_profiles": 8
+        },
+        {
+          "iteration": 5,
+          "used_profiles": 8
+        }
+      ]
+    },
+    {
+      "bytes": 30870263,
+      "source_bytes": 33030144,
+      "group": 1024,
+      "profiles": 8,
+      "kind": 1,
+      "table_bytes": 65536,
+      "index_bytes": 21504,
+      "code_bytes": 27805879,
+      "metadata_bytes": 2977327,
+      "saving_pct": 6.539120749821736,
+      "bit_exact": true,
+      "seconds": 4.686402000000271,
+      "training": [
+        {
+          "iteration": 0,
+          "used_profiles": 8
+        },
+        {
+          "iteration": 1,
+          "used_profiles": 8
+        },
+        {
+          "iteration": 2,
+          "used_profiles": 8
+        },
+        {
+          "iteration": 3,
+          "used_profiles": 8
+        },
+        {
+          "iteration": 4,
+          "used_profiles": 8
+        },
+        {
+          "iteration": 5,
+          "used_profiles": 8
+        }
+      ]
+    }
+  ],
+  "scope": "Probability profiles trained on full tensor, explicitly stored and charged to the file."
+}

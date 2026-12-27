@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "rows": [
+    {
+      "method": "raw_zstd3",
+      "native_bytes": 561778,
+      "archive_bytes": 556361,
+      "blocks": 21,
+      "random_access_verified": true
+    },
+    {
+      "method": "planes_zstd9",
+      "native_bytes": 561778,
+      "archive_bytes": 555061,
+      "blocks": 21,
+      "random_access_verified": true
+    },
+    {
+      "method": "bits_zstd9",
+      "native_bytes": 561778,
+      "archive_bytes": 562565,
+      "blocks": 21,
+      "random_access_verified": true
+    },
+    {
+      "method": "raw_zlib6",
+      "native_bytes": 561778,
+      "archive_bytes": 556633,
+      "blocks": 21,
+      "random_access_verified": true
+    },
+    {
+      "method": "raw_brotli4",
+      "native_bytes": 561778,
+      "archive_bytes": 555170,
+      "blocks": 21,
+      "random_access_verified": true
+    },
+    {
+      "method": "context_rans",
+      "native_bytes": 561778,
+      "archive_bytes": 546082,
+      "blocks": 21,
+      "random_access_verified": true
+    },
+    {
+      "method": "hybrid",
+      "native_bytes": 561778,
+      "archive_bytes": 545053,
+      "blocks": 21,
+      "random_access_verified": true
+    }
+  ]
+}

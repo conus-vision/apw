@@ -1,0 +1,290 @@
+{
+  "rows": [
+    {
+      "tensor": "blk.0.ffn_gate.weight",
+      "weights": 2097152,
+      "source_bytes": 1179648,
+      "variants": [
+        {
+          "exception_fraction": 0,
+          "native_bytes": 1179648,
+          "encoded_bytes": 428760,
+          "saving_pct": 63.653564453125,
+          "relative_weight_mse": 0.19371411204338074,
+          "parts_bytes": {
+            "scales": 23685,
+            "ternary_codes": 405000,
+            "exception_mask": 25,
+            "exception_codes": 9,
+            "touched_Q4_metadata": 9
+          },
+          "exception_values_exact": true,
+          "whole_weights_exact": false
+        },
+        {
+          "exception_fraction": 0.01,
+          "native_bytes": 1179648,
+          "encoded_bytes": 568345,
+          "saving_pct": 51.82079739040799,
+          "relative_weight_mse": 0.1584973782300949,
+          "parts_bytes": {
+            "scales": 23685,
+            "ternary_codes": 405000,
+            "exception_mask": 32542,
+            "exception_codes": 5431,
+            "touched_Q4_metadata": 101655
+          },
+          "exception_values_exact": true,
+          "whole_weights_exact": false
+        },
+        {
+          "exception_fraction": 0.05,
+          "native_bytes": 1179648,
+          "encoded_bytes": 671471,
+          "saving_pct": 43.078698052300346,
+          "relative_weight_mse": 0.11844869703054428,
+          "parts_bytes": {
+            "scales": 23685,
+            "ternary_codes": 405000,
+            "exception_mask": 95023,
+            "exception_codes": 35273,
+            "touched_Q4_metadata": 112458
+          },
+          "exception_values_exact": true,
+          "whole_weights_exact": false
+        },
+        {
+          "exception_fraction": 0.1,
+          "native_bytes": 1179648,
+          "encoded_bytes": 770556,
+          "saving_pct": 34.679158528645836,
+          "relative_weight_mse": 0.09723736345767975,
+          "parts_bytes": {
+            "scales": 23685,
+            "ternary_codes": 405000,
+            "exception_mask": 139934,
+            "exception_codes": 89447,
+            "touched_Q4_metadata": 112458
+          },
+          "exception_values_exact": true,
+          "whole_weights_exact": false
+        },
+        {
+          "exception_fraction": 0.2,
+          "native_bytes": 1179648,
+          "encoded_bytes": 933366,
+          "saving_pct": 20.877583821614586,
+          "relative_weight_mse": 0.0676344484090805,
+          "parts_bytes": {
+            "scales": 23685,
+            "ternary_codes": 405000,
+            "exception_mask": 198366,
+            "exception_codes": 193825,
+            "touched_Q4_metadata": 112458
+          },
+          "exception_values_exact": true,
+          "whole_weights_exact": false
+        }
+      ],
+      "Q2_K": {
+        "native_bytes": 688128,
+        "relative_weight_mse": 0.09138273447751999
+      },
+      "Q3_K": {
+        "native_bytes": 901120,
+        "relative_weight_mse": 0.023398010060191154
+      }
+    },
+    {
+      "tensor": "blk.15.ffn_down.weight",
+      "weights": 2097152,
+      "source_bytes": 1179648,
+      "variants": [
+        {
+          "exception_fraction": 0,
+          "native_bytes": 1179648,
+          "encoded_bytes": 429256,
+          "saving_pct": 63.61151801215278,
+          "relative_weight_mse": 0.1910657286643982,
+          "parts_bytes": {
+            "scales": 23811,
+            "ternary_codes": 405370,
+            "exception_mask": 25,
+            "exception_codes": 9,
+            "touched_Q4_metadata": 9
+          },
+          "exception_values_exact": true,
+          "whole_weights_exact": false
+        },
+        {
+          "exception_fraction": 0.01,
+          "native_bytes": 1179648,
+          "encoded_bytes": 571213,
+          "saving_pct": 51.577674018012154,
+          "relative_weight_mse": 0.15921297669410706,
+          "parts_bytes": {
+            "scales": 23811,
+            "ternary_codes": 405370,
+            "exception_mask": 32906,
+            "exception_codes": 5076,
+            "touched_Q4_metadata": 104018
+          },
+          "exception_values_exact": true,
+          "whole_weights_exact": false
+        },
+        {
+          "exception_fraction": 0.05,
+          "native_bytes": 1179648,
+          "encoded_bytes": 670255,
+          "saving_pct": 43.18177964952257,
+          "relative_weight_mse": 0.11951866745948792,
+          "parts_bytes": {
+            "scales": 23811,
+            "ternary_codes": 405370,
+            "exception_mask": 95955,
+            "exception_codes": 33102,
+            "touched_Q4_metadata": 111985
+          },
+          "exception_values_exact": true,
+          "whole_weights_exact": false
+        },
+        {
+          "exception_fraction": 0.1,
+          "native_bytes": 1179648,
+          "encoded_bytes": 771695,
+          "saving_pct": 34.582604302300346,
+          "relative_weight_mse": 0.09880432486534119,
+          "parts_bytes": {
+            "scales": 23811,
+            "ternary_codes": 405370,
+            "exception_mask": 141770,
+            "exception_codes": 88727,
+            "touched_Q4_metadata": 111985
+          },
+          "exception_values_exact": true,
+          "whole_weights_exact": false
+        },
+        {
+          "exception_fraction": 0.2,
+          "native_bytes": 1179648,
+          "encoded_bytes": 932196,
+          "saving_pct": 20.976765950520836,
+          "relative_weight_mse": 0.06846891343593597,
+          "parts_bytes": {
+            "scales": 23811,
+            "ternary_codes": 405370,
+            "exception_mask": 198101,
+            "exception_codes": 192897,
+            "touched_Q4_metadata": 111985
+          },
+          "exception_values_exact": true,
+          "whole_weights_exact": false
+        }
+      ],
+      "Q2_K": {
+        "native_bytes": 688128,
+        "relative_weight_mse": 0.09015761315822601
+      },
+      "Q3_K": {
+        "native_bytes": 901120,
+        "relative_weight_mse": 0.022973954677581787
+      }
+    },
+    {
+      "tensor": "blk.31.ffn_gate.weight",
+      "weights": 2097152,
+      "source_bytes": 1179648,
+      "variants": [
+        {
+          "exception_fraction": 0,
+          "native_bytes": 1179648,
+          "encoded_bytes": 430932,
+          "saving_pct": 63.46944173177083,
+          "relative_weight_mse": 0.19008076190948486,
+          "parts_bytes": {
+            "scales": 24577,
+            "ternary_codes": 406280,
+            "exception_mask": 25,
+            "exception_codes": 9,
+            "touched_Q4_metadata": 9
+          },
+          "exception_values_exact": true,
+          "whole_weights_exact": false
+        },
+        {
+          "exception_fraction": 0.01,
+          "native_bytes": 1179648,
+          "encoded_bytes": 561092,
+          "saving_pct": 52.435641818576386,
+          "relative_weight_mse": 0.15342798829078674,
+          "parts_bytes": {
+            "scales": 24577,
+            "ternary_codes": 406280,
+            "exception_mask": 31287,
+            "exception_codes": 5693,
+            "touched_Q4_metadata": 93223
+          },
+          "exception_values_exact": true,
+          "whole_weights_exact": false
+        },
+        {
+          "exception_fraction": 0.05,
+          "native_bytes": 1179648,
+          "encoded_bytes": 675186,
+          "saving_pct": 42.763773600260414,
+          "relative_weight_mse": 0.11328054219484329,
+          "parts_bytes": {
+            "scales": 24577,
+            "ternary_codes": 406280,
+            "exception_mask": 89657,
+            "exception_codes": 40259,
+            "touched_Q4_metadata": 114381
+          },
+          "exception_values_exact": true,
+          "whole_weights_exact": false
+        },
+        {
+          "exception_fraction": 0.1,
+          "native_bytes": 1179648,
+          "encoded_bytes": 766859,
+          "saving_pct": 34.99255710177951,
+          "relative_weight_mse": 0.08852685242891312,
+          "parts_bytes": {
+            "scales": 24577,
+            "ternary_codes": 406280,
+            "exception_mask": 129801,
+            "exception_codes": 91752,
+            "touched_Q4_metadata": 114417
+          },
+          "exception_values_exact": true,
+          "whole_weights_exact": false
+        },
+        {
+          "exception_fraction": 0.2,
+          "native_bytes": 1179648,
+          "encoded_bytes": 932348,
+          "saving_pct": 20.963880750868057,
+          "relative_weight_mse": 0.05969991907477379,
+          "parts_bytes": {
+            "scales": 24577,
+            "ternary_codes": 406280,
+            "exception_mask": 190173,
+            "exception_codes": 196469,
+            "touched_Q4_metadata": 114817
+          },
+          "exception_values_exact": true,
+          "whole_weights_exact": false
+        }
+      ],
+      "Q2_K": {
+        "native_bytes": 688128,
+        "relative_weight_mse": 0.09010639786720276
+      },
+      "Q3_K": {
+        "native_bytes": 901120,
+        "relative_weight_mse": 0.02293158322572708
+      }
+    }
+  ],
+  "scope": "Three tensor samples, 6,291,456 source weights total. Simple MSE-fitted ternary groups, not Bonsai weights or its training recipe; no quality/inference test. Exception masks/codes/scales/native block metadata all counted; quality is weight error only."
+}

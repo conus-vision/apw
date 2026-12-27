@@ -1,0 +1,1874 @@
+[
+  {
+    "id": "programming_0",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\na=[1,2]; b=a; b.append(3); print(len(a))",
+    "choices": [
+      "1",
+      "3",
+      "2",
+      "Error"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "programming_1",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint([0,1,2,3,4][1:4:2])",
+    "choices": [
+      "[0, 2]",
+      "[1, 2, 3]",
+      "[2, 4]",
+      "[1, 3]"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "programming_2",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint(-7 // 3)",
+    "choices": [
+      "-4",
+      "-3",
+      "2",
+      "-2"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "programming_3",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint(2 ** 3 ** 2)",
+    "choices": [
+      "64",
+      "512",
+      "256",
+      "36"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "programming_8",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint('abcde'[::-2])",
+    "choices": [
+      "ec",
+      "eca",
+      "ace",
+      "edcba"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "programming_9",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nd={'a':1}; print(d.get('b',9))",
+    "choices": [
+      "None",
+      "9",
+      "Error",
+      "1"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "programming_10",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint(len(list(zip([1,2,3],[4,5]))))",
+    "choices": [
+      "5",
+      "Error",
+      "2",
+      "3"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "programming_11",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint(5 & 3)",
+    "choices": [
+      "8",
+      "2",
+      "1",
+      "7"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "programming_16",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\na=[1,2]; print(a.append(3))",
+    "choices": [
+      "[1, 2, 3]",
+      "True",
+      "None",
+      "3"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "programming_17",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint('xy' * 3)",
+    "choices": [
+      "xxxyyy",
+      "Error",
+      "xyxyxy",
+      "xy3"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "programming_18",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nf=[lambda: i for i in range(3)]; print(f[0]())",
+    "choices": [
+      "0",
+      "Error",
+      "2",
+      "1"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "programming_19",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint(tuple(range(2,7,2)))",
+    "choices": [
+      "(2, 4)",
+      "(2, 3, 4, 5, 6)",
+      "(2, 4, 6, 8)",
+      "(2, 4, 6)"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "programming_24",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint(len('a\\nb'))",
+    "choices": [
+      "5",
+      "2",
+      "4",
+      "3"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "programming_25",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint([1,2,3].index(2))",
+    "choices": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "programming_26",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint(list(reversed([1,2])))",
+    "choices": [
+      "[2, 1]",
+      "[1, 2]",
+      "[2]",
+      "None"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "programming_27",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint(sum([True, False, True]))",
+    "choices": [
+      "2",
+      "3",
+      "True",
+      "1"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "general_knowledge_0",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Which planet is closest to the Sun?",
+    "choices": [
+      "Earth",
+      "Mars",
+      "Mercury",
+      "Venus"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "general_knowledge_1",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "What is the capital of Australia?",
+    "choices": [
+      "Perth",
+      "Canberra",
+      "Sydney",
+      "Melbourne"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "general_knowledge_2",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Who wrote Pride and Prejudice?",
+    "choices": [
+      "George Eliot",
+      "Charlotte Bronte",
+      "Jane Austen",
+      "Virginia Woolf"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "general_knowledge_3",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Which element has the chemical symbol Fe?",
+    "choices": [
+      "Fluorine",
+      "Francium",
+      "Iron",
+      "Fermium"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "general_knowledge_8",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Which organ produces insulin?",
+    "choices": [
+      "Liver",
+      "Kidney",
+      "Pancreas",
+      "Spleen"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "general_knowledge_9",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Which country contains the ancient city of Petra?",
+    "choices": [
+      "Jordan",
+      "Egypt",
+      "Turkey",
+      "Greece"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "general_knowledge_10",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Who formulated the laws of planetary motion?",
+    "choices": [
+      "Johannes Kepler",
+      "Isaac Newton",
+      "Nicolaus Copernicus",
+      "Galileo Galilei"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "general_knowledge_11",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "What is the currency of Japan?",
+    "choices": [
+      "Baht",
+      "Yen",
+      "Won",
+      "Yuan"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "general_knowledge_16",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Which gas makes up most of Earth's atmosphere?",
+    "choices": [
+      "Argon",
+      "Nitrogen",
+      "Oxygen",
+      "Carbon dioxide"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "general_knowledge_17",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "What is the capital of Mongolia?",
+    "choices": [
+      "Tashkent",
+      "Ulaanbaatar",
+      "Bishkek",
+      "Astana"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "general_knowledge_18",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Which scientist discovered penicillin?",
+    "choices": [
+      "Alexander Fleming",
+      "Joseph Lister",
+      "Robert Koch",
+      "Louis Pasteur"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "general_knowledge_19",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Which river runs through Baghdad?",
+    "choices": [
+      "Euphrates",
+      "Nile",
+      "Tigris",
+      "Jordan"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "general_knowledge_24",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Which vitamin can human skin synthesize using sunlight?",
+    "choices": [
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin K",
+      "Vitamin B12"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "general_knowledge_25",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Which city hosted the first modern Olympic Games in 1896?",
+    "choices": [
+      "Rome",
+      "Paris",
+      "London",
+      "Athens"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "general_knowledge_26",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "What is the largest moon of Saturn?",
+    "choices": [
+      "Ganymede",
+      "Titan",
+      "Europa",
+      "Triton"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "general_knowledge_27",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Who developed the first widely used periodic table?",
+    "choices": [
+      "Niels Bohr",
+      "Ernest Rutherford",
+      "Dmitri Mendeleev",
+      "John Dalton"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "arithmetic_0",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "What is 11 times 3?",
+    "choices": [
+      "33",
+      "34",
+      "30",
+      "38"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_1",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "A box has 14 red balls and 4 blue balls. After removing 4 red balls, how many balls remain?",
+    "choices": [
+      "10",
+      "20",
+      "15",
+      "14"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "arithmetic_2",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "Solve for x: 5x + 7 = 92.",
+    "choices": [
+      "12",
+      "17",
+      "18",
+      "24"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "arithmetic_3",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "What is the sum of the integers from 1 through 11?",
+    "choices": [
+      "66",
+      "67",
+      "60",
+      "74"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_8",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "What is 35 times 4?",
+    "choices": [
+      "140",
+      "136",
+      "141",
+      "146"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_9",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "A box has 38 red balls and 5 blue balls. After removing 4 red balls, how many balls remain?",
+    "choices": [
+      "39",
+      "34",
+      "40",
+      "46"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_10",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "Solve for x: 6x + 7 = 253.",
+    "choices": [
+      "41",
+      "42",
+      "49",
+      "35"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_11",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "What is the sum of the integers from 1 through 12?",
+    "choices": [
+      "87",
+      "71",
+      "79",
+      "78"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "arithmetic_16",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "What is 59 times 5?",
+    "choices": [
+      "290",
+      "302",
+      "295",
+      "296"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "arithmetic_17",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "A box has 62 red balls and 6 blue balls. After removing 4 red balls, how many balls remain?",
+    "choices": [
+      "65",
+      "58",
+      "64",
+      "72"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "arithmetic_18",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "Solve for x: 7x + 7 = 462.",
+    "choices": [
+      "65",
+      "58",
+      "74",
+      "66"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_19",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "What is the sum of the integers from 1 through 13?",
+    "choices": [
+      "83",
+      "91",
+      "101",
+      "92"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "arithmetic_24",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "What is 83 times 6?",
+    "choices": [
+      "498",
+      "492",
+      "499",
+      "506"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_25",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "A box has 86 red balls and 7 blue balls. After removing 4 red balls, how many balls remain?",
+    "choices": [
+      "89",
+      "82",
+      "90",
+      "98"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_26",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "Solve for x: 8x + 7 = 719.",
+    "choices": [
+      "99",
+      "81",
+      "90",
+      "89"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "arithmetic_27",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "What is the sum of the integers from 1 through 14?",
+    "choices": [
+      "105",
+      "106",
+      "116",
+      "96"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_0",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\na=list(range(6)); print(a[-3:])",
+    "choices": [
+      "[3, 4, 5]",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_1",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(sum(x for x in range(8) if x % 3 == 0))",
+    "choices": [
+      "9",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_2",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nd={x:x*x for x in range(2)}; print(d[1])",
+    "choices": [
+      "1",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_3",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\na=[2,3,4]; b=list(a); b.pop(); print(len(a), len(b))",
+    "choices": [
+      "3 2",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_4",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(10 // 3, 10 % 3)",
+    "choices": [
+      "3 1",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_5",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(\"abca\".replace(\"a\", \"x\", 1))",
+    "choices": [
+      "xbca",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_6",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(len(set([2,3,2,4,3])))",
+    "choices": [
+      "3",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_7",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint([x+2 for x in range(3)])",
+    "choices": [
+      "[2, 3, 4]",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_8",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\na=list(range(7)); print(a[-3:])",
+    "choices": [
+      "[4, 5, 6]",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_9",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(sum(x for x in range(9) if x % 3 == 0))",
+    "choices": [
+      "9",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_10",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nd={x:x*x for x in range(3)}; print(d[2])",
+    "choices": [
+      "4",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_11",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\na=[3,4,5]; b=list(a); b.pop(); print(len(a), len(b))",
+    "choices": [
+      "3 2",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_12",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(11 // 3, 11 % 3)",
+    "choices": [
+      "3 2",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_13",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(\"abca\".replace(\"a\", \"x\", 2))",
+    "choices": [
+      "xbcx",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_14",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(len(set([3,4,3,5,4])))",
+    "choices": [
+      "3",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_15",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint([x+3 for x in range(3)])",
+    "choices": [
+      "[3, 4, 5]",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_16",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\na=list(range(8)); print(a[-3:])",
+    "choices": [
+      "[5, 6, 7]",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_17",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(sum(x for x in range(10) if x % 3 == 0))",
+    "choices": [
+      "18",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_18",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nd={x:x*x for x in range(4)}; print(d[3])",
+    "choices": [
+      "9",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_19",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\na=[4,5,6]; b=list(a); b.pop(); print(len(a), len(b))",
+    "choices": [
+      "3 2",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_20",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(12 // 3, 12 % 3)",
+    "choices": [
+      "4 0",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_21",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(\"abca\".replace(\"a\", \"x\", 3))",
+    "choices": [
+      "xbcx",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_22",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(len(set([4,5,4,6,5])))",
+    "choices": [
+      "3",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_23",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint([x+4 for x in range(3)])",
+    "choices": [
+      "[4, 5, 6]",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_24",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\na=list(range(9)); print(a[-3:])",
+    "choices": [
+      "[6, 7, 8]",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_25",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(sum(x for x in range(11) if x % 3 == 0))",
+    "choices": [
+      "18",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_26",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nd={x:x*x for x in range(5)}; print(d[4])",
+    "choices": [
+      "16",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_27",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\na=[5,6,7]; b=list(a); b.pop(); print(len(a), len(b))",
+    "choices": [
+      "3 2",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_28",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(13 // 3, 13 % 3)",
+    "choices": [
+      "4 1",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_29",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(\"abca\".replace(\"a\", \"x\", 4))",
+    "choices": [
+      "xbcx",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_30",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(len(set([5,6,5,7,6])))",
+    "choices": [
+      "3",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_programming_31",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint([x+5 for x in range(3)])",
+    "choices": [
+      "[5, 6, 7]",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_0",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "What is 10 percent of 120?",
+    "choices": [
+      "12",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_1",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "A vehicle travels at 30 kilometers per hour for 2 hours. How many kilometers does it travel?",
+    "choices": [
+      "60",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_2",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "One notebook costs 7 dollars. You buy 3 notebooks and pay with 40 dollars. How many dollars of change do you get?",
+    "choices": [
+      "19",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_3",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "A recipe uses 4 eggs for one cake. How many eggs are needed for 3 cakes?",
+    "choices": [
+      "12",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_4",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "What is 15 percent of 140?",
+    "choices": [
+      "21",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_5",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "A vehicle travels at 36 kilometers per hour for 3 hours. How many kilometers does it travel?",
+    "choices": [
+      "108",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_6",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "One notebook costs 8 dollars. You buy 4 notebooks and pay with 51 dollars. How many dollars of change do you get?",
+    "choices": [
+      "19",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_7",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "A recipe uses 5 eggs for one cake. How many eggs are needed for 4 cakes?",
+    "choices": [
+      "20",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_8",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "What is 20 percent of 160?",
+    "choices": [
+      "32",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_9",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "A vehicle travels at 42 kilometers per hour for 4 hours. How many kilometers does it travel?",
+    "choices": [
+      "168",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_10",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "One notebook costs 9 dollars. You buy 5 notebooks and pay with 64 dollars. How many dollars of change do you get?",
+    "choices": [
+      "19",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_11",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "A recipe uses 6 eggs for one cake. How many eggs are needed for 5 cakes?",
+    "choices": [
+      "30",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_12",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "What is 10 percent of 180?",
+    "choices": [
+      "18",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_13",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "A vehicle travels at 48 kilometers per hour for 2 hours. How many kilometers does it travel?",
+    "choices": [
+      "96",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_14",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "One notebook costs 10 dollars. You buy 6 notebooks and pay with 79 dollars. How many dollars of change do you get?",
+    "choices": [
+      "19",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_15",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "A recipe uses 7 eggs for one cake. How many eggs are needed for 6 cakes?",
+    "choices": [
+      "42",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_16",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "What is 15 percent of 200?",
+    "choices": [
+      "30",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_17",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "A vehicle travels at 54 kilometers per hour for 3 hours. How many kilometers does it travel?",
+    "choices": [
+      "162",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_18",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "One notebook costs 11 dollars. You buy 7 notebooks and pay with 96 dollars. How many dollars of change do you get?",
+    "choices": [
+      "19",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_19",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "A recipe uses 8 eggs for one cake. How many eggs are needed for 3 cakes?",
+    "choices": [
+      "24",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_20",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "What is 20 percent of 220?",
+    "choices": [
+      "44",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_21",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "A vehicle travels at 60 kilometers per hour for 4 hours. How many kilometers does it travel?",
+    "choices": [
+      "240",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_22",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "One notebook costs 12 dollars. You buy 8 notebooks and pay with 115 dollars. How many dollars of change do you get?",
+    "choices": [
+      "19",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_23",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "A recipe uses 9 eggs for one cake. How many eggs are needed for 4 cakes?",
+    "choices": [
+      "36",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_24",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "What is 10 percent of 240?",
+    "choices": [
+      "24",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_25",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "A vehicle travels at 66 kilometers per hour for 2 hours. How many kilometers does it travel?",
+    "choices": [
+      "132",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_26",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "One notebook costs 13 dollars. You buy 9 notebooks and pay with 136 dollars. How many dollars of change do you get?",
+    "choices": [
+      "19",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_27",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "A recipe uses 10 eggs for one cake. How many eggs are needed for 5 cakes?",
+    "choices": [
+      "50",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_28",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "What is 15 percent of 260?",
+    "choices": [
+      "39",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_29",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "A vehicle travels at 72 kilometers per hour for 3 hours. How many kilometers does it travel?",
+    "choices": [
+      "216",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_30",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "One notebook costs 14 dollars. You buy 10 notebooks and pay with 159 dollars. How many dollars of change do you get?",
+    "choices": [
+      "19",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_arithmetic_31",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "A recipe uses 11 eggs for one cake. How many eggs are needed for 6 cakes?",
+    "choices": [
+      "66",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_0",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the capital of Norway?",
+    "choices": [
+      "Oslo",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_1",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the capital of Vietnam?",
+    "choices": [
+      "Hanoi",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_2",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Which element has the chemical symbol W?",
+    "choices": [
+      "Tungsten",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_3",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Who wrote Frankenstein?",
+    "choices": [
+      "Mary Shelley",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_4",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "In which year was the Battle of Hastings?",
+    "choices": [
+      "1066",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_5",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the capital of Portugal?",
+    "choices": [
+      "Lisbon",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_6",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Which planet has the Great Red Spot?",
+    "choices": [
+      "Jupiter",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_7",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the chemical symbol for gold?",
+    "choices": [
+      "Au",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_8",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Who wrote The Odyssey?",
+    "choices": [
+      "Homer",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_9",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the largest bone in the human body?",
+    "choices": [
+      "Femur",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_10",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the capital of Iceland?",
+    "choices": [
+      "Reykjavik",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_11",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Which element has atomic number 1?",
+    "choices": [
+      "Hydrogen",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_12",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Who painted The Starry Night?",
+    "choices": [
+      "Vincent van Gogh",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_13",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Which country is home to the city of Kyoto?",
+    "choices": [
+      "Japan",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_14",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the capital of Argentina?",
+    "choices": [
+      "Buenos Aires",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_15",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the SI unit of frequency?",
+    "choices": [
+      "Hertz",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_16",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Who wrote The Old Man and the Sea?",
+    "choices": [
+      "Ernest Hemingway",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_17",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "In which year did the Berlin Wall fall?",
+    "choices": [
+      "1989",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_18",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Which country contains the city of Alexandria on the Mediterranean coast?",
+    "choices": [
+      "Egypt",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_19",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the capital of Thailand?",
+    "choices": [
+      "Bangkok",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_20",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the chemical symbol for silver?",
+    "choices": [
+      "Ag",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_21",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the largest planet in the Solar System?",
+    "choices": [
+      "Jupiter",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_22",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Who wrote The Hobbit?",
+    "choices": [
+      "J. R. R. Tolkien",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_23",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the capital of Peru?",
+    "choices": [
+      "Lima",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_24",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the square root of 144?",
+    "choices": [
+      "12",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_25",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the chemical symbol for sodium?",
+    "choices": [
+      "Na",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_26",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the capital of New Zealand?",
+    "choices": [
+      "Wellington",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_27",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Who wrote Hamlet?",
+    "choices": [
+      "William Shakespeare",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_28",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the capital of South Korea?",
+    "choices": [
+      "Seoul",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_29",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the hardest mineral on the Mohs scale?",
+    "choices": [
+      "Diamond",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_30",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Which country has the city of Barcelona?",
+    "choices": [
+      "Spain",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "fresh_general_knowledge_31",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Who wrote The Stranger?",
+    "choices": [
+      "Albert Camus",
+      "unused1",
+      "unused2",
+      "unused3"
+    ],
+    "answer": "A"
+  }
+]

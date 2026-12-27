@@ -1,0 +1,782 @@
+{
+  "summary": {
+    "programming": {
+      "n": 64,
+      "correct": 40
+    },
+    "arithmetic": {
+      "n": 64,
+      "correct": 46
+    }
+  },
+  "records": [
+    {
+      "id": "switch_final_programming_0",
+      "domain": "programming",
+      "correct": true,
+      "response": "[23, 24, 25]"
+    },
+    {
+      "id": "switch_final_programming_1",
+      "domain": "programming",
+      "correct": false,
+      "response": "12"
+    },
+    {
+      "id": "switch_final_programming_2",
+      "domain": "programming",
+      "correct": true,
+      "response": "121"
+    },
+    {
+      "id": "switch_final_programming_3",
+      "domain": "programming",
+      "correct": true,
+      "response": "```\n3 2\n```"
+    },
+    {
+      "id": "switch_final_programming_4",
+      "domain": "programming",
+      "correct": true,
+      "response": "16 0"
+    },
+    {
+      "id": "switch_final_programming_5",
+      "domain": "programming",
+      "correct": false,
+      "response": "\"exbcxx\""
+    },
+    {
+      "id": "switch_final_programming_6",
+      "domain": "programming",
+      "correct": false,
+      "response": "4"
+    },
+    {
+      "id": "switch_final_programming_7",
+      "domain": "programming",
+      "correct": false,
+      "response": "[28, 29, 30, 31, 32, 33, 34, 35]"
+    },
+    {
+      "id": "switch_final_programming_8",
+      "domain": "programming",
+      "correct": true,
+      "response": "3"
+    },
+    {
+      "id": "switch_final_programming_9",
+      "domain": "programming",
+      "correct": false,
+      "response": "[5, 3]"
+    },
+    {
+      "id": "switch_final_programming_10",
+      "domain": "programming",
+      "correct": true,
+      "response": "```\n68\n```"
+    },
+    {
+      "id": "switch_final_programming_11",
+      "domain": "programming",
+      "correct": false,
+      "response": "[4, 33, 6]"
+    },
+    {
+      "id": "switch_final_programming_12",
+      "domain": "programming",
+      "correct": true,
+      "response": "(0, 4, 8, 12, 16, 20, 24, 28)"
+    },
+    {
+      "id": "switch_final_programming_13",
+      "domain": "programming",
+      "correct": true,
+      "response": "\"cxycxy\""
+    },
+    {
+      "id": "switch_final_programming_14",
+      "domain": "programming",
+      "correct": false,
+      "response": "19 2"
+    },
+    {
+      "id": "switch_final_programming_15",
+      "domain": "programming",
+      "correct": true,
+      "response": "7"
+    },
+    {
+      "id": "switch_final_programming_16",
+      "domain": "programming",
+      "correct": true,
+      "response": "[29, 30, 31, 32, 33, 34, 35, 36, 37]"
+    },
+    {
+      "id": "switch_final_programming_17",
+      "domain": "programming",
+      "correct": false,
+      "response": "52"
+    },
+    {
+      "id": "switch_final_programming_18",
+      "domain": "programming",
+      "correct": true,
+      "response": "225"
+    },
+    {
+      "id": "switch_final_programming_19",
+      "domain": "programming",
+      "correct": false,
+      "response": "```\n3 1\n```"
+    },
+    {
+      "id": "switch_final_programming_20",
+      "domain": "programming",
+      "correct": true,
+      "response": "5 0"
+    },
+    {
+      "id": "switch_final_programming_21",
+      "domain": "programming",
+      "correct": false,
+      "response": "kbcx"
+    },
+    {
+      "id": "switch_final_programming_22",
+      "domain": "programming",
+      "correct": true,
+      "response": "3"
+    },
+    {
+      "id": "switch_final_programming_23",
+      "domain": "programming",
+      "correct": false,
+      "response": "[4]"
+    },
+    {
+      "id": "switch_final_programming_24",
+      "domain": "programming",
+      "correct": false,
+      "response": "```\n4\n```"
+    },
+    {
+      "id": "switch_final_programming_25",
+      "domain": "programming",
+      "correct": false,
+      "response": "[11, 9]"
+    },
+    {
+      "id": "switch_final_programming_26",
+      "domain": "programming",
+      "correct": false,
+      "response": "```\n235\n```"
+    },
+    {
+      "id": "switch_final_programming_27",
+      "domain": "programming",
+      "correct": true,
+      "response": "[2, 9, 13]"
+    },
+    {
+      "id": "switch_final_programming_28",
+      "domain": "programming",
+      "correct": true,
+      "response": "(0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20)"
+    },
+    {
+      "id": "switch_final_programming_29",
+      "domain": "programming",
+      "correct": true,
+      "response": "kxykxy"
+    },
+    {
+      "id": "switch_final_programming_30",
+      "domain": "programming",
+      "correct": true,
+      "response": "```\n8 2\n```"
+    },
+    {
+      "id": "switch_final_programming_31",
+      "domain": "programming",
+      "correct": true,
+      "response": "9"
+    },
+    {
+      "id": "switch_final_programming_32",
+      "domain": "programming",
+      "correct": true,
+      "response": "[8, 9, 10, 11, 12, 13, 14]"
+    },
+    {
+      "id": "switch_final_programming_33",
+      "domain": "programming",
+      "correct": false,
+      "response": "```\n330\n```"
+    },
+    {
+      "id": "switch_final_programming_34",
+      "domain": "programming",
+      "correct": true,
+      "response": "729"
+    },
+    {
+      "id": "switch_final_programming_35",
+      "domain": "programming",
+      "correct": false,
+      "response": "```\n3 1\n```"
+    },
+    {
+      "id": "switch_final_programming_36",
+      "domain": "programming",
+      "correct": true,
+      "response": "1 8"
+    },
+    {
+      "id": "switch_final_programming_37",
+      "domain": "programming",
+      "correct": false,
+      "response": "habcx"
+    },
+    {
+      "id": "switch_final_programming_38",
+      "domain": "programming",
+      "correct": true,
+      "response": "3"
+    },
+    {
+      "id": "switch_final_programming_39",
+      "domain": "programming",
+      "correct": false,
+      "response": "[41]"
+    },
+    {
+      "id": "switch_final_programming_40",
+      "domain": "programming",
+      "correct": false,
+      "response": "4"
+    },
+    {
+      "id": "switch_final_programming_41",
+      "domain": "programming",
+      "correct": true,
+      "response": "[11, 38]"
+    },
+    {
+      "id": "switch_final_programming_42",
+      "domain": "programming",
+      "correct": false,
+      "response": "```\n38\n```"
+    },
+    {
+      "id": "switch_final_programming_43",
+      "domain": "programming",
+      "correct": true,
+      "response": "[3, 7, 15]"
+    },
+    {
+      "id": "switch_final_programming_44",
+      "domain": "programming",
+      "correct": true,
+      "response": "(0, 8, 16, 24)"
+    },
+    {
+      "id": "switch_final_programming_45",
+      "domain": "programming",
+      "correct": true,
+      "response": "jxyjxy"
+    },
+    {
+      "id": "switch_final_programming_46",
+      "domain": "programming",
+      "correct": false,
+      "response": "39 1"
+    },
+    {
+      "id": "switch_final_programming_47",
+      "domain": "programming",
+      "correct": true,
+      "response": "2"
+    },
+    {
+      "id": "switch_final_programming_48",
+      "domain": "programming",
+      "correct": true,
+      "response": "[34, 35, 36, 37]"
+    },
+    {
+      "id": "switch_final_programming_49",
+      "domain": "programming",
+      "correct": false,
+      "response": "18"
+    },
+    {
+      "id": "switch_final_programming_50",
+      "domain": "programming",
+      "correct": true,
+      "response": "169"
+    },
+    {
+      "id": "switch_final_programming_51",
+      "domain": "programming",
+      "correct": true,
+      "response": "```\n3 2\n```"
+    },
+    {
+      "id": "switch_final_programming_52",
+      "domain": "programming",
+      "correct": true,
+      "response": "```\n2 3\n```"
+    },
+    {
+      "id": "switch_final_programming_53",
+      "domain": "programming",
+      "correct": false,
+      "response": "labcx"
+    },
+    {
+      "id": "switch_final_programming_54",
+      "domain": "programming",
+      "correct": true,
+      "response": "3"
+    },
+    {
+      "id": "switch_final_programming_55",
+      "domain": "programming",
+      "correct": true,
+      "response": "[37, 38, 39, 40, 41, 42, 43, 44, 45, 46]"
+    },
+    {
+      "id": "switch_final_programming_56",
+      "domain": "programming",
+      "correct": true,
+      "response": "```\n3\n```"
+    },
+    {
+      "id": "switch_final_programming_57",
+      "domain": "programming",
+      "correct": true,
+      "response": "[12, 17]"
+    },
+    {
+      "id": "switch_final_programming_58",
+      "domain": "programming",
+      "correct": true,
+      "response": "```\n33\n```"
+    },
+    {
+      "id": "switch_final_programming_59",
+      "domain": "programming",
+      "correct": true,
+      "response": "[7, 7, 39]"
+    },
+    {
+      "id": "switch_final_programming_60",
+      "domain": "programming",
+      "correct": true,
+      "response": "(0, 6, 12, 18, 24)"
+    },
+    {
+      "id": "switch_final_programming_61",
+      "domain": "programming",
+      "correct": true,
+      "response": "ixy"
+    },
+    {
+      "id": "switch_final_programming_62",
+      "domain": "programming",
+      "correct": false,
+      "response": "```\n5 1\n```"
+    },
+    {
+      "id": "switch_final_programming_63",
+      "domain": "programming",
+      "correct": true,
+      "response": "11"
+    },
+    {
+      "id": "switch_final_arithmetic_0",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "4"
+    },
+    {
+      "id": "switch_final_arithmetic_1",
+      "domain": "arithmetic",
+      "correct": false,
+      "response": "22800"
+    },
+    {
+      "id": "switch_final_arithmetic_2",
+      "domain": "arithmetic",
+      "correct": false,
+      "response": "$16"
+    },
+    {
+      "id": "switch_final_arithmetic_3",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "19 x 7 = 133"
+    },
+    {
+      "id": "switch_final_arithmetic_4",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "26"
+    },
+    {
+      "id": "switch_final_arithmetic_5",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "21 * 5 = 105"
+    },
+    {
+      "id": "switch_final_arithmetic_6",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "x = 11"
+    },
+    {
+      "id": "switch_final_arithmetic_7",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "121"
+    },
+    {
+      "id": "switch_final_arithmetic_8",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "676"
+    },
+    {
+      "id": "switch_final_arithmetic_9",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "20"
+    },
+    {
+      "id": "switch_final_arithmetic_10",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "3"
+    },
+    {
+      "id": "switch_final_arithmetic_11",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "12"
+    },
+    {
+      "id": "switch_final_arithmetic_12",
+      "domain": "arithmetic",
+      "correct": false,
+      "response": "28"
+    },
+    {
+      "id": "switch_final_arithmetic_13",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "2(3 + 9) = 24"
+    },
+    {
+      "id": "switch_final_arithmetic_14",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "42"
+    },
+    {
+      "id": "switch_final_arithmetic_15",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "38"
+    },
+    {
+      "id": "switch_final_arithmetic_16",
+      "domain": "arithmetic",
+      "correct": false,
+      "response": "336"
+    },
+    {
+      "id": "switch_final_arithmetic_17",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "54 * 11 = 594"
+    },
+    {
+      "id": "switch_final_arithmetic_18",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "$12"
+    },
+    {
+      "id": "switch_final_arithmetic_19",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "64"
+    },
+    {
+      "id": "switch_final_arithmetic_20",
+      "domain": "arithmetic",
+      "correct": false,
+      "response": "78"
+    },
+    {
+      "id": "switch_final_arithmetic_21",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "43 * 9 = 387"
+    },
+    {
+      "id": "switch_final_arithmetic_22",
+      "domain": "arithmetic",
+      "correct": false,
+      "response": "x = 29"
+    },
+    {
+      "id": "switch_final_arithmetic_23",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "35"
+    },
+    {
+      "id": "switch_final_arithmetic_24",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "1225"
+    },
+    {
+      "id": "switch_final_arithmetic_25",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "10"
+    },
+    {
+      "id": "switch_final_arithmetic_26",
+      "domain": "arithmetic",
+      "correct": false,
+      "response": "27"
+    },
+    {
+      "id": "switch_final_arithmetic_27",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "12"
+    },
+    {
+      "id": "switch_final_arithmetic_28",
+      "domain": "arithmetic",
+      "correct": false,
+      "response": "30"
+    },
+    {
+      "id": "switch_final_arithmetic_29",
+      "domain": "arithmetic",
+      "correct": false,
+      "response": "28"
+    },
+    {
+      "id": "switch_final_arithmetic_30",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "62"
+    },
+    {
+      "id": "switch_final_arithmetic_31",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "32"
+    },
+    {
+      "id": "switch_final_arithmetic_32",
+      "domain": "arithmetic",
+      "correct": false,
+      "response": "465.5"
+    },
+    {
+      "id": "switch_final_arithmetic_33",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "240"
+    },
+    {
+      "id": "switch_final_arithmetic_34",
+      "domain": "arithmetic",
+      "correct": false,
+      "response": "$26"
+    },
+    {
+      "id": "switch_final_arithmetic_35",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "15"
+    },
+    {
+      "id": "switch_final_arithmetic_36",
+      "domain": "arithmetic",
+      "correct": false,
+      "response": "17"
+    },
+    {
+      "id": "switch_final_arithmetic_37",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "15 * 7 = 105"
+    },
+    {
+      "id": "switch_final_arithmetic_38",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "x = 31"
+    },
+    {
+      "id": "switch_final_arithmetic_39",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "17 * 11 = 187"
+    },
+    {
+      "id": "switch_final_arithmetic_40",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "841"
+    },
+    {
+      "id": "switch_final_arithmetic_41",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "9"
+    },
+    {
+      "id": "switch_final_arithmetic_42",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "6"
+    },
+    {
+      "id": "switch_final_arithmetic_43",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "204"
+    },
+    {
+      "id": "switch_final_arithmetic_44",
+      "domain": "arithmetic",
+      "correct": false,
+      "response": "7"
+    },
+    {
+      "id": "switch_final_arithmetic_45",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "2(4 + 7) = 22"
+    },
+    {
+      "id": "switch_final_arithmetic_46",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "76"
+    },
+    {
+      "id": "switch_final_arithmetic_47",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "24"
+    },
+    {
+      "id": "switch_final_arithmetic_48",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "72"
+    },
+    {
+      "id": "switch_final_arithmetic_49",
+      "domain": "arithmetic",
+      "correct": false,
+      "response": "17400"
+    },
+    {
+      "id": "switch_final_arithmetic_50",
+      "domain": "arithmetic",
+      "correct": false,
+      "response": "$60"
+    },
+    {
+      "id": "switch_final_arithmetic_51",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "28 * 11 = 308"
+    },
+    {
+      "id": "switch_final_arithmetic_52",
+      "domain": "arithmetic",
+      "correct": false,
+      "response": "11"
+    },
+    {
+      "id": "switch_final_arithmetic_53",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "30 * 8 = 240"
+    },
+    {
+      "id": "switch_final_arithmetic_54",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "x = 13"
+    },
+    {
+      "id": "switch_final_arithmetic_55",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "26"
+    },
+    {
+      "id": "switch_final_arithmetic_56",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "1024"
+    },
+    {
+      "id": "switch_final_arithmetic_57",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "36"
+    },
+    {
+      "id": "switch_final_arithmetic_58",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "28"
+    },
+    {
+      "id": "switch_final_arithmetic_59",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "99"
+    },
+    {
+      "id": "switch_final_arithmetic_60",
+      "domain": "arithmetic",
+      "correct": false,
+      "response": "32"
+    },
+    {
+      "id": "switch_final_arithmetic_61",
+      "domain": "arithmetic",
+      "correct": false,
+      "response": "38"
+    },
+    {
+      "id": "switch_final_arithmetic_62",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "363"
+    },
+    {
+      "id": "switch_final_arithmetic_63",
+      "domain": "arithmetic",
+      "correct": true,
+      "response": "35"
+    }
+  ]
+}

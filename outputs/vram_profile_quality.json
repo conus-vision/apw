@@ -1,0 +1,114 @@
+{
+  "status": "completed",
+  "rows": [
+    {
+      "id": "switch_final_programming_0",
+      "profile": "programming",
+      "response": "[23, 24, 25]",
+      "native_response": "[23, 24, 25]",
+      "exact_text": true,
+      "correct": true,
+      "native_correct": true,
+      "elapsed_s": 13.827123299997766
+    },
+    {
+      "id": "switch_final_programming_1",
+      "profile": "programming",
+      "response": "0",
+      "native_response": "0",
+      "exact_text": true,
+      "correct": false,
+      "native_correct": false,
+      "elapsed_s": 13.636927899999137
+    },
+    {
+      "id": "switch_final_arithmetic_0",
+      "profile": "arithmetic",
+      "response": "4",
+      "native_response": "4",
+      "exact_text": true,
+      "correct": true,
+      "native_correct": true,
+      "elapsed_s": 8.440755499999796
+    },
+    {
+      "id": "switch_final_arithmetic_1",
+      "profile": "arithmetic",
+      "response": "1140",
+      "native_response": "1140",
+      "exact_text": true,
+      "correct": true,
+      "native_correct": true,
+      "elapsed_s": 12.114377000001696
+    },
+    {
+      "id": "switch_final_programming_0",
+      "profile": "programming",
+      "response": "[23, 24, 25]",
+      "native_response": "[23, 24, 25]",
+      "exact_text": true,
+      "correct": true,
+      "native_correct": true,
+      "elapsed_s": 13.88039690000005
+    }
+  ],
+  "switch_back_exact": true,
+  "memory": {
+    "cuda": {
+      "free": 18549309440,
+      "total": 24146083840,
+      "used": 5596774400
+    },
+    "owned_live": 3857477416,
+    "owned_peak": 3857477416,
+    "uploaded": 3674280404,
+    "downloaded": 116,
+    "dxgi_status": 0,
+    "dxgi": {
+      "local_used": 4351590400,
+      "local_budget": 22900899840,
+      "local_reservable": 11584667648,
+      "nonlocal_used": 81788928,
+      "nonlocal_budget": 32293369856,
+      "nonlocal_reservable": 16280902656
+    },
+    "allocation_categories": {
+      "compressed_or_native_weights": 3569364732,
+      "page_descriptors": 14056144,
+      "selectors_ranks_specs": 13799376,
+      "ANS_tables": 9895936,
+      "norm_parameters": 1064960,
+      "rope_parameters": 256,
+      "precision_patch_native": 18874368,
+      "patch_descriptors": 128,
+      "math_specs": 36816,
+      "both_adapters_fp16": 47185920,
+      "native_scratch": 24084480,
+      "planar_scratch": 24084480,
+      "activation_buffers": 783392,
+      "activation_half": 28688,
+      "argmax": 4,
+      "KV_FP32": 134217728,
+      "token_position_state": 8
+    },
+    "mode": "mixed_ans_4k",
+    "profile": "programming",
+    "context": 512,
+    "fused": true,
+    "cache_kind": "none",
+    "cache_allocated": 0,
+    "cache_used": 0,
+    "cache_allocator": "single_slab",
+    "counters": {
+      "weight_requests": 161057,
+      "native_hits": 0,
+      "fp16_hits": 0,
+      "entropy_decodes": 161057,
+      "dequantizations": 0
+    },
+    "weight_upload_bytes_since_ready": 0,
+    "token_position_upload_bytes": 1760,
+    "cuda_graphs": 4
+  },
+  "scope": "Four short functional checks plus repeated first request, not a new capability benchmark. Both adapters and precision patches remain GPU-resident."
+}

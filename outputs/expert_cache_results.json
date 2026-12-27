@@ -1,0 +1,75 @@
+{
+  "status": "completed",
+  "assumption": "One complete cyclic scan of all selected dense FFN chunks per token, eight tokens; no prefetch. Pinning caches fixed importance-ranked chunks. This is a synthetic access trace, not measured model accesses or MoE routing.",
+  "rows": [
+    {
+      "fraction": 0.25,
+      "pinned_chunks": 280,
+      "lru_hits_per_cycle": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lru_steady_hit_pct": 0.0,
+      "pinned_steady_hit_pct": 25.0,
+      "native_cache_bytes": 419623926,
+      "fp16_cache_bytes": 2348810240,
+      "native_resident_lower_bound_bytes": 3931519825,
+      "fp16_resident_lower_bound_bytes": 5867754985,
+      "native_lower_bound_saving_pct": 20.10306033824826,
+      "fp16_lower_bound_saving_pct": -19.245403013194263
+    },
+    {
+      "fraction": 0.5,
+      "pinned_chunks": 560,
+      "lru_hits_per_cycle": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lru_steady_hit_pct": 0.0,
+      "pinned_steady_hit_pct": 50.0,
+      "native_cache_bytes": 773742028,
+      "fp16_cache_bytes": 4697620480,
+      "native_resident_lower_bound_bytes": 4295183356,
+      "fp16_resident_lower_bound_bytes": 8226184038,
+      "native_lower_bound_saving_pct": 12.71263513710188,
+      "fp16_lower_bound_saving_pct": -67.17375442219762
+    },
+    {
+      "fraction": 0.75,
+      "pinned_chunks": 840,
+      "lru_hits_per_cycle": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lru_steady_hit_pct": 0.0,
+      "pinned_steady_hit_pct": 75.0,
+      "native_cache_bytes": 1093180106,
+      "fp16_cache_bytes": 7046430720,
+      "native_resident_lower_bound_bytes": 4620955393,
+      "fp16_resident_lower_bound_bytes": 10581513965,
+      "native_lower_bound_saving_pct": 6.092246599782225,
+      "fp16_lower_bound_saving_pct": -115.03912492456743
+    }
+  ],
+  "omitted": "KV cache, activations, decode workspace, allocator alignment, unchanged-tensor working buffers, routing metadata and concurrent requests. Resident values are optimistic lower bounds only; no GPU-native mixed-format kernels implemented.",
+  "compressed_original_retained": true,
+  "recompression_needed_for_immutable_inference": false
+}

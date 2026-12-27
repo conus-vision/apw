@@ -1,0 +1,57 @@
+{
+  "config": {
+    "adapters": [],
+    "context": 512,
+    "model": "${APW_MODEL}",
+    "new_tokens": 64,
+    "requests": [],
+    "stop_eos": false,
+    "validate_native_dir": "${APW_WORK}/llama_vram_native",
+    "warm_tokens": 0
+  },
+  "load_seconds": 4.9546886,
+  "loaded": {
+    "ans_tables": 0,
+    "dxgi_status": 0,
+    "graph_cache_evictions": 0,
+    "graph_cache_peak_entries": 2,
+    "host_decode_enqueues": 0,
+    "host_mat_enqueues": 0,
+    "host_private_bytes": 4751319040,
+    "host_working_set": 2642845696,
+    "local_budget": 22900899840,
+    "local_used": 4227858432,
+    "nonlocal_used": 85983232,
+    "sidecar_resident": 1401587712,
+    "sidecar_tensors": 80,
+    "sidecar_uploaded": 1401587712
+  },
+  "runs": [],
+  "status": "completed",
+  "validation": {
+    "dot_max_absolute_error": 1.2351580807035134e-06,
+    "dot_reference_squared": 5284.164128777867,
+    "dot_rows": 5120,
+    "dot_squared_error": 1.7482962039641955e-10,
+    "fp16_mismatch": 0,
+    "fp16_values_checked": 10508288,
+    "native_bytes_checked": 1368899842,
+    "native_bytes_mismatch": 0
+  },
+  "warmed": {
+    "ans_tables": 0,
+    "dxgi_status": 0,
+    "graph_cache_evictions": 0,
+    "graph_cache_peak_entries": 3,
+    "host_decode_enqueues": 0,
+    "host_mat_enqueues": 80,
+    "host_private_bytes": 5213593600,
+    "host_working_set": 2833518592,
+    "local_budget": 22900899840,
+    "local_used": 4303355904,
+    "nonlocal_used": 88080384,
+    "sidecar_resident": 1401587712,
+    "sidecar_tensors": 80,
+    "sidecar_uploaded": 1401587712
+  }
+}

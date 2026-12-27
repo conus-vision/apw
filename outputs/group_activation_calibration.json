@@ -1,0 +1,1129 @@
+{
+  "status": "completed",
+  "questions": 48,
+  "tokens": 1665,
+  "padded_tokens": 2256,
+  "elapsed_s": 98.47008290000122,
+  "validation": [
+    {
+      "id": "programming_0",
+      "native_top": {
+        "id": 17,
+        "token": "2",
+        "bytes": [
+          50
+        ],
+        "logprob": -1.3468098640441895
+      },
+      "reference_top_ids": [
+        17,
+        14196,
+        18,
+        16,
+        19
+      ],
+      "reference_top_token": "2",
+      "reference_top_logprob": -1.281998634338379,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "programming_1",
+      "native_top": {
+        "id": 58,
+        "token": "[",
+        "bytes": [
+          91
+        ],
+        "logprob": -0.0782826691865921
+      },
+      "reference_top_ids": [
+        58,
+        14196,
+        63,
+        74694,
+        78744
+      ],
+      "reference_top_token": "[",
+      "reference_top_logprob": -0.07088905572891235,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "programming_2",
+      "native_top": {
+        "id": 12,
+        "token": "-",
+        "bytes": [
+          45
+        ],
+        "logprob": -0.025592491030693054
+      },
+      "reference_top_ids": [
+        12,
+        14196,
+        74694,
+        63,
+        34363
+      ],
+      "reference_top_token": "-",
+      "reference_top_logprob": -0.024935398250818253,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "programming_3",
+      "native_top": {
+        "id": 23,
+        "token": "8",
+        "bytes": [
+          56
+        ],
+        "logprob": -0.571969747543335
+      },
+      "reference_top_ids": [
+        23,
+        12378,
+        1227,
+        845,
+        4146
+      ],
+      "reference_top_token": "8",
+      "reference_top_logprob": -0.5298912525177002,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "programming_8",
+      "native_top": {
+        "id": 13997,
+        "token": "abc",
+        "bytes": [
+          97,
+          98,
+          99
+        ],
+        "logprob": -0.6648042798042297
+      },
+      "reference_top_ids": [
+        13997,
+        6,
+        42302,
+        9081,
+        370
+      ],
+      "reference_top_token": "abc",
+      "reference_top_logprob": -0.8087866902351379,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "programming_9",
+      "native_top": {
+        "id": 24,
+        "token": "9",
+        "bytes": [
+          57
+        ],
+        "logprob": -0.014493806287646294
+      },
+      "reference_top_ids": [
+        24,
+        14196,
+        63,
+        4155,
+        74694
+      ],
+      "reference_top_token": "9",
+      "reference_top_logprob": -0.014159923419356346,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "programming_10",
+      "native_top": {
+        "id": 16,
+        "token": "1",
+        "bytes": [
+          49
+        ],
+        "logprob": -0.6193909049034119
+      },
+      "reference_top_ids": [
+        16,
+        14196,
+        17,
+        63,
+        18
+      ],
+      "reference_top_token": "1",
+      "reference_top_logprob": -0.6381967663764954,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "programming_11",
+      "native_top": {
+        "id": 22,
+        "token": "7",
+        "bytes": [
+          55
+        ],
+        "logprob": -0.7823184132575989
+      },
+      "reference_top_ids": [
+        22,
+        14196,
+        17,
+        63,
+        21
+      ],
+      "reference_top_token": "7",
+      "reference_top_logprob": -0.774916410446167,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "programming_16",
+      "native_top": {
+        "id": 63,
+        "token": "`",
+        "bytes": [
+          96
+        ],
+        "logprob": -0.7371854186058044
+      },
+      "reference_top_ids": [
+        63,
+        4155,
+        14196,
+        18,
+        27815
+      ],
+      "reference_top_token": "`",
+      "reference_top_logprob": -0.7462657690048218,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "programming_17",
+      "native_top": {
+        "id": 6,
+        "token": "'",
+        "bytes": [
+          39
+        ],
+        "logprob": -0.56977778673172
+      },
+      "reference_top_ids": [
+        6,
+        14196,
+        4223,
+        29954,
+        74694
+      ],
+      "reference_top_token": "'",
+      "reference_top_logprob": -0.5601309537887573,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "programming_18",
+      "native_top": {
+        "id": 14196,
+        "token": "``",
+        "bytes": [
+          96,
+          96
+        ],
+        "logprob": -0.7374572157859802
+      },
+      "reference_top_ids": [
+        14196,
+        18,
+        17,
+        16,
+        63
+      ],
+      "reference_top_token": "``",
+      "reference_top_logprob": -0.8021958470344543,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "programming_19",
+      "native_top": {
+        "id": 7,
+        "token": "(",
+        "bytes": [
+          40
+        ],
+        "logprob": -0.012571406550705433
+      },
+      "reference_top_ids": [
+        7,
+        14196,
+        63,
+        82656,
+        74694
+      ],
+      "reference_top_token": "(",
+      "reference_top_logprob": -0.01277595292776823,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "programming_24",
+      "native_top": {
+        "id": 14196,
+        "token": "``",
+        "bytes": [
+          96,
+          96
+        ],
+        "logprob": -1.4041330814361572
+      },
+      "reference_top_ids": [
+        14196,
+        17,
+        18,
+        20,
+        16
+      ],
+      "reference_top_token": "``",
+      "reference_top_logprob": -1.3932162523269653,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "programming_25",
+      "native_top": {
+        "id": 15,
+        "token": "0",
+        "bytes": [
+          48
+        ],
+        "logprob": -0.9644484519958496
+      },
+      "reference_top_ids": [
+        15,
+        16,
+        14196,
+        63,
+        74694
+      ],
+      "reference_top_token": "0",
+      "reference_top_logprob": -0.9219405055046082,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "programming_26",
+      "native_top": {
+        "id": 58,
+        "token": "[",
+        "bytes": [
+          91
+        ],
+        "logprob": -0.01625777967274189
+      },
+      "reference_top_ids": [
+        58,
+        14196,
+        63,
+        9896,
+        82656
+      ],
+      "reference_top_token": "[",
+      "reference_top_logprob": -0.014869806356728077,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "programming_27",
+      "native_top": {
+        "id": 16,
+        "token": "1",
+        "bytes": [
+          49
+        ],
+        "logprob": -0.7141993045806885
+      },
+      "reference_top_ids": [
+        16,
+        14196,
+        18,
+        17,
+        63
+      ],
+      "reference_top_token": "1",
+      "reference_top_logprob": -0.7226290106773376,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "general_knowledge_0",
+      "native_top": {
+        "id": 27814,
+        "token": "Mer",
+        "bytes": [
+          77,
+          101,
+          114
+        ],
+        "logprob": -0.0015312826726585627
+      },
+      "reference_top_ids": [
+        27814,
+        44662,
+        63230,
+        53,
+        44
+      ],
+      "reference_top_token": "Mer",
+      "reference_top_logprob": -0.0014659145381301641,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "general_knowledge_1",
+      "native_top": {
+        "id": 6854,
+        "token": "Can",
+        "bytes": [
+          67,
+          97,
+          110
+        ],
+        "logprob": -0.00166692107450217
+      },
+      "reference_top_ids": [
+        6854,
+        69890,
+        2822,
+        34,
+        4155
+      ],
+      "reference_top_token": "Can",
+      "reference_top_logprob": -0.0017279945313930511,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "general_knowledge_2",
+      "native_top": {
+        "id": 63602,
+        "token": "Jane",
+        "bytes": [
+          74,
+          97,
+          110,
+          101
+        ],
+        "logprob": -0.0001644031290197745
+      },
+      "reference_top_ids": [
+        63602,
+        41,
+        18820,
+        42584,
+        69009
+      ],
+      "reference_top_token": "Jane",
+      "reference_top_logprob": -0.00016664070426486433,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "general_knowledge_3",
+      "native_top": {
+        "id": 47493,
+        "token": "Iron",
+        "bytes": [
+          73,
+          114,
+          111,
+          110
+        ],
+        "logprob": -0.003587115556001663
+      },
+      "reference_top_ids": [
+        47493,
+        6251,
+        40,
+        2534,
+        37
+      ],
+      "reference_top_token": "Iron",
+      "reference_top_logprob": -0.003670860780403018,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "general_knowledge_8",
+      "native_top": {
+        "id": 36793,
+        "token": "Pan",
+        "bytes": [
+          80,
+          97,
+          110
+        ],
+        "logprob": -0.05982273817062378
+      },
+      "reference_top_ids": [
+        36793,
+        47,
+        791,
+        83995,
+        857
+      ],
+      "reference_top_token": "Pan",
+      "reference_top_logprob": -0.05533131957054138,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "general_knowledge_9",
+      "native_top": {
+        "id": 71524,
+        "token": "Jordan",
+        "bytes": [
+          74,
+          111,
+          114,
+          100,
+          97,
+          110
+        ],
+        "logprob": -0.0008129204506985843
+      },
+      "reference_top_ids": [
+        71524,
+        41,
+        17527,
+        34627,
+        81255
+      ],
+      "reference_top_token": "Jordan",
+      "reference_top_logprob": -0.0008054111385717988,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "general_knowledge_10",
+      "native_top": {
+        "id": 41,
+        "token": "J",
+        "bytes": [
+          74
+        ],
+        "logprob": -0.051744647324085236
+      },
+      "reference_top_ids": [
+        41,
+        6746,
+        32974,
+        3957,
+        58916
+      ],
+      "reference_top_token": "J",
+      "reference_top_logprob": -0.05213475599884987,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "general_knowledge_11",
+      "native_top": {
+        "id": 52566,
+        "token": "Japanese",
+        "bytes": [
+          74,
+          97,
+          112,
+          97,
+          110,
+          101,
+          115,
+          101
+        ],
+        "logprob": -0.6199145913124084
+      },
+      "reference_top_ids": [
+        52566,
+        56,
+        791,
+        82193,
+        77251
+      ],
+      "reference_top_token": "Japanese",
+      "reference_top_logprob": -0.6392114758491516,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "general_knowledge_16",
+      "native_top": {
+        "id": 98547,
+        "token": "Nit",
+        "bytes": [
+          78,
+          105,
+          116
+        ],
+        "logprob": -0.006138530559837818
+      },
+      "reference_top_ids": [
+        98547,
+        45,
+        2495,
+        45168,
+        50616
+      ],
+      "reference_top_token": "Nit",
+      "reference_top_logprob": -0.00621872628107667,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "general_knowledge_17",
+      "native_top": {
+        "id": 52,
+        "token": "U",
+        "bytes": [
+          85
+        ],
+        "logprob": -0.0005814334726892412
+      },
+      "reference_top_ids": [
+        52,
+        92159,
+        53591,
+        1112,
+        91191
+      ],
+      "reference_top_token": "U",
+      "reference_top_logprob": -0.0005837167263962328,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "general_knowledge_18",
+      "native_top": {
+        "id": 78850,
+        "token": "Alexander",
+        "bytes": [
+          65,
+          108,
+          101,
+          120,
+          97,
+          110,
+          100,
+          101,
+          114
+        ],
+        "logprob": -0.0436335913836956
+      },
+      "reference_top_ids": [
+        78850,
+        51290,
+        32,
+        28487,
+        39320
+      ],
+      "reference_top_token": "Alexander",
+      "reference_top_logprob": -0.04098845273256302,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "general_knowledge_19",
+      "native_top": {
+        "id": 51,
+        "token": "T",
+        "bytes": [
+          84
+        ],
+        "logprob": -0.01693246141076088
+      },
+      "reference_top_ids": [
+        51,
+        791,
+        86799,
+        35,
+        36
+      ],
+      "reference_top_token": "T",
+      "reference_top_logprob": -0.016273755580186844,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "general_knowledge_24",
+      "native_top": {
+        "id": 53,
+        "token": "V",
+        "bytes": [
+          86
+        ],
+        "logprob": -0.0005300853517837822
+      },
+      "reference_top_ids": [
+        53,
+        1163,
+        35,
+        55911,
+        33
+      ],
+      "reference_top_token": "V",
+      "reference_top_logprob": -0.0005005536950193346,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "general_knowledge_25",
+      "native_top": {
+        "id": 86340,
+        "token": "Ath",
+        "bytes": [
+          65,
+          116,
+          104
+        ],
+        "logprob": -0.001234458526596427
+      },
+      "reference_top_ids": [
+        86340,
+        46926,
+        4932,
+        32,
+        89167
+      ],
+      "reference_top_token": "Ath",
+      "reference_top_logprob": -0.0012292455649003386,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "general_knowledge_26",
+      "native_top": {
+        "id": 95240,
+        "token": "Titan",
+        "bytes": [
+          84,
+          105,
+          116,
+          97,
+          110
+        ],
+        "logprob": -0.005078373942524195
+      },
+      "reference_top_ids": [
+        95240,
+        49,
+        28908,
+        51,
+        36793
+      ],
+      "reference_top_token": "Titan",
+      "reference_top_logprob": -0.005269447807222605,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "general_knowledge_27",
+      "native_top": {
+        "id": 35,
+        "token": "D",
+        "bytes": [
+          68
+        ],
+        "logprob": -0.08157318830490112
+      },
+      "reference_top_ids": [
+        35,
+        13379,
+        67221,
+        44,
+        41
+      ],
+      "reference_top_token": "D",
+      "reference_top_logprob": -0.08658502995967865,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "arithmetic_0",
+      "native_top": {
+        "id": 1644,
+        "token": "33",
+        "bytes": [
+          51,
+          51
+        ],
+        "logprob": -1.9073504518019035e-06
+      },
+      "reference_top_ids": [
+        1644,
+        8765,
+        13103,
+        1958,
+        3
+      ],
+      "reference_top_token": "33",
+      "reference_top_logprob": -1.9073468138230965e-06,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "arithmetic_1",
+      "native_top": {
+        "id": 605,
+        "token": "10",
+        "bytes": [
+          49,
+          48
+        ],
+        "logprob": -0.36619359254837036
+      },
+      "reference_top_ids": [
+        605,
+        975,
+        717,
+        23,
+        845
+      ],
+      "reference_top_token": "10",
+      "reference_top_logprob": -0.3597292900085449,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "arithmetic_2",
+      "native_top": {
+        "id": 87,
+        "token": "x",
+        "bytes": [
+          120
+        ],
+        "logprob": -0.018378200009465218
+      },
+      "reference_top_ids": [
+        87,
+        1114,
+        1419,
+        18,
+        717
+      ],
+      "reference_top_token": "x",
+      "reference_top_logprob": -0.01842116378247738,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "arithmetic_3",
+      "native_top": {
+        "id": 2287,
+        "token": "66",
+        "bytes": [
+          54,
+          54
+        ],
+        "logprob": -0.4132786691188812
+      },
+      "reference_top_ids": [
+        2287,
+        2131,
+        5925,
+        2397,
+        3
+      ],
+      "reference_top_token": "66",
+      "reference_top_logprob": -0.4866728186607361,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "arithmetic_8",
+      "native_top": {
+        "id": 6860,
+        "token": "140",
+        "bytes": [
+          49,
+          52,
+          48
+        ],
+        "logprob": -5.960466182841628e-07
+      },
+      "reference_top_ids": [
+        6860,
+        10239,
+        1272,
+        2031,
+        7261
+      ],
+      "reference_top_token": "140",
+      "reference_top_logprob": -7.152555099310121e-07,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "arithmetic_9",
+      "native_top": {
+        "id": 1958,
+        "token": "34",
+        "bytes": [
+          51,
+          52
+        ],
+        "logprob": -1.175994634628296
+      },
+      "reference_top_ids": [
+        1958,
+        1987,
+        1927,
+        843,
+        1758
+      ],
+      "reference_top_token": "34",
+      "reference_top_logprob": -1.2334651947021484,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "arithmetic_10",
+      "native_top": {
+        "id": 87,
+        "token": "x",
+        "bytes": [
+          120
+        ],
+        "logprob": -0.015315997414290905
+      },
+      "reference_top_ids": [
+        87,
+        21,
+        12,
+        20,
+        22
+      ],
+      "reference_top_token": "x",
+      "reference_top_logprob": -0.013678038492798805,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "arithmetic_11",
+      "native_top": {
+        "id": 2495,
+        "token": "78",
+        "bytes": [
+          55,
+          56
+        ],
+        "logprob": -1.44242525100708
+      },
+      "reference_top_ids": [
+        2495,
+        18044,
+        2287,
+        18265,
+        17361
+      ],
+      "reference_top_token": "78",
+      "reference_top_logprob": -1.3908017873764038,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "arithmetic_16",
+      "native_top": {
+        "id": 16780,
+        "token": "295",
+        "bytes": [
+          50,
+          57,
+          53
+        ],
+        "logprob": -0.00021465936151798815
+      },
+      "reference_top_ids": [
+        16780,
+        17313,
+        18163,
+        15531,
+        3
+      ],
+      "reference_top_token": "295",
+      "reference_top_logprob": -0.0002335037279408425,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "arithmetic_17",
+      "native_top": {
+        "id": 5538,
+        "token": "62",
+        "bytes": [
+          54,
+          50
+        ],
+        "logprob": -0.794626772403717
+      },
+      "reference_top_ids": [
+        5538,
+        2970,
+        3487,
+        4370,
+        1399
+      ],
+      "reference_top_token": "62",
+      "reference_top_logprob": -0.7482197284698486,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "arithmetic_18",
+      "native_top": {
+        "id": 87,
+        "token": "x",
+        "bytes": [
+          120
+        ],
+        "logprob": -0.03335905820131302
+      },
+      "reference_top_ids": [
+        87,
+        22,
+        2491,
+        12,
+        3487
+      ],
+      "reference_top_token": "x",
+      "reference_top_logprob": -0.031259242445230484,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "arithmetic_19",
+      "native_top": {
+        "id": 5925,
+        "token": "91",
+        "bytes": [
+          57,
+          49
+        ],
+        "logprob": -0.5404558777809143
+      },
+      "reference_top_ids": [
+        5925,
+        17361,
+        15935,
+        15531,
+        18113
+      ],
+      "reference_top_token": "91",
+      "reference_top_logprob": -0.611571729183197,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "arithmetic_24",
+      "native_top": {
+        "id": 21962,
+        "token": "498",
+        "bytes": [
+          52,
+          57,
+          56
+        ],
+        "logprob": -0.0011613554088398814
+      },
+      "reference_top_ids": [
+        21962,
+        18162,
+        2636,
+        19416,
+        14408
+      ],
+      "reference_top_token": "498",
+      "reference_top_logprob": -0.0011137479450553656,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "arithmetic_25",
+      "native_top": {
+        "id": 4218,
+        "token": "86",
+        "bytes": [
+          56,
+          54
+        ],
+        "logprob": -0.8658167719841003
+      },
+      "reference_top_ids": [
+        4218,
+        4044,
+        2421,
+        5728,
+        6281
+      ],
+      "reference_top_token": "86",
+      "reference_top_logprob": -0.8903105854988098,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "arithmetic_26",
+      "native_top": {
+        "id": 87,
+        "token": "x",
+        "bytes": [
+          120
+        ],
+        "logprob": -0.03589450567960739
+      },
+      "reference_top_ids": [
+        87,
+        23,
+        12,
+        3214,
+        22
+      ],
+      "reference_top_token": "x",
+      "reference_top_logprob": -0.03399346396327019,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    },
+    {
+      "id": "arithmetic_27",
+      "native_top": {
+        "id": 17361,
+        "token": "286",
+        "bytes": [
+          50,
+          56,
+          54
+        ],
+        "logprob": -1.955169439315796
+      },
+      "reference_top_ids": [
+        17361,
+        5925,
+        15951,
+        16522,
+        3
+      ],
+      "reference_top_token": "286",
+      "reference_top_logprob": -2.0357511043548584,
+      "same_top_id": true,
+      "native_top_in_reference_top5": true
+    }
+  ],
+  "method": "Per-domain input second moments and factorized local FFN output-error proxy. Gate/up row sensitivities include SwiGLU derivative and down-projection column norms; normalized by original FFN output energy. This is an approximation, not a full loss gradient or certified causal attribution.",
+  "prompt_protocol": "Explicit token list, exactly one BOS; native/reference inputs identical.",
+  "same_top1": 48,
+  "native_top_in_reference_top5": 48
+}

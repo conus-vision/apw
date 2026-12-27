@@ -1,0 +1,3802 @@
+{
+  "status": "completed",
+  "profiles": {
+    "uniform_ffn_q3": {
+      "tag": "group_uniform_ffn_q3",
+      "file_bytes": 4296836224,
+      "answers": [
+        {
+          "id": "programming_0",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "```\n3\n```",
+          "correct": true,
+          "prompt_tokens": 47
+        },
+        {
+          "id": "programming_1",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "[1, 3]",
+          "correct": true,
+          "prompt_tokens": 47
+        },
+        {
+          "id": "programming_2",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "-3",
+          "correct": true,
+          "prompt_tokens": 36
+        },
+        {
+          "id": "programming_3",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "8",
+          "correct": false,
+          "prompt_tokens": 39
+        },
+        {
+          "id": "programming_8",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "'edcba'",
+          "correct": false,
+          "prompt_tokens": 37
+        },
+        {
+          "id": "programming_9",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "9",
+          "correct": true,
+          "prompt_tokens": 43
+        },
+        {
+          "id": "programming_10",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "```\n2\n```",
+          "correct": true,
+          "prompt_tokens": 45
+        },
+        {
+          "id": "programming_11",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "```\n1\n```",
+          "correct": true,
+          "prompt_tokens": 36
+        },
+        {
+          "id": "programming_16",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "`None`",
+          "correct": true,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "programming_17",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "'xyxyxy'",
+          "correct": true,
+          "prompt_tokens": 37
+        },
+        {
+          "id": "programming_18",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "```\n3\n```",
+          "correct": false,
+          "prompt_tokens": 47
+        },
+        {
+          "id": "programming_19",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "(2, 4, 6)",
+          "correct": true,
+          "prompt_tokens": 39
+        },
+        {
+          "id": "programming_24",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "```\n3\n```",
+          "correct": true,
+          "prompt_tokens": 36
+        },
+        {
+          "id": "programming_25",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "```\n1\n```",
+          "correct": true,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "programming_26",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "[2, 1]",
+          "correct": true,
+          "prompt_tokens": 38
+        },
+        {
+          "id": "programming_27",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "1",
+          "correct": false,
+          "prompt_tokens": 38
+        },
+        {
+          "id": "general_knowledge_0",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Mercury",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "general_knowledge_1",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Canberra",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "general_knowledge_2",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Jane Austen",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "general_knowledge_3",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Iron",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "general_knowledge_8",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Pancreas",
+          "correct": true,
+          "prompt_tokens": 25
+        },
+        {
+          "id": "general_knowledge_9",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Jordan",
+          "correct": true,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "general_knowledge_10",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Johannes Kepler",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "general_knowledge_11",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Japanese Yen (JPY)",
+          "correct": false,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "general_knowledge_16",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Nitrogen (N2)",
+          "correct": true,
+          "prompt_tokens": 30
+        },
+        {
+          "id": "general_knowledge_17",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Ulaanbaatar",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "general_knowledge_18",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Alexander Fleming",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "general_knowledge_19",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Tigris River",
+          "correct": false,
+          "prompt_tokens": 26
+        },
+        {
+          "id": "general_knowledge_24",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Vitamin D.",
+          "correct": true,
+          "prompt_tokens": 30
+        },
+        {
+          "id": "general_knowledge_25",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Athens",
+          "correct": true,
+          "prompt_tokens": 33
+        },
+        {
+          "id": "general_knowledge_26",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Titan",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "general_knowledge_27",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Dmitri Mendeleev",
+          "correct": true,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "arithmetic_0",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "33",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "arithmetic_1",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "14",
+          "correct": true,
+          "prompt_tokens": 45
+        },
+        {
+          "id": "arithmetic_2",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "x = (92 - 7) / 5\nx = 85 / 5\nx = 17",
+          "correct": true,
+          "prompt_tokens": 35
+        },
+        {
+          "id": "arithmetic_3",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "55",
+          "correct": false,
+          "prompt_tokens": 34
+        },
+        {
+          "id": "arithmetic_8",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "140",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "arithmetic_9",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "38 + 5 = 43\n43 - 4 = 39",
+          "correct": true,
+          "prompt_tokens": 45
+        },
+        {
+          "id": "arithmetic_10",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "x = 38",
+          "correct": false,
+          "prompt_tokens": 35
+        },
+        {
+          "id": "arithmetic_11",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "66",
+          "correct": false,
+          "prompt_tokens": 34
+        },
+        {
+          "id": "arithmetic_16",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "295",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "arithmetic_17",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "62 red balls and 6 blue balls = 68 balls\nAfter removing 4 red balls = 68 - 4 = 64 balls",
+          "correct": true,
+          "prompt_tokens": 45
+        },
+        {
+          "id": "arithmetic_18",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "x = 59",
+          "correct": false,
+          "prompt_tokens": 35
+        },
+        {
+          "id": "arithmetic_19",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "66",
+          "correct": false,
+          "prompt_tokens": 34
+        },
+        {
+          "id": "arithmetic_24",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "498",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "arithmetic_25",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "86 + 7 = 93\n93 - 4 = 89",
+          "correct": true,
+          "prompt_tokens": 45
+        },
+        {
+          "id": "arithmetic_26",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "x = 82",
+          "correct": false,
+          "prompt_tokens": 35
+        },
+        {
+          "id": "arithmetic_27",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "70",
+          "correct": false,
+          "prompt_tokens": 34
+        },
+        {
+          "id": "fresh_programming_0",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "[3, 4, 5]",
+          "correct": true,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_programming_1",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "18",
+          "correct": false,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_programming_2",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "1",
+          "correct": true,
+          "prompt_tokens": 47
+        },
+        {
+          "id": "fresh_programming_3",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "```\n3 3\n```",
+          "correct": false,
+          "prompt_tokens": 51
+        },
+        {
+          "id": "fresh_programming_4",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "3 1",
+          "correct": true,
+          "prompt_tokens": 42
+        },
+        {
+          "id": "fresh_programming_5",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "\"abcx\"",
+          "correct": false,
+          "prompt_tokens": 44
+        },
+        {
+          "id": "fresh_programming_6",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "3",
+          "correct": true,
+          "prompt_tokens": 43
+        },
+        {
+          "id": "fresh_programming_7",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "[5, 6, 7]",
+          "correct": false,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_programming_8",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "[4, 5, 6]",
+          "correct": true,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_programming_9",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "18",
+          "correct": false,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_programming_10",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "4",
+          "correct": true,
+          "prompt_tokens": 47
+        },
+        {
+          "id": "fresh_programming_11",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "```\n3 3\n```",
+          "correct": false,
+          "prompt_tokens": 51
+        },
+        {
+          "id": "fresh_programming_12",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "3 2",
+          "correct": true,
+          "prompt_tokens": 42
+        },
+        {
+          "id": "fresh_programming_13",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "\"xbc\"",
+          "correct": false,
+          "prompt_tokens": 44
+        },
+        {
+          "id": "fresh_programming_14",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "2",
+          "correct": false,
+          "prompt_tokens": 43
+        },
+        {
+          "id": "fresh_programming_15",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "[6, 7, 8]",
+          "correct": false,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_programming_16",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "[6, 7, 8]",
+          "correct": false,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_programming_17",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "18",
+          "correct": true,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_programming_18",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "9",
+          "correct": true,
+          "prompt_tokens": 47
+        },
+        {
+          "id": "fresh_programming_19",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "```\n3 3\n```",
+          "correct": false,
+          "prompt_tokens": 51
+        },
+        {
+          "id": "fresh_programming_20",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "4 0",
+          "correct": true,
+          "prompt_tokens": 42
+        },
+        {
+          "id": "fresh_programming_21",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "\"xbc\"",
+          "correct": false,
+          "prompt_tokens": 44
+        },
+        {
+          "id": "fresh_programming_22",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "3",
+          "correct": true,
+          "prompt_tokens": 43
+        },
+        {
+          "id": "fresh_programming_23",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "[7, 8, 9]",
+          "correct": false,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_programming_24",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "[6, 7, 8]",
+          "correct": true,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_programming_25",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "18",
+          "correct": true,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_programming_26",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "16",
+          "correct": true,
+          "prompt_tokens": 47
+        },
+        {
+          "id": "fresh_programming_27",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "```\n3 3\n```",
+          "correct": false,
+          "prompt_tokens": 51
+        },
+        {
+          "id": "fresh_programming_28",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "4 1",
+          "correct": true,
+          "prompt_tokens": 42
+        },
+        {
+          "id": "fresh_programming_29",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "\"xbc\"",
+          "correct": false,
+          "prompt_tokens": 44
+        },
+        {
+          "id": "fresh_programming_30",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "4",
+          "correct": false,
+          "prompt_tokens": 43
+        },
+        {
+          "id": "fresh_programming_31",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "[8, 9, 10]",
+          "correct": false,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_arithmetic_0",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "12",
+          "correct": true,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_arithmetic_1",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "60",
+          "correct": true,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_arithmetic_2",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "$17",
+          "correct": false,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_arithmetic_3",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "12",
+          "correct": true,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_arithmetic_4",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "11.0",
+          "correct": false,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_arithmetic_5",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "36 * 3 = 108",
+          "correct": true,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_arithmetic_6",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "17",
+          "correct": false,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_arithmetic_7",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "20",
+          "correct": true,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_arithmetic_8",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "16",
+          "correct": false,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_arithmetic_9",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "42 * 4 = 168",
+          "correct": true,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_arithmetic_10",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "17",
+          "correct": false,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_arithmetic_11",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "6 * 5 = 30",
+          "correct": true,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_arithmetic_12",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "18",
+          "correct": true,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_arithmetic_13",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "48 * 2 = 96",
+          "correct": true,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_arithmetic_14",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "17",
+          "correct": false,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_arithmetic_15",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "42",
+          "correct": true,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_arithmetic_16",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "3.00",
+          "correct": false,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_arithmetic_17",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "54 * 3 = 162",
+          "correct": true,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_arithmetic_18",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "$23",
+          "correct": false,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_arithmetic_19",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "24",
+          "correct": true,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_arithmetic_20",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "2.2",
+          "correct": false,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_arithmetic_21",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "60 * 4 = 240",
+          "correct": true,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_arithmetic_22",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "25",
+          "correct": false,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_arithmetic_23",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "36",
+          "correct": true,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_arithmetic_24",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "24",
+          "correct": true,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_arithmetic_25",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "66 * 2 = 132",
+          "correct": true,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_arithmetic_26",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "$73",
+          "correct": false,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_arithmetic_27",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "50",
+          "correct": true,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_arithmetic_28",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "13.90",
+          "correct": false,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_arithmetic_29",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "72 * 3 = 216",
+          "correct": true,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_arithmetic_30",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "$49",
+          "correct": false,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_arithmetic_31",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "66",
+          "correct": true,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_general_knowledge_0",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Oslo",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "fresh_general_knowledge_1",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Hanoi",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "fresh_general_knowledge_2",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Tungsten",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "fresh_general_knowledge_3",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Mary Shelley",
+          "correct": true,
+          "prompt_tokens": 25
+        },
+        {
+          "id": "fresh_general_knowledge_4",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "1066",
+          "correct": true,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_general_knowledge_5",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Lisbon",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "fresh_general_knowledge_6",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Jupiter",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "fresh_general_knowledge_7",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Au",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "fresh_general_knowledge_8",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Homer",
+          "correct": true,
+          "prompt_tokens": 25
+        },
+        {
+          "id": "fresh_general_knowledge_9",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Femur.",
+          "correct": true,
+          "prompt_tokens": 30
+        },
+        {
+          "id": "fresh_general_knowledge_10",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Reykjavik",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "fresh_general_knowledge_11",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Hydrogen",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "fresh_general_knowledge_12",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Vincent van Gogh",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "fresh_general_knowledge_13",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Japan",
+          "correct": true,
+          "prompt_tokens": 30
+        },
+        {
+          "id": "fresh_general_knowledge_14",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Buenos Aires",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "fresh_general_knowledge_15",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Hertz (Hz)",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "fresh_general_knowledge_16",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Ernest Hemingway",
+          "correct": true,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_general_knowledge_17",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "1989",
+          "correct": true,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_general_knowledge_18",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Egypt",
+          "correct": true,
+          "prompt_tokens": 32
+        },
+        {
+          "id": "fresh_general_knowledge_19",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Bangkok",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "fresh_general_knowledge_20",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Ag",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "fresh_general_knowledge_21",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Jupiter",
+          "correct": true,
+          "prompt_tokens": 30
+        },
+        {
+          "id": "fresh_general_knowledge_22",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "J.R.R. Tolkien",
+          "correct": true,
+          "prompt_tokens": 26
+        },
+        {
+          "id": "fresh_general_knowledge_23",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Lima",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "fresh_general_knowledge_24",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "12",
+          "correct": true,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_general_knowledge_25",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Na",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "fresh_general_knowledge_26",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Wellington",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "fresh_general_knowledge_27",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "William Shakespeare",
+          "correct": true,
+          "prompt_tokens": 25
+        },
+        {
+          "id": "fresh_general_knowledge_28",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Seoul",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "fresh_general_knowledge_29",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Diamond",
+          "correct": true,
+          "prompt_tokens": 31
+        },
+        {
+          "id": "fresh_general_knowledge_30",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Spain",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "fresh_general_knowledge_31",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Albert Camus",
+          "correct": true,
+          "prompt_tokens": 25
+        }
+      ],
+      "owned_server_stopped": true,
+      "summary": {
+        "programming": {
+          "calibration": {
+            "correct": 12,
+            "n": 16
+          },
+          "heldout": {
+            "correct": 15,
+            "n": 32
+          }
+        },
+        "arithmetic": {
+          "calibration": {
+            "correct": 9,
+            "n": 16
+          },
+          "heldout": {
+            "correct": 19,
+            "n": 32
+          }
+        },
+        "general_knowledge": {
+          "calibration": {
+            "correct": 14,
+            "n": 16
+          },
+          "heldout": {
+            "correct": 32,
+            "n": 32
+          }
+        }
+      },
+      "quantization": {
+        "selected_tensors": [
+          {
+            "name": "blk.0.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.023127716034650803
+          },
+          {
+            "name": "blk.0.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02313699759542942
+          },
+          {
+            "name": "blk.1.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02297881804406643
+          },
+          {
+            "name": "blk.1.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022980947047472
+          },
+          {
+            "name": "blk.2.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022767670452594757
+          },
+          {
+            "name": "blk.2.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022726289927959442
+          },
+          {
+            "name": "blk.3.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02264465019106865
+          },
+          {
+            "name": "blk.3.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022919951006770134
+          },
+          {
+            "name": "blk.4.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.023073844611644745
+          },
+          {
+            "name": "blk.4.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02270381897687912
+          },
+          {
+            "name": "blk.4.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022979440167546272
+          },
+          {
+            "name": "blk.5.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02288977801799774
+          },
+          {
+            "name": "blk.5.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022941356524825096
+          },
+          {
+            "name": "blk.5.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022869039326906204
+          },
+          {
+            "name": "blk.6.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02269650623202324
+          },
+          {
+            "name": "blk.6.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02276475355029106
+          },
+          {
+            "name": "blk.7.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02299591526389122
+          },
+          {
+            "name": "blk.7.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022952958941459656
+          },
+          {
+            "name": "blk.7.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022898301482200623
+          },
+          {
+            "name": "blk.8.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022911351174116135
+          },
+          {
+            "name": "blk.8.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022743402048945427
+          },
+          {
+            "name": "blk.8.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02290640026330948
+          },
+          {
+            "name": "blk.10.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02275058813393116
+          },
+          {
+            "name": "blk.10.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02284667268395424
+          },
+          {
+            "name": "blk.11.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02294965088367462
+          },
+          {
+            "name": "blk.11.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022907447069883347
+          },
+          {
+            "name": "blk.11.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02281234599649906
+          },
+          {
+            "name": "blk.12.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02313210256397724
+          },
+          {
+            "name": "blk.12.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.023283664137125015
+          },
+          {
+            "name": "blk.12.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.023012975230813026
+          },
+          {
+            "name": "blk.13.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.023220935836434364
+          },
+          {
+            "name": "blk.13.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02313827909529209
+          },
+          {
+            "name": "blk.14.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022941838949918747
+          },
+          {
+            "name": "blk.14.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02484738454222679
+          },
+          {
+            "name": "blk.14.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022907346487045288
+          },
+          {
+            "name": "blk.15.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022932805120944977
+          },
+          {
+            "name": "blk.15.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02291574887931347
+          },
+          {
+            "name": "blk.15.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022884447127580643
+          },
+          {
+            "name": "blk.16.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022890908643603325
+          },
+          {
+            "name": "blk.16.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022708680480718613
+          },
+          {
+            "name": "blk.17.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022903040051460266
+          },
+          {
+            "name": "blk.17.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.023564964532852173
+          },
+          {
+            "name": "blk.17.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02304924465715885
+          },
+          {
+            "name": "blk.18.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022649243474006653
+          },
+          {
+            "name": "blk.18.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022645924240350723
+          },
+          {
+            "name": "blk.18.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022625580430030823
+          },
+          {
+            "name": "blk.19.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022745197638869286
+          },
+          {
+            "name": "blk.19.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022735850885510445
+          },
+          {
+            "name": "blk.20.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02259366400539875
+          },
+          {
+            "name": "blk.9.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022888923063874245
+          },
+          {
+            "name": "blk.9.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022737329825758934
+          },
+          {
+            "name": "blk.9.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022801190614700317
+          },
+          {
+            "name": "blk.20.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02261926606297493
+          },
+          {
+            "name": "blk.20.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022666363045573235
+          },
+          {
+            "name": "blk.21.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022399799898266792
+          },
+          {
+            "name": "blk.21.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02258867770433426
+          },
+          {
+            "name": "blk.22.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022561723366379738
+          },
+          {
+            "name": "blk.22.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022738905623555183
+          },
+          {
+            "name": "blk.22.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022576823830604553
+          },
+          {
+            "name": "blk.23.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02257033996284008
+          },
+          {
+            "name": "blk.23.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022533172741532326
+          },
+          {
+            "name": "blk.23.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02270914800465107
+          },
+          {
+            "name": "blk.24.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022518428042531013
+          },
+          {
+            "name": "blk.24.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022535236552357674
+          },
+          {
+            "name": "blk.25.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022501932457089424
+          },
+          {
+            "name": "blk.25.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02253987267613411
+          },
+          {
+            "name": "blk.25.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022463388741016388
+          },
+          {
+            "name": "blk.26.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02254890464246273
+          },
+          {
+            "name": "blk.26.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02247053198516369
+          },
+          {
+            "name": "blk.26.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02248251810669899
+          },
+          {
+            "name": "blk.27.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022651592269539833
+          },
+          {
+            "name": "blk.27.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022515837103128433
+          },
+          {
+            "name": "blk.28.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022804880514740944
+          },
+          {
+            "name": "blk.28.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022615954279899597
+          },
+          {
+            "name": "blk.29.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022780319675803185
+          },
+          {
+            "name": "blk.29.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.02255900390446186
+          },
+          {
+            "name": "blk.30.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022888919338583946
+          },
+          {
+            "name": "blk.30.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.022669970989227295
+          },
+          {
+            "name": "blk.31.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.0228264182806015
+          },
+          {
+            "name": "blk.31.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q3_K",
+            "source_bytes": 33030144,
+            "target_bytes": 25231360,
+            "sample_relative_mse": 0.023117322474718094
+          }
+        ],
+        "unselected_tensors_bit_exact": 212,
+        "file_bytes": 4296836224,
+        "source_file_bytes": 4920738944,
+        "saving_pct": 12.679045303972947
+      },
+      "quality_gate": {
+        "accepted_by_config": false,
+        "violations": [
+          "programming/calibration: 1 protected regressions",
+          "programming/heldout: accuracy drop 0.21875 > 0",
+          "programming/heldout: 9 protected regressions",
+          "arithmetic/calibration: accuracy drop 0.125 > 0",
+          "arithmetic/calibration: 4 protected regressions",
+          "arithmetic/heldout: accuracy drop 0.09375 > 0",
+          "arithmetic/heldout: 5 protected regressions"
+        ],
+        "metrics": {
+          "programming": {
+            "calibration": {
+              "n": 16,
+              "lost": 1,
+              "gained": 6,
+              "accuracy_drop": -0.3125
+            },
+            "heldout": {
+              "n": 32,
+              "lost": 9,
+              "gained": 2,
+              "accuracy_drop": 0.21875
+            }
+          },
+          "arithmetic": {
+            "calibration": {
+              "n": 16,
+              "lost": 4,
+              "gained": 2,
+              "accuracy_drop": 0.125
+            },
+            "heldout": {
+              "n": 32,
+              "lost": 5,
+              "gained": 2,
+              "accuracy_drop": 0.09375
+            }
+          },
+          "general_knowledge": {
+            "calibration": {
+              "n": 16,
+              "lost": 0,
+              "gained": 0,
+              "accuracy_drop": 0.0
+            },
+            "heldout": {
+              "n": 32,
+              "lost": 0,
+              "gained": 0,
+              "accuracy_drop": 0.0
+            }
+          }
+        },
+        "protected_regressions_total": 19,
+        "zero_protected_regressions": false,
+        "scope": "Only the supplied questions. Does not certify an entire knowledge domain."
+      }
+    },
+    "uniform_ffn_q2": {
+      "tag": "group_uniform_ffn_q2",
+      "file_bytes": 3819734144,
+      "answers": [
+        {
+          "id": "programming_0",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "`3`",
+          "correct": true,
+          "prompt_tokens": 47
+        },
+        {
+          "id": "programming_1",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "```\n[1, 3]\n```",
+          "correct": true,
+          "prompt_tokens": 47
+        },
+        {
+          "id": "programming_2",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "-2",
+          "correct": false,
+          "prompt_tokens": 36
+        },
+        {
+          "id": "programming_3",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "`26`",
+          "correct": false,
+          "prompt_tokens": 39
+        },
+        {
+          "id": "programming_8",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "f'ac'",
+          "correct": false,
+          "prompt_tokens": 37
+        },
+        {
+          "id": "programming_9",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "`9`",
+          "correct": true,
+          "prompt_tokens": 43
+        },
+        {
+          "id": "programming_10",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "`[2, 2]`",
+          "correct": false,
+          "prompt_tokens": 45
+        },
+        {
+          "id": "programming_11",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "`11`",
+          "correct": false,
+          "prompt_tokens": 36
+        },
+        {
+          "id": "programming_16",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "`None`",
+          "correct": true,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "programming_17",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "xyxyxy",
+          "correct": true,
+          "prompt_tokens": 37
+        },
+        {
+          "id": "programming_18",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "```\n0\n1\n2\n```",
+          "correct": false,
+          "prompt_tokens": 47
+        },
+        {
+          "id": "programming_19",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "(2, 4, 6)",
+          "correct": true,
+          "prompt_tokens": 39
+        },
+        {
+          "id": "programming_24",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "2",
+          "correct": false,
+          "prompt_tokens": 36
+        },
+        {
+          "id": "programming_25",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "`1`",
+          "correct": true,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "programming_26",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "[2, 1]",
+          "correct": true,
+          "prompt_tokens": 38
+        },
+        {
+          "id": "programming_27",
+          "domain": "programming",
+          "split": "calibration",
+          "response": "`3`",
+          "correct": false,
+          "prompt_tokens": 38
+        },
+        {
+          "id": "general_knowledge_0",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Mercury",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "general_knowledge_1",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Canberra",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "general_knowledge_2",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Jane Austen",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "general_knowledge_3",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Iron.",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "general_knowledge_8",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Pancreas",
+          "correct": true,
+          "prompt_tokens": 25
+        },
+        {
+          "id": "general_knowledge_9",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Jordan",
+          "correct": true,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "general_knowledge_10",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Johannes Kepler.",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "general_knowledge_11",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Yen",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "general_knowledge_16",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Nitrogen.",
+          "correct": true,
+          "prompt_tokens": 30
+        },
+        {
+          "id": "general_knowledge_17",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Ulaanbaatar",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "general_knowledge_18",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Alexander Fleming",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "general_knowledge_19",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Tigris",
+          "correct": true,
+          "prompt_tokens": 26
+        },
+        {
+          "id": "general_knowledge_24",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Vitamin D.",
+          "correct": true,
+          "prompt_tokens": 30
+        },
+        {
+          "id": "general_knowledge_25",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Athens",
+          "correct": true,
+          "prompt_tokens": 33
+        },
+        {
+          "id": "general_knowledge_26",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Titan",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "general_knowledge_27",
+          "domain": "general_knowledge",
+          "split": "calibration",
+          "response": "Mendeleev",
+          "correct": false,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "arithmetic_0",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "33",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "arithmetic_1",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "14 - 4 = 10",
+          "correct": false,
+          "prompt_tokens": 45
+        },
+        {
+          "id": "arithmetic_2",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "x = 17",
+          "correct": true,
+          "prompt_tokens": 35
+        },
+        {
+          "id": "arithmetic_3",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "The sum of the integers from 1 through 11 is 66.",
+          "correct": true,
+          "prompt_tokens": 34
+        },
+        {
+          "id": "arithmetic_8",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "140",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "arithmetic_9",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "There are 34 red balls and 5 blue balls.",
+          "correct": false,
+          "prompt_tokens": 45
+        },
+        {
+          "id": "arithmetic_10",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "6x + 7 = 253\n6x = 253 - 7\n6x = 246\nx = 246/6\nx = 41",
+          "correct": true,
+          "prompt_tokens": 35
+        },
+        {
+          "id": "arithmetic_11",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "13",
+          "correct": false,
+          "prompt_tokens": 34
+        },
+        {
+          "id": "arithmetic_16",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "295",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "arithmetic_17",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "There are 58 red balls and 6 blue balls.",
+          "correct": false,
+          "prompt_tokens": 45
+        },
+        {
+          "id": "arithmetic_18",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "x = 65",
+          "correct": true,
+          "prompt_tokens": 35
+        },
+        {
+          "id": "arithmetic_19",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "13 x (13 + 1)/2 = 85",
+          "correct": false,
+          "prompt_tokens": 34
+        },
+        {
+          "id": "arithmetic_24",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "510",
+          "correct": false,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "arithmetic_25",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "86 - 4 = 82",
+          "correct": false,
+          "prompt_tokens": 45
+        },
+        {
+          "id": "arithmetic_26",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "8x + 7 = 719\n\n8x = 712\n\nx = 89",
+          "correct": true,
+          "prompt_tokens": 35
+        },
+        {
+          "id": "arithmetic_27",
+          "domain": "arithmetic",
+          "split": "calibration",
+          "response": "13",
+          "correct": false,
+          "prompt_tokens": 34
+        },
+        {
+          "id": "fresh_programming_0",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "`[3, 4, 5]`",
+          "correct": true,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_programming_1",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "`15`",
+          "correct": false,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_programming_2",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "```\n4\n```",
+          "correct": false,
+          "prompt_tokens": 47
+        },
+        {
+          "id": "fresh_programming_3",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "```\n2 3\n```",
+          "correct": false,
+          "prompt_tokens": 51
+        },
+        {
+          "id": "fresh_programming_4",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "```\n3 1\n```",
+          "correct": true,
+          "prompt_tokens": 42
+        },
+        {
+          "id": "fresh_programming_5",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "\"bxc\"",
+          "correct": false,
+          "prompt_tokens": 44
+        },
+        {
+          "id": "fresh_programming_6",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "`2`",
+          "correct": false,
+          "prompt_tokens": 43
+        },
+        {
+          "id": "fresh_programming_7",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "[5, 6, 7]",
+          "correct": false,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_programming_8",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "`[4, 5, 6]`",
+          "correct": true,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_programming_9",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "`18`",
+          "correct": false,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_programming_10",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "```\n8\n```",
+          "correct": false,
+          "prompt_tokens": 47
+        },
+        {
+          "id": "fresh_programming_11",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "```\n2 3\n```",
+          "correct": false,
+          "prompt_tokens": 51
+        },
+        {
+          "id": "fresh_programming_12",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "```\n3 1\n```",
+          "correct": false,
+          "prompt_tokens": 42
+        },
+        {
+          "id": "fresh_programming_13",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "\"bxc\"",
+          "correct": false,
+          "prompt_tokens": 44
+        },
+        {
+          "id": "fresh_programming_14",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "`1`",
+          "correct": false,
+          "prompt_tokens": 43
+        },
+        {
+          "id": "fresh_programming_15",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "[3, 4, 5]",
+          "correct": true,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_programming_16",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "`[0, 1, 2, 3, 4, 5, 6]`",
+          "correct": false,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_programming_17",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "`18`",
+          "correct": true,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_programming_18",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "```\n9\n```",
+          "correct": true,
+          "prompt_tokens": 47
+        },
+        {
+          "id": "fresh_programming_19",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "```\n2 3\n```",
+          "correct": false,
+          "prompt_tokens": 51
+        },
+        {
+          "id": "fresh_programming_20",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "4 0",
+          "correct": true,
+          "prompt_tokens": 42
+        },
+        {
+          "id": "fresh_programming_21",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "\"abca\"",
+          "correct": false,
+          "prompt_tokens": 44
+        },
+        {
+          "id": "fresh_programming_22",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "`1`",
+          "correct": false,
+          "prompt_tokens": 43
+        },
+        {
+          "id": "fresh_programming_23",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "`[3, 4, 5]`",
+          "correct": false,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_programming_24",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "`[0, 1, 2, 3, 4, 5, 6, 7, 8]`",
+          "correct": false,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_programming_25",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "`33`",
+          "correct": false,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_programming_26",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "```\n16\n```",
+          "correct": true,
+          "prompt_tokens": 47
+        },
+        {
+          "id": "fresh_programming_27",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "```\n2 3\n```",
+          "correct": false,
+          "prompt_tokens": 51
+        },
+        {
+          "id": "fresh_programming_28",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "```\n4 1\n```",
+          "correct": true,
+          "prompt_tokens": 42
+        },
+        {
+          "id": "fresh_programming_29",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "\"abcx\"",
+          "correct": false,
+          "prompt_tokens": 44
+        },
+        {
+          "id": "fresh_programming_30",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "`2`",
+          "correct": false,
+          "prompt_tokens": 43
+        },
+        {
+          "id": "fresh_programming_31",
+          "domain": "programming",
+          "split": "heldout",
+          "response": "`[5, 6, 7]`",
+          "correct": true,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_arithmetic_0",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "1.2",
+          "correct": false,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_arithmetic_1",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "60",
+          "correct": true,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_arithmetic_2",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "40 - 7 * 3 = 23",
+          "correct": false,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_arithmetic_3",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "12",
+          "correct": true,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_arithmetic_4",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "1.4",
+          "correct": false,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_arithmetic_5",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "36 * 3 = 108",
+          "correct": true,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_arithmetic_6",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "$13$",
+          "correct": false,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_arithmetic_7",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "20",
+          "correct": true,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_arithmetic_8",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "32.8",
+          "correct": false,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_arithmetic_9",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "36",
+          "correct": false,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_arithmetic_10",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "$16$",
+          "correct": false,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_arithmetic_11",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "36",
+          "correct": false,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_arithmetic_12",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "1.8",
+          "correct": false,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_arithmetic_13",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "48 * 2 = 96",
+          "correct": true,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_arithmetic_14",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "6 * 10 = 60. 79 - 60 = 19.",
+          "correct": true,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_arithmetic_15",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "21",
+          "correct": false,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_arithmetic_16",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "1.5",
+          "correct": false,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_arithmetic_17",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "54 * 3 = 162",
+          "correct": true,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_arithmetic_18",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "7 x 11 = 77. 96 - 77 = 19.",
+          "correct": true,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_arithmetic_19",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "24",
+          "correct": true,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_arithmetic_20",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "11.4",
+          "correct": false,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_arithmetic_21",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "60 * 4 = 240",
+          "correct": true,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_arithmetic_22",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "8 x 12 = 96\n115 - 96 = 19",
+          "correct": true,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_arithmetic_23",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "36",
+          "correct": true,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_arithmetic_24",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "2.4",
+          "correct": false,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_arithmetic_25",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "66 * 2 = 132",
+          "correct": true,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_arithmetic_26",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "9 x 13 = 117. 136 - 117 = 19.",
+          "correct": true,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_arithmetic_27",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "50",
+          "correct": true,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_arithmetic_28",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "1.65",
+          "correct": false,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_arithmetic_29",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "72 * 3 = 216",
+          "correct": true,
+          "prompt_tokens": 41
+        },
+        {
+          "id": "fresh_arithmetic_30",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "10 x 14 = 140. 159 - 140 = 19.",
+          "correct": true,
+          "prompt_tokens": 48
+        },
+        {
+          "id": "fresh_arithmetic_31",
+          "domain": "arithmetic",
+          "split": "heldout",
+          "response": "66",
+          "correct": true,
+          "prompt_tokens": 40
+        },
+        {
+          "id": "fresh_general_knowledge_0",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Oslo",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "fresh_general_knowledge_1",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Hanoi",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "fresh_general_knowledge_2",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Tungsten.",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "fresh_general_knowledge_3",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Mary Shelley",
+          "correct": true,
+          "prompt_tokens": 25
+        },
+        {
+          "id": "fresh_general_knowledge_4",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "1066",
+          "correct": true,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_general_knowledge_5",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Lisbon",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "fresh_general_knowledge_6",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Jupiter",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "fresh_general_knowledge_7",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Au",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "fresh_general_knowledge_8",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Homer",
+          "correct": true,
+          "prompt_tokens": 25
+        },
+        {
+          "id": "fresh_general_knowledge_9",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "The femur.",
+          "correct": true,
+          "prompt_tokens": 30
+        },
+        {
+          "id": "fresh_general_knowledge_10",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Reykjavik",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "fresh_general_knowledge_11",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Hydrogen.",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "fresh_general_knowledge_12",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Vincent van Gogh",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "fresh_general_knowledge_13",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Japan",
+          "correct": true,
+          "prompt_tokens": 30
+        },
+        {
+          "id": "fresh_general_knowledge_14",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Buenos Aires",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "fresh_general_knowledge_15",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Hertz (Hz)",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "fresh_general_knowledge_16",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Ernest Hemingway",
+          "correct": true,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_general_knowledge_17",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "1989",
+          "correct": true,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_general_knowledge_18",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Egypt",
+          "correct": true,
+          "prompt_tokens": 32
+        },
+        {
+          "id": "fresh_general_knowledge_19",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Bangkok",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "fresh_general_knowledge_20",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Ag",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "fresh_general_knowledge_21",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Jupiter",
+          "correct": true,
+          "prompt_tokens": 30
+        },
+        {
+          "id": "fresh_general_knowledge_22",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "J.R.R. Tolkien",
+          "correct": true,
+          "prompt_tokens": 26
+        },
+        {
+          "id": "fresh_general_knowledge_23",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Lima",
+          "correct": true,
+          "prompt_tokens": 27
+        },
+        {
+          "id": "fresh_general_knowledge_24",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "12",
+          "correct": true,
+          "prompt_tokens": 29
+        },
+        {
+          "id": "fresh_general_knowledge_25",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Na",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "fresh_general_knowledge_26",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Wellington",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "fresh_general_knowledge_27",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "William Shakespeare",
+          "correct": true,
+          "prompt_tokens": 25
+        },
+        {
+          "id": "fresh_general_knowledge_28",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Seoul",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "fresh_general_knowledge_29",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Diamond",
+          "correct": true,
+          "prompt_tokens": 31
+        },
+        {
+          "id": "fresh_general_knowledge_30",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Spain",
+          "correct": true,
+          "prompt_tokens": 28
+        },
+        {
+          "id": "fresh_general_knowledge_31",
+          "domain": "general_knowledge",
+          "split": "heldout",
+          "response": "Albert Camus",
+          "correct": true,
+          "prompt_tokens": 25
+        }
+      ],
+      "owned_server_stopped": true,
+      "summary": {
+        "programming": {
+          "calibration": {
+            "correct": 8,
+            "n": 16
+          },
+          "heldout": {
+            "correct": 10,
+            "n": 32
+          }
+        },
+        "arithmetic": {
+          "calibration": {
+            "correct": 8,
+            "n": 16
+          },
+          "heldout": {
+            "correct": 18,
+            "n": 32
+          }
+        },
+        "general_knowledge": {
+          "calibration": {
+            "correct": 15,
+            "n": 16
+          },
+          "heldout": {
+            "correct": 32,
+            "n": 32
+          }
+        }
+      },
+      "quantization": {
+        "selected_tensors": [
+          {
+            "name": "blk.0.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09105513244867325
+          },
+          {
+            "name": "blk.0.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09098876267671585
+          },
+          {
+            "name": "blk.1.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09042327105998993
+          },
+          {
+            "name": "blk.1.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09036533534526825
+          },
+          {
+            "name": "blk.2.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08942799270153046
+          },
+          {
+            "name": "blk.2.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09002184867858887
+          },
+          {
+            "name": "blk.3.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08906883746385574
+          },
+          {
+            "name": "blk.3.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08979608863592148
+          },
+          {
+            "name": "blk.4.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09038164466619492
+          },
+          {
+            "name": "blk.4.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08928785473108292
+          },
+          {
+            "name": "blk.4.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09016357362270355
+          },
+          {
+            "name": "blk.5.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09002192318439484
+          },
+          {
+            "name": "blk.5.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08988954871892929
+          },
+          {
+            "name": "blk.5.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.0901157483458519
+          },
+          {
+            "name": "blk.6.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.0895748883485794
+          },
+          {
+            "name": "blk.6.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08996113389730453
+          },
+          {
+            "name": "blk.7.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09024295955896378
+          },
+          {
+            "name": "blk.7.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08978822827339172
+          },
+          {
+            "name": "blk.7.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09001173079013824
+          },
+          {
+            "name": "blk.8.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.0900818333029747
+          },
+          {
+            "name": "blk.8.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08955717086791992
+          },
+          {
+            "name": "blk.8.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.0900484025478363
+          },
+          {
+            "name": "blk.10.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08950225263834
+          },
+          {
+            "name": "blk.10.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08984390646219254
+          },
+          {
+            "name": "blk.11.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09028081595897675
+          },
+          {
+            "name": "blk.11.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09011533856391907
+          },
+          {
+            "name": "blk.11.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09053973853588104
+          },
+          {
+            "name": "blk.12.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09065241366624832
+          },
+          {
+            "name": "blk.12.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09090787917375565
+          },
+          {
+            "name": "blk.12.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.0902995839715004
+          },
+          {
+            "name": "blk.13.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09122030436992645
+          },
+          {
+            "name": "blk.13.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09056716412305832
+          },
+          {
+            "name": "blk.14.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09015655517578125
+          },
+          {
+            "name": "blk.14.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09458106011152267
+          },
+          {
+            "name": "blk.14.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08990216255187988
+          },
+          {
+            "name": "blk.15.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09016915410757065
+          },
+          {
+            "name": "blk.15.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09012347459793091
+          },
+          {
+            "name": "blk.15.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09027045220136642
+          },
+          {
+            "name": "blk.16.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08957263827323914
+          },
+          {
+            "name": "blk.16.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08973688632249832
+          },
+          {
+            "name": "blk.17.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09026666730642319
+          },
+          {
+            "name": "blk.17.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09148766100406647
+          },
+          {
+            "name": "blk.17.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09020331501960754
+          },
+          {
+            "name": "blk.18.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.0893387421965599
+          },
+          {
+            "name": "blk.18.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08925921469926834
+          },
+          {
+            "name": "blk.18.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08905699849128723
+          },
+          {
+            "name": "blk.19.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08947191387414932
+          },
+          {
+            "name": "blk.19.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08961031585931778
+          },
+          {
+            "name": "blk.20.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08929997682571411
+          },
+          {
+            "name": "blk.9.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08990196138620377
+          },
+          {
+            "name": "blk.9.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08968781679868698
+          },
+          {
+            "name": "blk.9.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08998622000217438
+          },
+          {
+            "name": "blk.20.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08930379152297974
+          },
+          {
+            "name": "blk.20.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08955201506614685
+          },
+          {
+            "name": "blk.21.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08915767818689346
+          },
+          {
+            "name": "blk.21.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08929543197154999
+          },
+          {
+            "name": "blk.22.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08915302157402039
+          },
+          {
+            "name": "blk.22.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08963929116725922
+          },
+          {
+            "name": "blk.22.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.089481882750988
+          },
+          {
+            "name": "blk.23.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08899437636137009
+          },
+          {
+            "name": "blk.23.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08851826936006546
+          },
+          {
+            "name": "blk.23.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08925333619117737
+          },
+          {
+            "name": "blk.24.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.0891164243221283
+          },
+          {
+            "name": "blk.24.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08902057260274887
+          },
+          {
+            "name": "blk.25.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08895181119441986
+          },
+          {
+            "name": "blk.25.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08894515037536621
+          },
+          {
+            "name": "blk.25.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08887158334255219
+          },
+          {
+            "name": "blk.26.ffn_down.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08900665491819382
+          },
+          {
+            "name": "blk.26.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08879014849662781
+          },
+          {
+            "name": "blk.26.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08856863528490067
+          },
+          {
+            "name": "blk.27.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08918830007314682
+          },
+          {
+            "name": "blk.27.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08891454339027405
+          },
+          {
+            "name": "blk.28.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08947829902172089
+          },
+          {
+            "name": "blk.28.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08900324255228043
+          },
+          {
+            "name": "blk.29.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08982016891241074
+          },
+          {
+            "name": "blk.29.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08910544216632843
+          },
+          {
+            "name": "blk.30.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09021377563476562
+          },
+          {
+            "name": "blk.30.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.08948048204183578
+          },
+          {
+            "name": "blk.31.ffn_gate.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.0900002047419548
+          },
+          {
+            "name": "blk.31.ffn_up.weight",
+            "source_type": "Q4_K",
+            "target_type": "Q2_K",
+            "source_bytes": 33030144,
+            "target_bytes": 19267584,
+            "sample_relative_mse": 0.09018412977457047
+          }
+        ],
+        "unselected_tensors_bit_exact": 212,
+        "file_bytes": 3819734144,
+        "source_file_bytes": 4920738944,
+        "saving_pct": 22.3747858305405
+      },
+      "quality_gate": {
+        "accepted_by_config": false,
+        "violations": [
+          "programming/calibration: 1 protected regressions",
+          "programming/heldout: accuracy drop 0.375 > 0",
+          "programming/heldout: 15 protected regressions",
+          "arithmetic/calibration: accuracy drop 0.1875 > 0",
+          "arithmetic/calibration: 5 protected regressions",
+          "arithmetic/heldout: accuracy drop 0.125 > 0",
+          "arithmetic/heldout: 10 protected regressions"
+        ],
+        "metrics": {
+          "programming": {
+            "calibration": {
+              "n": 16,
+              "lost": 1,
+              "gained": 2,
+              "accuracy_drop": -0.0625
+            },
+            "heldout": {
+              "n": 32,
+              "lost": 15,
+              "gained": 3,
+              "accuracy_drop": 0.375
+            }
+          },
+          "arithmetic": {
+            "calibration": {
+              "n": 16,
+              "lost": 5,
+              "gained": 2,
+              "accuracy_drop": 0.1875
+            },
+            "heldout": {
+              "n": 32,
+              "lost": 10,
+              "gained": 6,
+              "accuracy_drop": 0.125
+            }
+          },
+          "general_knowledge": {
+            "calibration": {
+              "n": 16,
+              "lost": 1,
+              "gained": 2,
+              "accuracy_drop": -0.0625
+            },
+            "heldout": {
+              "n": 32,
+              "lost": 0,
+              "gained": 0,
+              "accuracy_drop": 0.0
+            }
+          }
+        },
+        "protected_regressions_total": 31,
+        "zero_protected_regressions": false,
+        "scope": "Only the supplied questions. Does not certify an entire knowledge domain."
+      }
+    }
+  },
+  "selection": "Fixed pre-existing controls; no selection or tuning using fresh heldout results."
+}

@@ -1,0 +1,149 @@
+{
+  "status": "completed",
+  "source": "blk.15.ffn_down.weight",
+  "source_bytes": 33030144,
+  "shared_tree_model": 5,
+  "scope": "CPU only, shared matrix-tree table, independent native-byte tiles. Every timing includes allocation and thread-pool startup; no disk or GPU transfers.",
+  "results": [
+    {
+      "chunk_blocks": 229376,
+      "weights_per_tile": 58720256,
+      "threads": 1,
+      "bytes": 30793012,
+      "saving_pct": 6.773001050192217,
+      "seconds": [
+        0.4954877000000124,
+        0.4893459000004441,
+        0.4875400000000809
+      ],
+      "median_seconds": 0.4893459000004441,
+      "bit_exact": true
+    },
+    {
+      "chunk_blocks": 1024,
+      "weights_per_tile": 262144,
+      "threads": 1,
+      "bytes": 31069125,
+      "saving_pct": 5.937058585030696,
+      "seconds": [
+        0.4908244999996896,
+        0.4917859999995926,
+        0.49991359999967244
+      ],
+      "median_seconds": 0.4917859999995926,
+      "bit_exact": true
+    },
+    {
+      "chunk_blocks": 1024,
+      "weights_per_tile": 262144,
+      "threads": 4,
+      "bytes": 31069125,
+      "saving_pct": 5.937058585030696,
+      "seconds": [
+        0.21337289999974018,
+        0.23765700000058132,
+        0.2147027999999409
+      ],
+      "median_seconds": 0.2147027999999409,
+      "bit_exact": true
+    },
+    {
+      "chunk_blocks": 1024,
+      "weights_per_tile": 262144,
+      "threads": 8,
+      "bytes": 31069125,
+      "saving_pct": 5.937058585030696,
+      "seconds": [
+        0.24471670000002632,
+        0.25788290000036795,
+        0.2713159999993877
+      ],
+      "median_seconds": 0.25788290000036795,
+      "bit_exact": true
+    },
+    {
+      "chunk_blocks": 4096,
+      "weights_per_tile": 1048576,
+      "threads": 1,
+      "bytes": 30874588,
+      "saving_pct": 6.526026650080608,
+      "seconds": [
+        0.4902615999999398,
+        0.4874914000001809,
+        0.4906560999997964
+      ],
+      "median_seconds": 0.4902615999999398,
+      "bit_exact": true
+    },
+    {
+      "chunk_blocks": 4096,
+      "weights_per_tile": 1048576,
+      "threads": 4,
+      "bytes": 30874588,
+      "saving_pct": 6.526026650080608,
+      "seconds": [
+        0.1920003999994151,
+        0.18706139999994775,
+        0.18656520000058663
+      ],
+      "median_seconds": 0.18706139999994775,
+      "bit_exact": true
+    },
+    {
+      "chunk_blocks": 4096,
+      "weights_per_tile": 1048576,
+      "threads": 8,
+      "bytes": 30874588,
+      "saving_pct": 6.526026650080608,
+      "seconds": [
+        0.20090080000045418,
+        0.20200889999978244,
+        0.2008403999998336
+      ],
+      "median_seconds": 0.20090080000045418,
+      "bit_exact": true
+    },
+    {
+      "chunk_blocks": 16384,
+      "weights_per_tile": 4194304,
+      "threads": 1,
+      "bytes": 30899102,
+      "saving_pct": 6.4518095955016115,
+      "seconds": [
+        0.5366198000001532,
+        0.5264117999995506,
+        0.5378958000001148
+      ],
+      "median_seconds": 0.5366198000001532,
+      "bit_exact": true
+    },
+    {
+      "chunk_blocks": 16384,
+      "weights_per_tile": 4194304,
+      "threads": 4,
+      "bytes": 30899102,
+      "saving_pct": 6.4518095955016115,
+      "seconds": [
+        0.21111870000004274,
+        0.2061775000001944,
+        0.20631870000033814
+      ],
+      "median_seconds": 0.20631870000033814,
+      "bit_exact": true
+    },
+    {
+      "chunk_blocks": 16384,
+      "weights_per_tile": 4194304,
+      "threads": 8,
+      "bytes": 30899102,
+      "saving_pct": 6.4518095955016115,
+      "seconds": [
+        0.19195230000059382,
+        0.18731509999997797,
+        0.1884624000003896
+      ],
+      "median_seconds": 0.1884624000003896,
+      "bit_exact": true
+    }
+  ]
+}

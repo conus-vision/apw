@@ -1,0 +1,4 @@
+interface:
+  display_name: "APW Studio"
+  short_description: "Configure local LLM compression and review paired checks"
+  default_prompt: "Use $apw-studio to prepare a compression plan for my workload and explain the tradeoffs."

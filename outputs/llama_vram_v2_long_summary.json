@@ -1,0 +1,146 @@
+{
+  "fast": [
+    {
+      "id": "original_problem",
+      "input_tokens": 232,
+      "exact_tokens": false,
+      "prefix_equal": 125,
+      "first_top_exact": true,
+      "tps": 110.98454212540642,
+      "local_bytes": 6561988608,
+      "ttft_s": 0.2096902
+    },
+    {
+      "id": "profile0_length1024",
+      "input_tokens": 1011,
+      "exact_tokens": true,
+      "prefix_equal": 128,
+      "first_top_exact": true,
+      "tps": 100.22527010513,
+      "local_bytes": 6568280064,
+      "ttft_s": 0.5463918
+    },
+    {
+      "id": "profile0_length2048",
+      "input_tokens": 2037,
+      "exact_tokens": true,
+      "prefix_equal": 128,
+      "first_top_exact": true,
+      "tps": 98.7004032416632,
+      "local_bytes": 6568280064,
+      "ttft_s": 1.1045441
+    },
+    {
+      "id": "profile0_length4096",
+      "input_tokens": 4089,
+      "exact_tokens": true,
+      "prefix_equal": 128,
+      "first_top_exact": true,
+      "tps": 80.89120966689445,
+      "local_bytes": 6568280064,
+      "ttft_s": 2.1932048
+    },
+    {
+      "id": "profile1_length1024",
+      "input_tokens": 1006,
+      "exact_tokens": false,
+      "prefix_equal": 64,
+      "first_top_exact": true,
+      "tps": 105.57590408720071,
+      "local_bytes": 6568280064,
+      "ttft_s": 0.5456906
+    },
+    {
+      "id": "profile1_length2048",
+      "input_tokens": 2041,
+      "exact_tokens": false,
+      "prefix_equal": 84,
+      "first_top_exact": true,
+      "tps": 96.05348742228745,
+      "local_bytes": 6568280064,
+      "ttft_s": 1.0628667
+    },
+    {
+      "id": "profile1_length4096",
+      "input_tokens": 4088,
+      "exact_tokens": true,
+      "prefix_equal": 128,
+      "first_top_exact": true,
+      "tps": 83.95133413873731,
+      "local_bytes": 6568280064,
+      "ttft_s": 2.2746123
+    }
+  ],
+  "exact": [
+    {
+      "id": "original_problem",
+      "input_tokens": 232,
+      "exact_tokens": true,
+      "prefix_equal": 128,
+      "first_top_exact": true,
+      "tps": 65.52245880301199,
+      "local_bytes": 6561988608,
+      "ttft_s": 0.1943113
+    },
+    {
+      "id": "profile0_length1024",
+      "input_tokens": 1011,
+      "exact_tokens": true,
+      "prefix_equal": 128,
+      "first_top_exact": true,
+      "tps": 62.12828208549086,
+      "local_bytes": 6568280064,
+      "ttft_s": 0.528675
+    },
+    {
+      "id": "profile0_length2048",
+      "input_tokens": 2037,
+      "exact_tokens": true,
+      "prefix_equal": 128,
+      "first_top_exact": true,
+      "tps": 60.014008309152096,
+      "local_bytes": 6568280064,
+      "ttft_s": 1.0584822
+    },
+    {
+      "id": "profile0_length4096",
+      "input_tokens": 4089,
+      "exact_tokens": true,
+      "prefix_equal": 128,
+      "first_top_exact": true,
+      "tps": 55.63437091435089,
+      "local_bytes": 6568280064,
+      "ttft_s": 2.128297
+    },
+    {
+      "id": "profile1_length1024",
+      "input_tokens": 1006,
+      "exact_tokens": true,
+      "prefix_equal": 128,
+      "first_top_exact": true,
+      "tps": 62.82525674258464,
+      "local_bytes": 6568280064,
+      "ttft_s": 0.5396161
+    },
+    {
+      "id": "profile1_length2048",
+      "input_tokens": 2041,
+      "exact_tokens": true,
+      "prefix_equal": 128,
+      "first_top_exact": true,
+      "tps": 59.69032190990606,
+      "local_bytes": 6568280064,
+      "ttft_s": 1.0416115
+    },
+    {
+      "id": "profile1_length4096",
+      "input_tokens": 4088,
+      "exact_tokens": true,
+      "prefix_equal": 128,
+      "first_top_exact": true,
+      "tps": 55.13457677287945,
+      "local_bytes": 6568280064,
+      "ttft_s": 2.1257314
+    }
+  ]
+}

@@ -1,0 +1,610 @@
+{
+  "rows": [
+    {
+      "type": "Q2_K",
+      "tensor": "blk.0.ffn_gate.weight",
+      "method": "raw_zstd3",
+      "implementation": "reference",
+      "native_bytes": 1376256,
+      "encoded_bytes": 1324950,
+      "decode_median_s": 0.0017505000014352845,
+      "decode_GB_s": 0.7862073686784169
+    },
+    {
+      "type": "Q2_K",
+      "tensor": "blk.0.ffn_gate.weight",
+      "method": "planes_zstd9",
+      "implementation": "reference",
+      "native_bytes": 1376256,
+      "encoded_bytes": 1277735,
+      "decode_median_s": 0.0035217000004195143,
+      "decode_GB_s": 0.39079308283955383
+    },
+    {
+      "type": "Q2_K",
+      "tensor": "blk.0.ffn_gate.weight",
+      "method": "planes_zstd9",
+      "implementation": "tiled_native",
+      "native_bytes": 1376256,
+      "encoded_bytes": 1277735,
+      "decode_median_s": 0.002062800000203424,
+      "decode_GB_s": 0.6671785921389761
+    },
+    {
+      "type": "Q2_K",
+      "tensor": "blk.0.ffn_gate.weight",
+      "method": "context_rans",
+      "implementation": "reference",
+      "native_bytes": 1376256,
+      "encoded_bytes": 1230232,
+      "decode_median_s": 0.05584079999971436,
+      "decode_GB_s": 0.02464606524274437
+    },
+    {
+      "type": "Q2_K",
+      "tensor": "blk.0.ffn_gate.weight",
+      "method": "context_rans",
+      "implementation": "fused_native",
+      "native_bytes": 1376256,
+      "encoded_bytes": 1230232,
+      "decode_median_s": 0.026496699998460826,
+      "decode_GB_s": 0.05194065676404782
+    },
+    {
+      "type": "Q2_K",
+      "tensor": "blk.15.ffn_down.weight",
+      "method": "raw_zstd3",
+      "implementation": "reference",
+      "native_bytes": 1376256,
+      "encoded_bytes": 1325786,
+      "decode_median_s": 0.0018767000001389533,
+      "decode_GB_s": 0.7333383065477168
+    },
+    {
+      "type": "Q2_K",
+      "tensor": "blk.15.ffn_down.weight",
+      "method": "planes_zstd9",
+      "implementation": "reference",
+      "native_bytes": 1376256,
+      "encoded_bytes": 1279390,
+      "decode_median_s": 0.003824499999609543,
+      "decode_GB_s": 0.35985252977918863
+    },
+    {
+      "type": "Q2_K",
+      "tensor": "blk.15.ffn_down.weight",
+      "method": "planes_zstd9",
+      "implementation": "tiled_native",
+      "native_bytes": 1376256,
+      "encoded_bytes": 1279390,
+      "decode_median_s": 0.002075499998682062,
+      "decode_GB_s": 0.6630961218375907
+    },
+    {
+      "type": "Q2_K",
+      "tensor": "blk.15.ffn_down.weight",
+      "method": "context_rans",
+      "implementation": "reference",
+      "native_bytes": 1376256,
+      "encoded_bytes": 1231678,
+      "decode_median_s": 0.054785499998615705,
+      "decode_GB_s": 0.025120807513571555
+    },
+    {
+      "type": "Q2_K",
+      "tensor": "blk.15.ffn_down.weight",
+      "method": "context_rans",
+      "implementation": "fused_native",
+      "native_bytes": 1376256,
+      "encoded_bytes": 1231678,
+      "decode_median_s": 0.026128900000912836,
+      "decode_GB_s": 0.05267179253439369
+    },
+    {
+      "type": "Q2_K",
+      "tensor": "blk.31.ffn_gate.weight",
+      "method": "raw_zstd3",
+      "implementation": "reference",
+      "native_bytes": 1376256,
+      "encoded_bytes": 1326290,
+      "decode_median_s": 0.0016978000003291527,
+      "decode_GB_s": 0.810611379275053
+    },
+    {
+      "type": "Q2_K",
+      "tensor": "blk.31.ffn_gate.weight",
+      "method": "planes_zstd9",
+      "implementation": "reference",
+      "native_bytes": 1376256,
+      "encoded_bytes": 1279481,
+      "decode_median_s": 0.0034909999994852114,
+      "decode_GB_s": 0.39422973365882125
+    },
+    {
+      "type": "Q2_K",
+      "tensor": "blk.31.ffn_gate.weight",
+      "method": "planes_zstd9",
+      "implementation": "tiled_native",
+      "native_bytes": 1376256,
+      "encoded_bytes": 1279481,
+      "decode_median_s": 0.00203249999867694,
+      "decode_GB_s": 0.6771247236880081
+    },
+    {
+      "type": "Q2_K",
+      "tensor": "blk.31.ffn_gate.weight",
+      "method": "context_rans",
+      "implementation": "reference",
+      "native_bytes": 1376256,
+      "encoded_bytes": 1233414,
+      "decode_median_s": 0.05609540000114066,
+      "decode_GB_s": 0.02453420423015104
+    },
+    {
+      "type": "Q2_K",
+      "tensor": "blk.31.ffn_gate.weight",
+      "method": "context_rans",
+      "implementation": "fused_native",
+      "native_bytes": 1376256,
+      "encoded_bytes": 1233414,
+      "decode_median_s": 0.027089499999419786,
+      "decode_GB_s": 0.050804038466176094
+    },
+    {
+      "type": "Q3_K",
+      "tensor": "blk.0.ffn_gate.weight",
+      "method": "raw_zstd3",
+      "implementation": "reference",
+      "native_bytes": 1802240,
+      "encoded_bytes": 1802269,
+      "decode_median_s": 0.0010380000003351597,
+      "decode_GB_s": 1.7362620418285886
+    },
+    {
+      "type": "Q3_K",
+      "tensor": "blk.0.ffn_gate.weight",
+      "method": "planes_zstd9",
+      "implementation": "reference",
+      "native_bytes": 1802240,
+      "encoded_bytes": 1788243,
+      "decode_median_s": 0.0035540999997465406,
+      "decode_GB_s": 0.5070875890179022
+    },
+    {
+      "type": "Q3_K",
+      "tensor": "blk.0.ffn_gate.weight",
+      "method": "planes_zstd9",
+      "implementation": "tiled_native",
+      "native_bytes": 1802240,
+      "encoded_bytes": 1788243,
+      "decode_median_s": 0.001704500000414555,
+      "decode_GB_s": 1.0573423288716184
+    },
+    {
+      "type": "Q3_K",
+      "tensor": "blk.0.ffn_gate.weight",
+      "method": "context_rans",
+      "implementation": "reference",
+      "native_bytes": 1802240,
+      "encoded_bytes": 1713567,
+      "decode_median_s": 0.06801899999845773,
+      "decode_GB_s": 0.026496126083018923
+    },
+    {
+      "type": "Q3_K",
+      "tensor": "blk.0.ffn_gate.weight",
+      "method": "context_rans",
+      "implementation": "fused_native",
+      "native_bytes": 1802240,
+      "encoded_bytes": 1713567,
+      "decode_median_s": 0.02141469999878609,
+      "decode_GB_s": 0.08415901227204498
+    },
+    {
+      "type": "Q3_K",
+      "tensor": "blk.15.ffn_down.weight",
+      "method": "raw_zstd3",
+      "implementation": "reference",
+      "native_bytes": 1802240,
+      "encoded_bytes": 1802269,
+      "decode_median_s": 0.0010366999995312653,
+      "decode_GB_s": 1.7384392792658114
+    },
+    {
+      "type": "Q3_K",
+      "tensor": "blk.15.ffn_down.weight",
+      "method": "planes_zstd9",
+      "implementation": "reference",
+      "native_bytes": 1802240,
+      "encoded_bytes": 1787682,
+      "decode_median_s": 0.0035892999985662755,
+      "decode_GB_s": 0.5021146186498465
+    },
+    {
+      "type": "Q3_K",
+      "tensor": "blk.15.ffn_down.weight",
+      "method": "planes_zstd9",
+      "implementation": "tiled_native",
+      "native_bytes": 1802240,
+      "encoded_bytes": 1787682,
+      "decode_median_s": 0.0017306999998254469,
+      "decode_GB_s": 1.0413358757622746
+    },
+    {
+      "type": "Q3_K",
+      "tensor": "blk.15.ffn_down.weight",
+      "method": "context_rans",
+      "implementation": "reference",
+      "native_bytes": 1802240,
+      "encoded_bytes": 1712672,
+      "decode_median_s": 0.06711300000097253,
+      "decode_GB_s": 0.026853813716774453
+    },
+    {
+      "type": "Q3_K",
+      "tensor": "blk.15.ffn_down.weight",
+      "method": "context_rans",
+      "implementation": "fused_native",
+      "native_bytes": 1802240,
+      "encoded_bytes": 1712672,
+      "decode_median_s": 0.02127420000033453,
+      "decode_GB_s": 0.08471481888727474
+    },
+    {
+      "type": "Q3_K",
+      "tensor": "blk.31.ffn_gate.weight",
+      "method": "raw_zstd3",
+      "implementation": "reference",
+      "native_bytes": 1802240,
+      "encoded_bytes": 1802269,
+      "decode_median_s": 0.0010452000005898299,
+      "decode_GB_s": 1.7243015681046263
+    },
+    {
+      "type": "Q3_K",
+      "tensor": "blk.31.ffn_gate.weight",
+      "method": "planes_zstd9",
+      "implementation": "reference",
+      "native_bytes": 1802240,
+      "encoded_bytes": 1789381,
+      "decode_median_s": 0.003605500000048778,
+      "decode_GB_s": 0.4998585494315956
+    },
+    {
+      "type": "Q3_K",
+      "tensor": "blk.31.ffn_gate.weight",
+      "method": "planes_zstd9",
+      "implementation": "tiled_native",
+      "native_bytes": 1802240,
+      "encoded_bytes": 1789381,
+      "decode_median_s": 0.0017059000001609093,
+      "decode_GB_s": 1.056474588094263
+    },
+    {
+      "type": "Q3_K",
+      "tensor": "blk.31.ffn_gate.weight",
+      "method": "context_rans",
+      "implementation": "reference",
+      "native_bytes": 1802240,
+      "encoded_bytes": 1715875,
+      "decode_median_s": 0.06834230000094976,
+      "decode_GB_s": 0.02637078354072008
+    },
+    {
+      "type": "Q3_K",
+      "tensor": "blk.31.ffn_gate.weight",
+      "method": "context_rans",
+      "implementation": "fused_native",
+      "native_bytes": 1802240,
+      "encoded_bytes": 1715875,
+      "decode_median_s": 0.021195999999690684,
+      "decode_GB_s": 0.08502736365476035
+    },
+    {
+      "type": "Q4_K",
+      "tensor": "blk.0.ffn_gate.weight",
+      "method": "raw_zstd3",
+      "implementation": "reference",
+      "native_bytes": 2359296,
+      "encoded_bytes": 2303594,
+      "decode_median_s": 0.0032095999995362945,
+      "decode_GB_s": 0.7350747757791807
+    },
+    {
+      "type": "Q4_K",
+      "tensor": "blk.0.ffn_gate.weight",
+      "method": "planes_zstd9",
+      "implementation": "reference",
+      "native_bytes": 2359296,
+      "encoded_bytes": 2255076,
+      "decode_median_s": 0.006068599999707658,
+      "decode_GB_s": 0.38877105100248066
+    },
+    {
+      "type": "Q4_K",
+      "tensor": "blk.0.ffn_gate.weight",
+      "method": "planes_zstd9",
+      "implementation": "tiled_native",
+      "native_bytes": 2359296,
+      "encoded_bytes": 2255076,
+      "decode_median_s": 0.003643000000010943,
+      "decode_GB_s": 0.647624485312356
+    },
+    {
+      "type": "Q4_K",
+      "tensor": "blk.0.ffn_gate.weight",
+      "method": "context_rans",
+      "implementation": "reference",
+      "native_bytes": 2359296,
+      "encoded_bytes": 2207356,
+      "decode_median_s": 0.07253880000098434,
+      "decode_GB_s": 0.032524607519947735
+    },
+    {
+      "type": "Q4_K",
+      "tensor": "blk.0.ffn_gate.weight",
+      "method": "context_rans",
+      "implementation": "fused_native",
+      "native_bytes": 2359296,
+      "encoded_bytes": 2207356,
+      "decode_median_s": 0.02771279999979015,
+      "decode_GB_s": 0.08513380098791408
+    },
+    {
+      "type": "Q4_K",
+      "tensor": "blk.15.ffn_down.weight",
+      "method": "raw_zstd3",
+      "implementation": "reference",
+      "native_bytes": 2359296,
+      "encoded_bytes": 2304394,
+      "decode_median_s": 0.0031263000000762986,
+      "decode_GB_s": 0.7546607810966384
+    },
+    {
+      "type": "Q4_K",
+      "tensor": "blk.15.ffn_down.weight",
+      "method": "planes_zstd9",
+      "implementation": "reference",
+      "native_bytes": 2359296,
+      "encoded_bytes": 2255598,
+      "decode_median_s": 0.006097800000134157,
+      "decode_GB_s": 0.3869093771439033
+    },
+    {
+      "type": "Q4_K",
+      "tensor": "blk.15.ffn_down.weight",
+      "method": "planes_zstd9",
+      "implementation": "tiled_native",
+      "native_bytes": 2359296,
+      "encoded_bytes": 2255598,
+      "decode_median_s": 0.003842999998596497,
+      "decode_GB_s": 0.61392037493147
+    },
+    {
+      "type": "Q4_K",
+      "tensor": "blk.15.ffn_down.weight",
+      "method": "context_rans",
+      "implementation": "reference",
+      "native_bytes": 2359296,
+      "encoded_bytes": 2207619,
+      "decode_median_s": 0.07387819999894418,
+      "decode_GB_s": 0.03193494156643932
+    },
+    {
+      "type": "Q4_K",
+      "tensor": "blk.15.ffn_down.weight",
+      "method": "context_rans",
+      "implementation": "fused_native",
+      "native_bytes": 2359296,
+      "encoded_bytes": 2207619,
+      "decode_median_s": 0.029211200000645476,
+      "decode_GB_s": 0.08076682915963285
+    },
+    {
+      "type": "Q4_K",
+      "tensor": "blk.31.ffn_gate.weight",
+      "method": "raw_zstd3",
+      "implementation": "reference",
+      "native_bytes": 2359296,
+      "encoded_bytes": 2306129,
+      "decode_median_s": 0.003214400001525064,
+      "decode_GB_s": 0.7339771026881028
+    },
+    {
+      "type": "Q4_K",
+      "tensor": "blk.31.ffn_gate.weight",
+      "method": "planes_zstd9",
+      "implementation": "reference",
+      "native_bytes": 2359296,
+      "encoded_bytes": 2260257,
+      "decode_median_s": 0.006222199999683653,
+      "decode_GB_s": 0.3791739256404408
+    },
+    {
+      "type": "Q4_K",
+      "tensor": "blk.31.ffn_gate.weight",
+      "method": "planes_zstd9",
+      "implementation": "tiled_native",
+      "native_bytes": 2359296,
+      "encoded_bytes": 2260257,
+      "decode_median_s": 0.0037254999988363124,
+      "decode_GB_s": 0.6332830494529441
+    },
+    {
+      "type": "Q4_K",
+      "tensor": "blk.31.ffn_gate.weight",
+      "method": "context_rans",
+      "implementation": "reference",
+      "native_bytes": 2359296,
+      "encoded_bytes": 2214249,
+      "decode_median_s": 0.07595450000007986,
+      "decode_GB_s": 0.03106196472885108
+    },
+    {
+      "type": "Q4_K",
+      "tensor": "blk.31.ffn_gate.weight",
+      "method": "context_rans",
+      "implementation": "fused_native",
+      "native_bytes": 2359296,
+      "encoded_bytes": 2214249,
+      "decode_median_s": 0.028130499998951564,
+      "decode_GB_s": 0.08386967882149027
+    },
+    {
+      "type": "Q6_K",
+      "tensor": "blk.0.ffn_down.weight",
+      "method": "raw_zstd3",
+      "implementation": "reference",
+      "native_bytes": 3440640,
+      "encoded_bytes": 3440669,
+      "decode_median_s": 0.002098800001476775,
+      "decode_GB_s": 1.6393367627115822
+    },
+    {
+      "type": "Q6_K",
+      "tensor": "blk.0.ffn_down.weight",
+      "method": "planes_zstd9",
+      "implementation": "reference",
+      "native_bytes": 3440640,
+      "encoded_bytes": 3343122,
+      "decode_median_s": 0.008055700000113575,
+      "decode_GB_s": 0.42710627257115974
+    },
+    {
+      "type": "Q6_K",
+      "tensor": "blk.0.ffn_down.weight",
+      "method": "planes_zstd9",
+      "implementation": "tiled_native",
+      "native_bytes": 3440640,
+      "encoded_bytes": 3343122,
+      "decode_median_s": 0.004676500000641681,
+      "decode_GB_s": 0.7357297122907935
+    },
+    {
+      "type": "Q6_K",
+      "tensor": "blk.0.ffn_down.weight",
+      "method": "context_rans",
+      "implementation": "reference",
+      "native_bytes": 3440640,
+      "encoded_bytes": 3343122,
+      "decode_median_s": 0.008219899998948677,
+      "decode_GB_s": 0.41857443526564275
+    },
+    {
+      "type": "Q6_K",
+      "tensor": "blk.0.ffn_down.weight",
+      "method": "context_rans",
+      "implementation": "fused_native",
+      "native_bytes": 3440640,
+      "encoded_bytes": 3343122,
+      "decode_median_s": 0.005076699999335688,
+      "decode_GB_s": 0.6777315973861416
+    },
+    {
+      "type": "Q6_K",
+      "tensor": "blk.16.ffn_down.weight",
+      "method": "raw_zstd3",
+      "implementation": "reference",
+      "native_bytes": 3440640,
+      "encoded_bytes": 3440669,
+      "decode_median_s": 0.0023134999992180383,
+      "decode_GB_s": 1.4872012107901165
+    },
+    {
+      "type": "Q6_K",
+      "tensor": "blk.16.ffn_down.weight",
+      "method": "planes_zstd9",
+      "implementation": "reference",
+      "native_bytes": 3440640,
+      "encoded_bytes": 3344053,
+      "decode_median_s": 0.00829379999959201,
+      "decode_GB_s": 0.41484482386472454
+    },
+    {
+      "type": "Q6_K",
+      "tensor": "blk.16.ffn_down.weight",
+      "method": "planes_zstd9",
+      "implementation": "tiled_native",
+      "native_bytes": 3440640,
+      "encoded_bytes": 3344053,
+      "decode_median_s": 0.005051699999967241,
+      "decode_GB_s": 0.6810855751573355
+    },
+    {
+      "type": "Q6_K",
+      "tensor": "blk.16.ffn_down.weight",
+      "method": "context_rans",
+      "implementation": "reference",
+      "native_bytes": 3440640,
+      "encoded_bytes": 3344053,
+      "decode_median_s": 0.008241300000008778,
+      "decode_GB_s": 0.4174875323063516
+    },
+    {
+      "type": "Q6_K",
+      "tensor": "blk.16.ffn_down.weight",
+      "method": "context_rans",
+      "implementation": "fused_native",
+      "native_bytes": 3440640,
+      "encoded_bytes": 3344053,
+      "decode_median_s": 0.004680400001234375,
+      "decode_GB_s": 0.7351166565021345
+    },
+    {
+      "type": "Q6_K",
+      "tensor": "blk.31.ffn_down.weight",
+      "method": "raw_zstd3",
+      "implementation": "reference",
+      "native_bytes": 3440640,
+      "encoded_bytes": 3440669,
+      "decode_median_s": 0.0021053000000392785,
+      "decode_GB_s": 1.6342754001500064
+    },
+    {
+      "type": "Q6_K",
+      "tensor": "blk.31.ffn_down.weight",
+      "method": "planes_zstd9",
+      "implementation": "reference",
+      "native_bytes": 3440640,
+      "encoded_bytes": 3331699,
+      "decode_median_s": 0.007978499999808264,
+      "decode_GB_s": 0.4312389547010947
+    },
+    {
+      "type": "Q6_K",
+      "tensor": "blk.31.ffn_down.weight",
+      "method": "planes_zstd9",
+      "implementation": "tiled_native",
+      "native_bytes": 3440640,
+      "encoded_bytes": 3331699,
+      "decode_median_s": 0.004557800000839052,
+      "decode_GB_s": 0.7548905172158953
+    },
+    {
+      "type": "Q6_K",
+      "tensor": "blk.31.ffn_down.weight",
+      "method": "context_rans",
+      "implementation": "reference",
+      "native_bytes": 3440640,
+      "encoded_bytes": 3331699,
+      "decode_median_s": 0.008297399999719346,
+      "decode_GB_s": 0.4146648347815433
+    },
+    {
+      "type": "Q6_K",
+      "tensor": "blk.31.ffn_down.weight",
+      "method": "context_rans",
+      "implementation": "fused_native",
+      "native_bytes": 3440640,
+      "encoded_bytes": 3331699,
+      "decode_median_s": 0.004730800001198077,
+      "decode_GB_s": 0.727285025604265
+    }
+  ],
+  "scope": "CPU only; sequential, five repetitions after two warmups; includes CRC, output allocation and inverse transforms, excludes disk I/O. Optimized decoders consume exactly the old encoded byte streams. Lookup tables are cached decoder workspace, not extra encoded data.",
+  "lookup_workspace_bytes": {
+    "Q2_K": 262144,
+    "Q3_K": 65536,
+    "Q4_K": 1048576
+  }
+}

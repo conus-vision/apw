@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:01.658
+What would you give up to
+
+00:00:01.658 --> 00:00:03.358
+fit a language model on your GPU?
+
+00:00:04.108 --> 00:00:06.807
+APW Studio lets you pick the tasks
+
+00:00:06.807 --> 00:00:09.506
+that matter, then measure what compression changes.
+
+00:00:10.256 --> 00:00:13.750
+Choose a local model. For this run, we
+
+00:00:13.750 --> 00:00:17.681
+used Qwen 3.5 4B and selected SQL and statistics.
+
+00:00:18.431 --> 00:00:21.844
+Set a size target. The engine measures how the model
+
+00:00:21.844 --> 00:00:25.599
+responds to examples, then chooses which weights can use fewer bits.
+
+00:00:26.349 --> 00:00:30.298
+Our 5% target saved 132 MB of GPU
+
+00:00:30.298 --> 00:00:33.753
+memory. Both models passed eight short checks.
+
+00:00:34.503 --> 00:00:38.172
+That’s a starting point. In a separate Llama test, the
+
+00:00:38.172 --> 00:00:41.842
+smaller model lost two Python answers and four arithmetic answers.
+
+00:00:42.592 --> 00:00:45.735
+With a zero-loss limit, Studio rejected that build.
+
+00:00:45.735 --> 00:00:49.270
+Check the individual answers, then try your own workload.
+
+00:00:50.020 --> 00:00:54.135
+This is the first alpha. Experiments are ongoing. Join Volodymyr
+
+00:00:54.135 --> 00:00:58.661
+Moskvin at Conus Vision to test a model or share feedback.

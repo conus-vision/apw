@@ -1,0 +1,26 @@
+{
+  "samples": 327680,
+  "domains": [
+    "programming",
+    "arithmetic",
+    "general_knowledge"
+  ],
+  "spearman_Q2_error": [
+    [
+      1.0,
+      0.9032161201528204,
+      0.8932275055702346
+    ],
+    [
+      0.9032161201528203,
+      1.0,
+      0.9108449028562299
+    ],
+    [
+      0.8932275055702347,
+      0.9108449028562299,
+      1.0
+    ]
+  ],
+  "scope": "Rank correlation of activation-based local Q2 error proxies on sampled groups; not a measurement of knowledge exclusivity."
+}

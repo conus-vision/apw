@@ -1,0 +1,128 @@
+{
+  "status": "passed",
+  "runs": [
+    {
+      "profile": "programming",
+      "text": "def add",
+      "generated_tokens": 2,
+      "first_token_s": 5.5249440999978106,
+      "generation_after_first_s": 0.302648600001703,
+      "memory": {
+        "cuda": {
+          "free": 18673041408,
+          "total": 24146083840,
+          "used": 5473042432
+        },
+        "owned_live": 3857477408,
+        "owned_peak": 3857477408,
+        "uploaded": 3674278636,
+        "downloaded": 8,
+        "dxgi_status": 0,
+        "dxgi": {
+          "local_used": 4227858432,
+          "local_budget": 22900899840,
+          "local_reservable": 11584667648,
+          "nonlocal_used": 79691776,
+          "nonlocal_budget": 32293369856,
+          "nonlocal_reservable": 16280902656
+        },
+        "allocation_categories": {
+          "compressed_or_native_weights": 3569364732,
+          "page_descriptors": 14056144,
+          "selectors_ranks_specs": 13799376,
+          "ANS_tables": 9895936,
+          "norm_parameters": 1064960,
+          "rope_parameters": 256,
+          "precision_patch_native": 18874368,
+          "patch_descriptors": 128,
+          "math_specs": 36816,
+          "both_adapters_fp16": 47185920,
+          "native_scratch": 24084480,
+          "planar_scratch": 24084480,
+          "activation_buffers": 783392,
+          "activation_half": 28688,
+          "argmax": 4,
+          "KV_FP32": 134217728
+        },
+        "mode": "mixed_ans_4k",
+        "profile": "programming",
+        "context": 512,
+        "fused": true,
+        "cache_kind": "none",
+        "cache_allocated": 0,
+        "cache_used": 0,
+        "cache_allocator": "single_slab",
+        "counters": {
+          "weight_requests": 14206,
+          "native_hits": 0,
+          "fp16_hits": 0,
+          "entropy_decodes": 14206,
+          "dequantizations": 0
+        },
+        "weight_upload_bytes_since_ready": 0
+      }
+    },
+    {
+      "profile": "arithmetic",
+      "text": "60",
+      "generated_tokens": 1,
+      "first_token_s": 6.217872400000488,
+      "generation_after_first_s": 0.3038363000014215,
+      "memory": {
+        "cuda": {
+          "free": 18673041408,
+          "total": 24146083840,
+          "used": 5473042432
+        },
+        "owned_live": 3857477408,
+        "owned_peak": 3857477408,
+        "uploaded": 3674278636,
+        "downloaded": 16,
+        "dxgi_status": 0,
+        "dxgi": {
+          "local_used": 4227858432,
+          "local_budget": 22900899840,
+          "local_reservable": 11584667648,
+          "nonlocal_used": 79691776,
+          "nonlocal_budget": 32293369856,
+          "nonlocal_reservable": 16280902656
+        },
+        "allocation_categories": {
+          "compressed_or_native_weights": 3569364732,
+          "page_descriptors": 14056144,
+          "selectors_ranks_specs": 13799376,
+          "ANS_tables": 9895936,
+          "norm_parameters": 1064960,
+          "rope_parameters": 256,
+          "precision_patch_native": 18874368,
+          "patch_descriptors": 128,
+          "math_specs": 36816,
+          "both_adapters_fp16": 47185920,
+          "native_scratch": 24084480,
+          "planar_scratch": 24084480,
+          "activation_buffers": 783392,
+          "activation_half": 28688,
+          "argmax": 4,
+          "KV_FP32": 134217728
+        },
+        "mode": "mixed_ans_4k",
+        "profile": "arithmetic",
+        "context": 512,
+        "fused": true,
+        "cache_kind": "none",
+        "cache_allocated": 0,
+        "cache_used": 0,
+        "cache_allocator": "single_slab",
+        "counters": {
+          "weight_requests": 30524,
+          "native_hits": 0,
+          "fp16_hits": 0,
+          "entropy_decodes": 30524,
+          "dequantizations": 0
+        },
+        "weight_upload_bytes_since_ready": 0
+      }
+    }
+  ],
+  "scope": "Two-token CLI smoke, not a quality test"
+}

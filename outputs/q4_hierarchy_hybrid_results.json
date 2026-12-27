@@ -1,0 +1,39 @@
+{
+  "status": "completed",
+  "source": "blk.15.ffn_down.weight",
+  "source_bytes": 33030144,
+  "same_granularity_global_baseline": {
+    "bytes": 30792463,
+    "source_bytes": 33030144,
+    "saving_pct": 6.774663168286521,
+    "offered_modes": [
+      "rans_zero_scale"
+    ],
+    "chosen_chunks": {
+      "rans_zero_scale": 1
+    },
+    "header_tables_offsets_bytes": 8229,
+    "bit_exact": true,
+    "encode_seconds": 0.7978792000003523,
+    "cpu_decode_seconds": 0.513207599999987,
+    "chunk_blocks": 229376
+  },
+  "hybrid": {
+    "bytes": 30874095,
+    "before_pruning_model_cost": 30939630,
+    "saving_pct": 6.527519226074219,
+    "chosen_chunks": {
+      "0": 56
+    },
+    "method_ids": {
+      "0": "previous_rans_zero_scale",
+      "1": "recursive_grammar",
+      "2": "vector_template",
+      "3": "latent_profiles",
+      "255": "raw"
+    },
+    "shared_model_bytes": 8192,
+    "bit_exact": true,
+    "seconds": 15.805425900000046
+  }
+}

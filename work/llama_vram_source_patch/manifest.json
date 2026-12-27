@@ -1,0 +1,31 @@
+{
+  "source_commit": "27c54b4bbcefadedcec6397477cc2e866c1db716",
+  "archive_sha256": "fcd2d104db6137234793cd4894aed9004a2eb73dfa0c7c9876b8179c68addea9",
+  "files": [
+    {
+      "path": "ggml/src/ggml-cuda/vram.cuh",
+      "sha256": "a94765be36b22ba34a9b608f30af36256e6039f80dce9c283877abe60a1fcab7",
+      "base_sha256": null
+    },
+    {
+      "path": "ggml/src/ggml-cuda/vram.cu",
+      "sha256": "3c7fd51e212d2cce5692bf5dd554255e16fd7138e56b9167dbf5dda764087a64",
+      "base_sha256": null
+    },
+    {
+      "path": "ggml/src/ggml-cuda/ggml-cuda.cu",
+      "sha256": "05f90f7e22f921df15a17f6aa673bdeedb3385f688e61f8fc36cc3664341eb67",
+      "base_sha256": "54b4b25cbe47420f6a9ce60bc04b029c8b2cf76c294c7d0dcf782710d51dd6c9"
+    },
+    {
+      "path": "ggml/src/ggml-backend.cpp",
+      "sha256": "e110b1864dcc1e5a67a1ef7c9cc7b237c2e7fc5e5c576c0f0551bf85c8c7ffec",
+      "base_sha256": "acb2c6b8f7cd8bb4546c4752e16a1e7c8e363e40340a25eaf186ee30d383d535"
+    },
+    {
+      "path": "tests/test-backend-ops.cpp",
+      "sha256": "7b88da10fe491178ec2e91ef2d9bc83d3e6f757cd97fb16decd0ef5d4d376a5f",
+      "base_sha256": "cf3ba1de1607347364c180c329624002def63d044adf73cf383c0ade2708f569"
+    }
+  ]
+}

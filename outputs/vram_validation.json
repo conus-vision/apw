@@ -1,0 +1,170 @@
+{
+  "status": "passed",
+  "loaded": {
+    "cuda": {
+      "free": 18683527168,
+      "total": 24146083840,
+      "used": 5462556672
+    },
+    "owned_live": 3849445195,
+    "owned_peak": 3849445195,
+    "uploaded": 3607526167,
+    "downloaded": 0,
+    "dxgi_status": 0,
+    "dxgi": {
+      "local_used": 4217372672,
+      "local_budget": 22900899840,
+      "local_reservable": 11584667648,
+      "nonlocal_used": 79691776,
+      "nonlocal_budget": 32293369856,
+      "nonlocal_reservable": 16280902656
+    },
+    "allocation_categories": {
+      "compressed_or_native_weights": 3512243735,
+      "page_descriptors": 4424672,
+      "selectors_ranks_specs": 13799376,
+      "ANS_tables": 9895936,
+      "norm_parameters": 1064960,
+      "rope_parameters": 256,
+      "precision_patch_native": 18874368,
+      "patch_descriptors": 128,
+      "math_specs": 36816,
+      "both_adapters_fp16": 47185920,
+      "native_scratch": 24084480,
+      "planar_scratch": 24084480,
+      "FP16_tile_scratch": 58720256,
+      "activation_buffers": 783392,
+      "activation_half": 28688,
+      "argmax": 4,
+      "KV_FP32": 134217728
+    },
+    "mode": "mixed_ans",
+    "profile": "programming",
+    "context": 512,
+    "fused": false,
+    "cache_kind": "none",
+    "cache_allocated": 0,
+    "counters": {
+      "weight_requests": 0,
+      "native_hits": 0,
+      "fp16_hits": 0,
+      "entropy_decodes": 0,
+      "dequantizations": 0
+    },
+    "weight_upload_bytes_since_ready": 0
+  },
+  "native_byte_roundtrip": {
+    "tiles": 767,
+    "bytes": 3342819586,
+    "exact": true
+  },
+  "patch_tiles_exact": [
+    88,
+    89,
+    352,
+    374,
+    375,
+    454
+  ],
+  "reference_first_token": [
+    {
+      "profile": "base",
+      "id": "recovery_dev_programming_384",
+      "ours": [
+        63,
+        58,
+        14196,
+        78744,
+        7764
+      ],
+      "native": 63,
+      "top1": true,
+      "top5": true,
+      "elapsed_s": 15.338314399999945
+    },
+    {
+      "profile": "teacher_base",
+      "id": "recovery_train_programming_175",
+      "ours": [
+        63,
+        19,
+        1691,
+        6,
+        4155
+      ],
+      "native": 63,
+      "top1": true,
+      "top5": true,
+      "elapsed_s": 18.02603999999701
+    },
+    {
+      "profile": "teacher_base",
+      "id": "recovery_train_arithmetic_203",
+      "ours": [
+        24,
+        1544,
+        972,
+        868,
+        18
+      ],
+      "native": 24,
+      "top1": true,
+      "top5": true,
+      "elapsed_s": 13.596096400000533
+    }
+  ],
+  "elapsed_s": 67.38846900000135,
+  "after": {
+    "cuda": {
+      "free": 18681430016,
+      "total": 24146083840,
+      "used": 5464653824
+    },
+    "owned_live": 3849445195,
+    "owned_peak": 3849445195,
+    "uploaded": 3607526167,
+    "downloaded": 3696680194,
+    "dxgi_status": 0,
+    "dxgi": {
+      "local_used": 4219469824,
+      "local_budget": 22900899840,
+      "local_reservable": 11584667648,
+      "nonlocal_used": 79691776,
+      "nonlocal_budget": 32293369856,
+      "nonlocal_reservable": 16280902656
+    },
+    "allocation_categories": {
+      "compressed_or_native_weights": 3512243735,
+      "page_descriptors": 4424672,
+      "selectors_ranks_specs": 13799376,
+      "ANS_tables": 9895936,
+      "norm_parameters": 1064960,
+      "rope_parameters": 256,
+      "precision_patch_native": 18874368,
+      "patch_descriptors": 128,
+      "math_specs": 36816,
+      "both_adapters_fp16": 47185920,
+      "native_scratch": 24084480,
+      "planar_scratch": 24084480,
+      "FP16_tile_scratch": 58720256,
+      "activation_buffers": 783392,
+      "activation_half": 28688,
+      "argmax": 4,
+      "KV_FP32": 134217728
+    },
+    "mode": "mixed_ans",
+    "profile": "teacher_base",
+    "context": 512,
+    "fused": false,
+    "cache_kind": "none",
+    "cache_allocated": 0,
+    "counters": {
+      "weight_requests": 87491,
+      "native_hits": 0,
+      "fp16_hits": 0,
+      "entropy_decodes": 88258,
+      "dequantizations": 87491
+    },
+    "weight_upload_bytes_since_ready": 0
+  }
+}

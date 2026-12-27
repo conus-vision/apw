@@ -1,0 +1,19 @@
+profile,codec,bytes,saving_pct,calibration_protected_regressions,heldout_protected_regressions
+protected08,raw_zstd3,4695958921,4.5680135759707525,3,8
+protected08,planes_zstd9,4592309379,6.674395222702556,3,8
+protected08,context_rans,4523317013,8.076468504483215,3,8
+protected15,raw_zstd3,4347287405,11.653768784040574,4,not evaluated
+protected15,planes_zstd9,4266378905,13.298003540664972,4,not evaluated
+protected15,context_rans,4184056603,14.970969795060117,4,not evaluated
+protected22,raw_zstd3,3994141873,18.83044562097379,8,not evaluated
+protected22,planes_zstd9,3922895897,20.278317105537557,8,not evaluated
+protected22,context_rans,3841844116,21.925463640283695,8,not evaluated
+protected30,raw_zstd3,3568383883,27.482763796054776,7,18
+protected30,planes_zstd9,3499677078,28.879033864065107,7,18
+protected30,context_rans,3445883710,29.97223081298255,7,18
+domain_ratio30,raw_zstd3,3568162800,27.48725667817098,7,not evaluated
+domain_ratio30,planes_zstd9,3500098106,28.87047766946118,7,not evaluated
+domain_ratio30,context_rans,3446359813,29.962555375910625,7,not evaluated
+mse_control30,raw_zstd3,3583945829,27.166511579119444,12,not evaluated
+mse_control30,planes_zstd9,3504005956,28.791061751557933,12,not evaluated
+mse_control30,context_rans,3446092504,29.96798766978035,12,not evaluated

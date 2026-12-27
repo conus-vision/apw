@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "programming_0",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\na=[1,2]; b=a; b.append(3); print(len(a))",
+    "choices": [
+      "1",
+      "3",
+      "2",
+      "Error"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "programming_1",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint([0,1,2,3,4][1:4:2])",
+    "choices": [
+      "[0, 2]",
+      "[1, 2, 3]",
+      "[2, 4]",
+      "[1, 3]"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "programming_2",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint(-7 // 3)",
+    "choices": [
+      "-4",
+      "-3",
+      "2",
+      "-2"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "programming_3",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint(2 ** 3 ** 2)",
+    "choices": [
+      "64",
+      "512",
+      "256",
+      "36"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "programming_4",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(len({1, True, 1.0}))",
+    "choices": [
+      "3",
+      "Error",
+      "1",
+      "2"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "programming_5",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(bool([]), bool([0]))",
+    "choices": [
+      "False True",
+      "True True",
+      "True False",
+      "False False"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "programming_6",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(sum(i*i for i in range(4)))",
+    "choices": [
+      "30",
+      "9",
+      "6",
+      "14"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "programming_7",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nx=[[0]]*3; x[0][0]=7; print(x[2][0])",
+    "choices": [
+      "Error",
+      "0",
+      "3",
+      "7"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "programming_8",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint('abcde'[::-2])",
+    "choices": [
+      "ec",
+      "eca",
+      "ace",
+      "edcba"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "programming_9",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nd={'a':1}; print(d.get('b',9))",
+    "choices": [
+      "None",
+      "9",
+      "Error",
+      "1"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "programming_10",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint(len(list(zip([1,2,3],[4,5]))))",
+    "choices": [
+      "5",
+      "Error",
+      "2",
+      "3"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "programming_11",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint(5 & 3)",
+    "choices": [
+      "8",
+      "2",
+      "1",
+      "7"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "programming_12",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(1 << 3)",
+    "choices": [
+      "3",
+      "4",
+      "16",
+      "8"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "programming_13",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(sorted([3,1,2], reverse=True))",
+    "choices": [
+      "[3, 1, 2]",
+      "[3, 2, 1]",
+      "[1, 2, 3]",
+      "None"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "programming_14",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint([i for i in range(6) if i%2])",
+    "choices": [
+      "[1, 2, 3]",
+      "[1, 3, 5]",
+      "[0, 2, 4]",
+      "[3, 5]"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "programming_15",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(3 < 4 < 5)",
+    "choices": [
+      "True",
+      "Error",
+      "1 < 5",
+      "False"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "programming_16",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\na=[1,2]; print(a.append(3))",
+    "choices": [
+      "[1, 2, 3]",
+      "True",
+      "None",
+      "3"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "programming_17",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint('xy' * 3)",
+    "choices": [
+      "xxxyyy",
+      "Error",
+      "xyxyxy",
+      "xy3"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "programming_18",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nf=[lambda: i for i in range(3)]; print(f[0]())",
+    "choices": [
+      "0",
+      "Error",
+      "2",
+      "1"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "programming_19",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint(tuple(range(2,7,2)))",
+    "choices": [
+      "(2, 4)",
+      "(2, 3, 4, 5, 6)",
+      "(2, 4, 6, 8)",
+      "(2, 4, 6)"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "programming_20",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint({**{'x':1}, **{'x':2}}['x'])",
+    "choices": [
+      "Error",
+      "[1, 2]",
+      "1",
+      "2"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "programming_21",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\na=[1,2,3]; b=a[:]; b[0]=8; print(a[0])",
+    "choices": [
+      "8",
+      "Error",
+      "1",
+      "3"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "programming_22",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(10 % -3)",
+    "choices": [
+      "-1",
+      "2",
+      "1",
+      "-2"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "programming_23",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(not 0 and 5 or 9)",
+    "choices": [
+      "9",
+      "0",
+      "True",
+      "5"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "programming_24",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint(len('a\\nb'))",
+    "choices": [
+      "5",
+      "2",
+      "4",
+      "3"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "programming_25",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint([1,2,3].index(2))",
+    "choices": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "programming_26",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint(list(reversed([1,2])))",
+    "choices": [
+      "[2, 1]",
+      "[1, 2]",
+      "[2]",
+      "None"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "programming_27",
+    "domain": "programming",
+    "split": "calibration",
+    "question": "What does this Python 3 code print?\nprint(sum([True, False, True]))",
+    "choices": [
+      "2",
+      "3",
+      "True",
+      "1"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "programming_28",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint('banana'.count('an'))",
+    "choices": [
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "programming_29",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(list(dict.fromkeys([2,1,2,3])))",
+    "choices": [
+      "[2, 1, 3]",
+      "[3, 1, 2]",
+      "[1, 2, 3]",
+      "[2, 1, 2, 3]"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "programming_30",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(divmod(17,5))",
+    "choices": [
+      "(3, 2)",
+      "(3, 5)",
+      "3.4",
+      "(2, 3)"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "programming_31",
+    "domain": "programming",
+    "split": "heldout",
+    "question": "What does this Python 3 code print?\nprint(max(['a','bbb','cc'], key=len))",
+    "choices": [
+      "3",
+      "cc",
+      "bbb",
+      "a"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "general_knowledge_0",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Which planet is closest to the Sun?",
+    "choices": [
+      "Earth",
+      "Mars",
+      "Mercury",
+      "Venus"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "general_knowledge_1",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "What is the capital of Australia?",
+    "choices": [
+      "Perth",
+      "Canberra",
+      "Sydney",
+      "Melbourne"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "general_knowledge_2",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Who wrote Pride and Prejudice?",
+    "choices": [
+      "George Eliot",
+      "Charlotte Bronte",
+      "Jane Austen",
+      "Virginia Woolf"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "general_knowledge_3",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Which element has the chemical symbol Fe?",
+    "choices": [
+      "Fluorine",
+      "Francium",
+      "Iron",
+      "Fermium"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "general_knowledge_4",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "In which year did the first crewed Moon landing occur?",
+    "choices": [
+      "1957",
+      "1972",
+      "1969",
+      "1961"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "general_knowledge_5",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Which ocean is largest by surface area?",
+    "choices": [
+      "Indian",
+      "Pacific",
+      "Atlantic",
+      "Arctic"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "general_knowledge_6",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the capital of Canada?",
+    "choices": [
+      "Montreal",
+      "Vancouver",
+      "Toronto",
+      "Ottawa"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "general_knowledge_7",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Who painted Guernica?",
+    "choices": [
+      "Vincent van Gogh",
+      "Claude Monet",
+      "Salvador Dali",
+      "Pablo Picasso"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "general_knowledge_8",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Which organ produces insulin?",
+    "choices": [
+      "Liver",
+      "Kidney",
+      "Pancreas",
+      "Spleen"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "general_knowledge_9",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Which country contains the ancient city of Petra?",
+    "choices": [
+      "Jordan",
+      "Egypt",
+      "Turkey",
+      "Greece"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "general_knowledge_10",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Who formulated the laws of planetary motion?",
+    "choices": [
+      "Johannes Kepler",
+      "Isaac Newton",
+      "Nicolaus Copernicus",
+      "Galileo Galilei"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "general_knowledge_11",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "What is the currency of Japan?",
+    "choices": [
+      "Baht",
+      "Yen",
+      "Won",
+      "Yuan"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "general_knowledge_12",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Which language is primarily spoken in Brazil?",
+    "choices": [
+      "Portuguese",
+      "French",
+      "Spanish",
+      "Italian"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "general_knowledge_13",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the atomic number of carbon?",
+    "choices": [
+      "12",
+      "8",
+      "14",
+      "6"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "general_knowledge_14",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Which civilization built Machu Picchu?",
+    "choices": [
+      "Inca",
+      "Aztec",
+      "Olmec",
+      "Maya"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "general_knowledge_15",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Who wrote The Trial?",
+    "choices": [
+      "Thomas Mann",
+      "Franz Kafka",
+      "Hermann Hesse",
+      "Albert Camus"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "general_knowledge_16",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Which gas makes up most of Earth's atmosphere?",
+    "choices": [
+      "Argon",
+      "Nitrogen",
+      "Oxygen",
+      "Carbon dioxide"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "general_knowledge_17",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "What is the capital of Mongolia?",
+    "choices": [
+      "Tashkent",
+      "Ulaanbaatar",
+      "Bishkek",
+      "Astana"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "general_knowledge_18",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Which scientist discovered penicillin?",
+    "choices": [
+      "Alexander Fleming",
+      "Joseph Lister",
+      "Robert Koch",
+      "Louis Pasteur"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "general_knowledge_19",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Which river runs through Baghdad?",
+    "choices": [
+      "Euphrates",
+      "Nile",
+      "Tigris",
+      "Jordan"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "general_knowledge_20",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Who composed The Four Seasons?",
+    "choices": [
+      "Wolfgang Mozart",
+      "Antonio Vivaldi",
+      "Johann Sebastian Bach",
+      "Ludwig van Beethoven"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "general_knowledge_21",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the SI unit of electrical resistance?",
+    "choices": [
+      "Ampere",
+      "Volt",
+      "Ohm",
+      "Watt"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "general_knowledge_22",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "In which country is the Atacama Desert primarily located?",
+    "choices": [
+      "Chile",
+      "Bolivia",
+      "Argentina",
+      "Peru"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "general_knowledge_23",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Who wrote One Hundred Years of Solitude?",
+    "choices": [
+      "Mario Vargas Llosa",
+      "Jorge Luis Borges",
+      "Gabriel Garcia Marquez",
+      "Julio Cortazar"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "general_knowledge_24",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Which vitamin can human skin synthesize using sunlight?",
+    "choices": [
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin K",
+      "Vitamin B12"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "general_knowledge_25",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Which city hosted the first modern Olympic Games in 1896?",
+    "choices": [
+      "Rome",
+      "Paris",
+      "London",
+      "Athens"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "general_knowledge_26",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "What is the largest moon of Saturn?",
+    "choices": [
+      "Ganymede",
+      "Titan",
+      "Europa",
+      "Triton"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "general_knowledge_27",
+    "domain": "general_knowledge",
+    "split": "calibration",
+    "question": "Who developed the first widely used periodic table?",
+    "choices": [
+      "Niels Bohr",
+      "Ernest Rutherford",
+      "Dmitri Mendeleev",
+      "John Dalton"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "general_knowledge_28",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the capital of Kenya?",
+    "choices": [
+      "Nairobi",
+      "Lusaka",
+      "Kampala",
+      "Kigali"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "general_knowledge_29",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Which treaty formally ended World War I between Germany and the Allied Powers?",
+    "choices": [
+      "Treaty of Versailles",
+      "Treaty of Paris",
+      "Treaty of Vienna",
+      "Treaty of Utrecht"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "general_knowledge_30",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "Which metal is liquid near 20 degrees Celsius?",
+    "choices": [
+      "Lead",
+      "Aluminium",
+      "Copper",
+      "Mercury"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "general_knowledge_31",
+    "domain": "general_knowledge",
+    "split": "heldout",
+    "question": "What is the main structural carbohydrate in plant cell walls?",
+    "choices": [
+      "Cellulose",
+      "Glycogen",
+      "Starch",
+      "Chitin"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_0",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "What is 11 times 3?",
+    "choices": [
+      "33",
+      "34",
+      "30",
+      "38"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_1",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "A box has 14 red balls and 4 blue balls. After removing 4 red balls, how many balls remain?",
+    "choices": [
+      "10",
+      "20",
+      "15",
+      "14"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "arithmetic_2",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "Solve for x: 5x + 7 = 92.",
+    "choices": [
+      "12",
+      "17",
+      "18",
+      "24"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "arithmetic_3",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "What is the sum of the integers from 1 through 11?",
+    "choices": [
+      "66",
+      "67",
+      "60",
+      "74"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_4",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "What is 23 times 7?",
+    "choices": [
+      "170",
+      "162",
+      "154",
+      "161"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "arithmetic_5",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "A box has 26 red balls and 8 blue balls. After removing 4 red balls, how many balls remain?",
+    "choices": [
+      "22",
+      "40",
+      "30",
+      "31"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "arithmetic_6",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "Solve for x: 9x + 7 = 268.",
+    "choices": [
+      "20",
+      "30",
+      "29",
+      "40"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "arithmetic_7",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "What is the sum of the integers from 1 through 8?",
+    "choices": [
+      "36",
+      "41",
+      "37",
+      "33"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_8",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "What is 35 times 4?",
+    "choices": [
+      "140",
+      "136",
+      "141",
+      "146"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_9",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "A box has 38 red balls and 5 blue balls. After removing 4 red balls, how many balls remain?",
+    "choices": [
+      "39",
+      "34",
+      "40",
+      "46"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_10",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "Solve for x: 6x + 7 = 253.",
+    "choices": [
+      "41",
+      "42",
+      "49",
+      "35"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_11",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "What is the sum of the integers from 1 through 12?",
+    "choices": [
+      "87",
+      "71",
+      "79",
+      "78"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "arithmetic_12",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "What is 47 times 8?",
+    "choices": [
+      "376",
+      "386",
+      "377",
+      "368"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_13",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "A box has 50 red balls and 9 blue balls. After removing 4 red balls, how many balls remain?",
+    "choices": [
+      "55",
+      "46",
+      "66",
+      "56"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_14",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "Solve for x: 3x + 7 = 166.",
+    "choices": [
+      "50",
+      "58",
+      "54",
+      "53"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "arithmetic_15",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "What is the sum of the integers from 1 through 9?",
+    "choices": [
+      "45",
+      "46",
+      "51",
+      "41"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_16",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "What is 59 times 5?",
+    "choices": [
+      "290",
+      "302",
+      "295",
+      "296"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "arithmetic_17",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "A box has 62 red balls and 6 blue balls. After removing 4 red balls, how many balls remain?",
+    "choices": [
+      "65",
+      "58",
+      "64",
+      "72"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "arithmetic_18",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "Solve for x: 7x + 7 = 462.",
+    "choices": [
+      "65",
+      "58",
+      "74",
+      "66"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_19",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "What is the sum of the integers from 1 through 13?",
+    "choices": [
+      "83",
+      "91",
+      "101",
+      "92"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "arithmetic_20",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "What is 71 times 9?",
+    "choices": [
+      "639",
+      "640",
+      "650",
+      "630"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_21",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "A box has 74 red balls and 3 blue balls. After removing 4 red balls, how many balls remain?",
+    "choices": [
+      "74",
+      "78",
+      "70",
+      "73"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "arithmetic_22",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "Solve for x: 4x + 7 = 315.",
+    "choices": [
+      "78",
+      "77",
+      "83",
+      "73"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "arithmetic_23",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "What is the sum of the integers from 1 through 10?",
+    "choices": [
+      "56",
+      "55",
+      "50",
+      "62"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "arithmetic_24",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "What is 83 times 6?",
+    "choices": [
+      "498",
+      "492",
+      "499",
+      "506"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_25",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "A box has 86 red balls and 7 blue balls. After removing 4 red balls, how many balls remain?",
+    "choices": [
+      "89",
+      "82",
+      "90",
+      "98"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_26",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "Solve for x: 8x + 7 = 719.",
+    "choices": [
+      "99",
+      "81",
+      "90",
+      "89"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "arithmetic_27",
+    "domain": "arithmetic",
+    "split": "calibration",
+    "question": "What is the sum of the integers from 1 through 14?",
+    "choices": [
+      "105",
+      "106",
+      "116",
+      "96"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "arithmetic_28",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "What is 95 times 3?",
+    "choices": [
+      "286",
+      "285",
+      "282",
+      "290"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "arithmetic_29",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "A box has 98 red balls and 4 blue balls. After removing 4 red balls, how many balls remain?",
+    "choices": [
+      "94",
+      "104",
+      "99",
+      "98"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "arithmetic_30",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "Solve for x: 5x + 7 = 512.",
+    "choices": [
+      "108",
+      "101",
+      "96",
+      "102"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "arithmetic_31",
+    "domain": "arithmetic",
+    "split": "heldout",
+    "question": "What is the sum of the integers from 1 through 11?",
+    "choices": [
+      "74",
+      "60",
+      "67",
+      "66"
+    ],
+    "answer": "D"
+  }
+]

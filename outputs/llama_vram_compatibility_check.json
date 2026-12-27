@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "long_prefix_tokens": 12,
+  "long_top10_bit_exact": true,
+  "interpretation": "The stock F16 cuBLAS path uses COMPUTE_16F and F16 output; the fast tiled path uses F32 accumulation/output. Stock dispatch on a temporary full F16 matrix matches the saved expanded reference on this request. This is not a proof for arbitrary prompts."
+}

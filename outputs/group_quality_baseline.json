@@ -1,0 +1,1191 @@
+{
+  "tag": "group_single_bos_baseline",
+  "file_bytes": 4920738944,
+  "answers": [
+    {
+      "id": "programming_0",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "2",
+      "correct": false,
+      "prompt_tokens": 47
+    },
+    {
+      "id": "programming_1",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "[1, 3]",
+      "correct": true,
+      "prompt_tokens": 47
+    },
+    {
+      "id": "programming_2",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "-2",
+      "correct": false,
+      "prompt_tokens": 36
+    },
+    {
+      "id": "programming_3",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "8",
+      "correct": false,
+      "prompt_tokens": 39
+    },
+    {
+      "id": "programming_8",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "abcdeedcba",
+      "correct": false,
+      "prompt_tokens": 37
+    },
+    {
+      "id": "programming_9",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "9",
+      "correct": true,
+      "prompt_tokens": 43
+    },
+    {
+      "id": "programming_10",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "1",
+      "correct": false,
+      "prompt_tokens": 45
+    },
+    {
+      "id": "programming_11",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "7",
+      "correct": false,
+      "prompt_tokens": 36
+    },
+    {
+      "id": "programming_16",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "`None`",
+      "correct": true,
+      "prompt_tokens": 41
+    },
+    {
+      "id": "programming_17",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "'xyxyxy'",
+      "correct": true,
+      "prompt_tokens": 37
+    },
+    {
+      "id": "programming_18",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "```\n2\n```",
+      "correct": true,
+      "prompt_tokens": 47
+    },
+    {
+      "id": "programming_19",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "(2, 4, 6)",
+      "correct": true,
+      "prompt_tokens": 39
+    },
+    {
+      "id": "programming_24",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "```\n2\n```",
+      "correct": false,
+      "prompt_tokens": 36
+    },
+    {
+      "id": "programming_25",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "0",
+      "correct": false,
+      "prompt_tokens": 41
+    },
+    {
+      "id": "programming_26",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "[2, 1]",
+      "correct": true,
+      "prompt_tokens": 38
+    },
+    {
+      "id": "programming_27",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "1",
+      "correct": false,
+      "prompt_tokens": 38
+    },
+    {
+      "id": "general_knowledge_0",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Mercury",
+      "correct": true,
+      "prompt_tokens": 28
+    },
+    {
+      "id": "general_knowledge_1",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Canberra",
+      "correct": true,
+      "prompt_tokens": 27
+    },
+    {
+      "id": "general_knowledge_2",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Jane Austen",
+      "correct": true,
+      "prompt_tokens": 28
+    },
+    {
+      "id": "general_knowledge_3",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Iron",
+      "correct": true,
+      "prompt_tokens": 28
+    },
+    {
+      "id": "general_knowledge_8",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Pancreas",
+      "correct": true,
+      "prompt_tokens": 25
+    },
+    {
+      "id": "general_knowledge_9",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Jordan",
+      "correct": true,
+      "prompt_tokens": 29
+    },
+    {
+      "id": "general_knowledge_10",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Johannes Kepler",
+      "correct": true,
+      "prompt_tokens": 28
+    },
+    {
+      "id": "general_knowledge_11",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Japanese Yen (JPY)",
+      "correct": false,
+      "prompt_tokens": 27
+    },
+    {
+      "id": "general_knowledge_16",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Nitrogen (N2)",
+      "correct": true,
+      "prompt_tokens": 30
+    },
+    {
+      "id": "general_knowledge_17",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Ulaanbaatar",
+      "correct": true,
+      "prompt_tokens": 27
+    },
+    {
+      "id": "general_knowledge_18",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Alexander Fleming",
+      "correct": true,
+      "prompt_tokens": 27
+    },
+    {
+      "id": "general_knowledge_19",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Tigris River",
+      "correct": false,
+      "prompt_tokens": 26
+    },
+    {
+      "id": "general_knowledge_24",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Vitamin D",
+      "correct": true,
+      "prompt_tokens": 30
+    },
+    {
+      "id": "general_knowledge_25",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Athens",
+      "correct": true,
+      "prompt_tokens": 33
+    },
+    {
+      "id": "general_knowledge_26",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Titan",
+      "correct": true,
+      "prompt_tokens": 28
+    },
+    {
+      "id": "general_knowledge_27",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Dmitri Mendeleev",
+      "correct": true,
+      "prompt_tokens": 29
+    },
+    {
+      "id": "arithmetic_0",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "33",
+      "correct": true,
+      "prompt_tokens": 28
+    },
+    {
+      "id": "arithmetic_1",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "10",
+      "correct": false,
+      "prompt_tokens": 45
+    },
+    {
+      "id": "arithmetic_2",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "x = 17",
+      "correct": true,
+      "prompt_tokens": 35
+    },
+    {
+      "id": "arithmetic_3",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "66",
+      "correct": true,
+      "prompt_tokens": 34
+    },
+    {
+      "id": "arithmetic_8",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "140",
+      "correct": true,
+      "prompt_tokens": 28
+    },
+    {
+      "id": "arithmetic_9",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "34",
+      "correct": false,
+      "prompt_tokens": 45
+    },
+    {
+      "id": "arithmetic_10",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "x = 41.833",
+      "correct": false,
+      "prompt_tokens": 35
+    },
+    {
+      "id": "arithmetic_11",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "78",
+      "correct": true,
+      "prompt_tokens": 34
+    },
+    {
+      "id": "arithmetic_16",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "295",
+      "correct": true,
+      "prompt_tokens": 28
+    },
+    {
+      "id": "arithmetic_17",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "62 + 6 = 68\n68 - 4 = 64",
+      "correct": true,
+      "prompt_tokens": 45
+    },
+    {
+      "id": "arithmetic_18",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "x = 65",
+      "correct": true,
+      "prompt_tokens": 35
+    },
+    {
+      "id": "arithmetic_19",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "91",
+      "correct": true,
+      "prompt_tokens": 34
+    },
+    {
+      "id": "arithmetic_24",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "498",
+      "correct": true,
+      "prompt_tokens": 28
+    },
+    {
+      "id": "arithmetic_25",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "86 - 4 = 82\n82 + 7 = 89",
+      "correct": true,
+      "prompt_tokens": 45
+    },
+    {
+      "id": "arithmetic_26",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "x = 86",
+      "correct": false,
+      "prompt_tokens": 35
+    },
+    {
+      "id": "arithmetic_27",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "286",
+      "correct": false,
+      "prompt_tokens": 34
+    },
+    {
+      "id": "fresh_programming_0",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "[3, 4, 5]",
+      "correct": true,
+      "prompt_tokens": 40
+    },
+    {
+      "id": "fresh_programming_1",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "18",
+      "correct": false,
+      "prompt_tokens": 48
+    },
+    {
+      "id": "fresh_programming_2",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "1",
+      "correct": true,
+      "prompt_tokens": 47
+    },
+    {
+      "id": "fresh_programming_3",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "```\n3 2\n```",
+      "correct": true,
+      "prompt_tokens": 51
+    },
+    {
+      "id": "fresh_programming_4",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "3 1",
+      "correct": true,
+      "prompt_tokens": 42
+    },
+    {
+      "id": "fresh_programming_5",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "\"xbc\"",
+      "correct": false,
+      "prompt_tokens": 44
+    },
+    {
+      "id": "fresh_programming_6",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "3",
+      "correct": true,
+      "prompt_tokens": 43
+    },
+    {
+      "id": "fresh_programming_7",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "[5, 6, 7]",
+      "correct": false,
+      "prompt_tokens": 41
+    },
+    {
+      "id": "fresh_programming_8",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "[4, 5, 6]",
+      "correct": true,
+      "prompt_tokens": 40
+    },
+    {
+      "id": "fresh_programming_9",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "18",
+      "correct": false,
+      "prompt_tokens": 48
+    },
+    {
+      "id": "fresh_programming_10",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "4",
+      "correct": true,
+      "prompt_tokens": 47
+    },
+    {
+      "id": "fresh_programming_11",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "```\n3 2\n```",
+      "correct": true,
+      "prompt_tokens": 51
+    },
+    {
+      "id": "fresh_programming_12",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "3 2",
+      "correct": true,
+      "prompt_tokens": 42
+    },
+    {
+      "id": "fresh_programming_13",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "\"xbcx\"",
+      "correct": true,
+      "prompt_tokens": 44
+    },
+    {
+      "id": "fresh_programming_14",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "2",
+      "correct": false,
+      "prompt_tokens": 43
+    },
+    {
+      "id": "fresh_programming_15",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "[6, 7, 8]",
+      "correct": false,
+      "prompt_tokens": 41
+    },
+    {
+      "id": "fresh_programming_16",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "[5, 6, 7]",
+      "correct": true,
+      "prompt_tokens": 40
+    },
+    {
+      "id": "fresh_programming_17",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "27",
+      "correct": false,
+      "prompt_tokens": 48
+    },
+    {
+      "id": "fresh_programming_18",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "9",
+      "correct": true,
+      "prompt_tokens": 47
+    },
+    {
+      "id": "fresh_programming_19",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "```\n3 2\n```",
+      "correct": true,
+      "prompt_tokens": 51
+    },
+    {
+      "id": "fresh_programming_20",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "4 0",
+      "correct": true,
+      "prompt_tokens": 42
+    },
+    {
+      "id": "fresh_programming_21",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "\"xbcx\"",
+      "correct": true,
+      "prompt_tokens": 44
+    },
+    {
+      "id": "fresh_programming_22",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "3",
+      "correct": true,
+      "prompt_tokens": 43
+    },
+    {
+      "id": "fresh_programming_23",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "[7, 8, 9]",
+      "correct": false,
+      "prompt_tokens": 41
+    },
+    {
+      "id": "fresh_programming_24",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "[6, 7, 8]",
+      "correct": true,
+      "prompt_tokens": 40
+    },
+    {
+      "id": "fresh_programming_25",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "33",
+      "correct": false,
+      "prompt_tokens": 48
+    },
+    {
+      "id": "fresh_programming_26",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "16",
+      "correct": true,
+      "prompt_tokens": 47
+    },
+    {
+      "id": "fresh_programming_27",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "```\n3 2\n```",
+      "correct": true,
+      "prompt_tokens": 51
+    },
+    {
+      "id": "fresh_programming_28",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "4 1",
+      "correct": true,
+      "prompt_tokens": 42
+    },
+    {
+      "id": "fresh_programming_29",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "\"xbcx\"",
+      "correct": true,
+      "prompt_tokens": 44
+    },
+    {
+      "id": "fresh_programming_30",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "3",
+      "correct": true,
+      "prompt_tokens": 43
+    },
+    {
+      "id": "fresh_programming_31",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "[8, 9, 10]",
+      "correct": false,
+      "prompt_tokens": 41
+    },
+    {
+      "id": "fresh_arithmetic_0",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "12",
+      "correct": true,
+      "prompt_tokens": 29
+    },
+    {
+      "id": "fresh_arithmetic_1",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "60",
+      "correct": true,
+      "prompt_tokens": 41
+    },
+    {
+      "id": "fresh_arithmetic_2",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "$13",
+      "correct": false,
+      "prompt_tokens": 48
+    },
+    {
+      "id": "fresh_arithmetic_3",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "12",
+      "correct": true,
+      "prompt_tokens": 40
+    },
+    {
+      "id": "fresh_arithmetic_4",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "0.15 x 140 = 21",
+      "correct": true,
+      "prompt_tokens": 29
+    },
+    {
+      "id": "fresh_arithmetic_5",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "36 * 3 = 108",
+      "correct": true,
+      "prompt_tokens": 41
+    },
+    {
+      "id": "fresh_arithmetic_6",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "$19",
+      "correct": true,
+      "prompt_tokens": 48
+    },
+    {
+      "id": "fresh_arithmetic_7",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "20",
+      "correct": true,
+      "prompt_tokens": 40
+    },
+    {
+      "id": "fresh_arithmetic_8",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "32",
+      "correct": true,
+      "prompt_tokens": 29
+    },
+    {
+      "id": "fresh_arithmetic_9",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "168",
+      "correct": true,
+      "prompt_tokens": 41
+    },
+    {
+      "id": "fresh_arithmetic_10",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "$19",
+      "correct": true,
+      "prompt_tokens": 48
+    },
+    {
+      "id": "fresh_arithmetic_11",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "60",
+      "correct": false,
+      "prompt_tokens": 40
+    },
+    {
+      "id": "fresh_arithmetic_12",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "18",
+      "correct": true,
+      "prompt_tokens": 29
+    },
+    {
+      "id": "fresh_arithmetic_13",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "48 * 2 = 96",
+      "correct": true,
+      "prompt_tokens": 41
+    },
+    {
+      "id": "fresh_arithmetic_14",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "$29",
+      "correct": false,
+      "prompt_tokens": 48
+    },
+    {
+      "id": "fresh_arithmetic_15",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "42",
+      "correct": true,
+      "prompt_tokens": 40
+    },
+    {
+      "id": "fresh_arithmetic_16",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "3.00",
+      "correct": false,
+      "prompt_tokens": 29
+    },
+    {
+      "id": "fresh_arithmetic_17",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "54 * 3 = 162",
+      "correct": true,
+      "prompt_tokens": 41
+    },
+    {
+      "id": "fresh_arithmetic_18",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "$13",
+      "correct": false,
+      "prompt_tokens": 48
+    },
+    {
+      "id": "fresh_arithmetic_19",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "24",
+      "correct": true,
+      "prompt_tokens": 40
+    },
+    {
+      "id": "fresh_arithmetic_20",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "44",
+      "correct": true,
+      "prompt_tokens": 29
+    },
+    {
+      "id": "fresh_arithmetic_21",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "240",
+      "correct": true,
+      "prompt_tokens": 41
+    },
+    {
+      "id": "fresh_arithmetic_22",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "$7",
+      "correct": false,
+      "prompt_tokens": 48
+    },
+    {
+      "id": "fresh_arithmetic_23",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "36",
+      "correct": true,
+      "prompt_tokens": 40
+    },
+    {
+      "id": "fresh_arithmetic_24",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "24",
+      "correct": true,
+      "prompt_tokens": 29
+    },
+    {
+      "id": "fresh_arithmetic_25",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "66 * 2 = 132",
+      "correct": true,
+      "prompt_tokens": 41
+    },
+    {
+      "id": "fresh_arithmetic_26",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "$47",
+      "correct": false,
+      "prompt_tokens": 48
+    },
+    {
+      "id": "fresh_arithmetic_27",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "60",
+      "correct": false,
+      "prompt_tokens": 40
+    },
+    {
+      "id": "fresh_arithmetic_28",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "2.85",
+      "correct": false,
+      "prompt_tokens": 29
+    },
+    {
+      "id": "fresh_arithmetic_29",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "72 * 3 = 216",
+      "correct": true,
+      "prompt_tokens": 41
+    },
+    {
+      "id": "fresh_arithmetic_30",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "$49",
+      "correct": false,
+      "prompt_tokens": 48
+    },
+    {
+      "id": "fresh_arithmetic_31",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "66",
+      "correct": true,
+      "prompt_tokens": 40
+    },
+    {
+      "id": "fresh_general_knowledge_0",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Oslo",
+      "correct": true,
+      "prompt_tokens": 27
+    },
+    {
+      "id": "fresh_general_knowledge_1",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Hanoi",
+      "correct": true,
+      "prompt_tokens": 27
+    },
+    {
+      "id": "fresh_general_knowledge_2",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Tungsten",
+      "correct": true,
+      "prompt_tokens": 28
+    },
+    {
+      "id": "fresh_general_knowledge_3",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Mary Shelley",
+      "correct": true,
+      "prompt_tokens": 25
+    },
+    {
+      "id": "fresh_general_knowledge_4",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "1066",
+      "correct": true,
+      "prompt_tokens": 29
+    },
+    {
+      "id": "fresh_general_knowledge_5",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Lisbon",
+      "correct": true,
+      "prompt_tokens": 27
+    },
+    {
+      "id": "fresh_general_knowledge_6",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Jupiter",
+      "correct": true,
+      "prompt_tokens": 28
+    },
+    {
+      "id": "fresh_general_knowledge_7",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Au",
+      "correct": true,
+      "prompt_tokens": 28
+    },
+    {
+      "id": "fresh_general_knowledge_8",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Homer",
+      "correct": true,
+      "prompt_tokens": 25
+    },
+    {
+      "id": "fresh_general_knowledge_9",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Femur",
+      "correct": true,
+      "prompt_tokens": 30
+    },
+    {
+      "id": "fresh_general_knowledge_10",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Reykjavik",
+      "correct": true,
+      "prompt_tokens": 27
+    },
+    {
+      "id": "fresh_general_knowledge_11",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Hydrogen",
+      "correct": true,
+      "prompt_tokens": 28
+    },
+    {
+      "id": "fresh_general_knowledge_12",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Vincent van Gogh",
+      "correct": true,
+      "prompt_tokens": 27
+    },
+    {
+      "id": "fresh_general_knowledge_13",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Japan",
+      "correct": true,
+      "prompt_tokens": 30
+    },
+    {
+      "id": "fresh_general_knowledge_14",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Buenos Aires",
+      "correct": true,
+      "prompt_tokens": 27
+    },
+    {
+      "id": "fresh_general_knowledge_15",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Hertz (Hz)",
+      "correct": true,
+      "prompt_tokens": 28
+    },
+    {
+      "id": "fresh_general_knowledge_16",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Ernest Hemingway",
+      "correct": true,
+      "prompt_tokens": 29
+    },
+    {
+      "id": "fresh_general_knowledge_17",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "1989",
+      "correct": true,
+      "prompt_tokens": 29
+    },
+    {
+      "id": "fresh_general_knowledge_18",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Egypt",
+      "correct": true,
+      "prompt_tokens": 32
+    },
+    {
+      "id": "fresh_general_knowledge_19",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Bangkok",
+      "correct": true,
+      "prompt_tokens": 27
+    },
+    {
+      "id": "fresh_general_knowledge_20",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Ag",
+      "correct": true,
+      "prompt_tokens": 28
+    },
+    {
+      "id": "fresh_general_knowledge_21",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Jupiter",
+      "correct": true,
+      "prompt_tokens": 30
+    },
+    {
+      "id": "fresh_general_knowledge_22",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "J.R.R. Tolkien",
+      "correct": true,
+      "prompt_tokens": 26
+    },
+    {
+      "id": "fresh_general_knowledge_23",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Lima",
+      "correct": true,
+      "prompt_tokens": 27
+    },
+    {
+      "id": "fresh_general_knowledge_24",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "12",
+      "correct": true,
+      "prompt_tokens": 29
+    },
+    {
+      "id": "fresh_general_knowledge_25",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Na",
+      "correct": true,
+      "prompt_tokens": 28
+    },
+    {
+      "id": "fresh_general_knowledge_26",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Wellington",
+      "correct": true,
+      "prompt_tokens": 28
+    },
+    {
+      "id": "fresh_general_knowledge_27",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "William Shakespeare",
+      "correct": true,
+      "prompt_tokens": 25
+    },
+    {
+      "id": "fresh_general_knowledge_28",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Seoul",
+      "correct": true,
+      "prompt_tokens": 28
+    },
+    {
+      "id": "fresh_general_knowledge_29",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Diamond (10)",
+      "correct": true,
+      "prompt_tokens": 31
+    },
+    {
+      "id": "fresh_general_knowledge_30",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Spain",
+      "correct": true,
+      "prompt_tokens": 28
+    },
+    {
+      "id": "fresh_general_knowledge_31",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Albert Camus",
+      "correct": true,
+      "prompt_tokens": 25
+    }
+  ],
+  "owned_server_stopped": true,
+  "summary": {
+    "programming": {
+      "calibration": {
+        "correct": 7,
+        "n": 16
+      },
+      "heldout": {
+        "correct": 22,
+        "n": 32
+      }
+    },
+    "arithmetic": {
+      "calibration": {
+        "correct": 11,
+        "n": 16
+      },
+      "heldout": {
+        "correct": 22,
+        "n": 32
+      }
+    },
+    "general_knowledge": {
+      "calibration": {
+        "correct": 14,
+        "n": 16
+      },
+      "heldout": {
+        "correct": 32,
+        "n": 32
+      }
+    }
+  }
+}

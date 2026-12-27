@@ -1,0 +1,34 @@
+{
+  "original": {
+    "median_tps": 132.99431594116595,
+    "min_tps": 132.28018860446798,
+    "max_tps": 135.50856952992717,
+    "max_observed_vram": 5536481280,
+    "median_ttft_ms": 21.95845,
+    "nonlocal_max": 88080384
+  },
+  "fast": {
+    "median_tps": 124.24375860134106,
+    "min_tps": 123.29010219293289,
+    "max_tps": 126.41598343970526,
+    "max_observed_vram": 4464836608,
+    "median_ttft_ms": 73.6575,
+    "nonlocal_max": 88080384
+  },
+  "exact": {
+    "median_tps": 96.11156982011424,
+    "min_tps": 93.84911427127271,
+    "max_tps": 96.98812170436081,
+    "max_observed_vram": 4464836608,
+    "median_ttft_ms": 73.2881,
+    "nonlocal_max": 88080384
+  },
+  "budget3": {
+    "median_tps": 137.60501923686465,
+    "min_tps": 137.0182097200718,
+    "max_tps": 139.0107665480551,
+    "max_observed_vram": 3867148288,
+    "median_ttft_ms": 71.70779999999999,
+    "nonlocal_max": 88080384
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "candidate_count_llama": 15,
+  "full_ffn_candidates": 9,
+  "numeric_scheme_full_down_best_bytes": 117440528,
+  "original_fp16_ffn_bytes": 352321536,
+  "original_code_base_ffn_bytes": 347077124,
+  "best_code_base_ffn_bytes": 347059416,
+  "best_code_base_permutation": "one_row_sort_overfit_control",
+  "saved_by_best_permutation_bytes": 17708,
+  "saved_by_best_permutation_percent": 0.005102036053517001,
+  "saved_by_all_weight_clustering_bytes": 1596,
+  "full_ffn_max_absolute_validation_error": 4.5102810375396984e-17,
+  "native_gguf_tensors": [
+    {
+      "tensor": "blk.15.ffn_down.weight",
+      "type": "Q4_K",
+      "bytes": 33030144
+    },
+    {
+      "tensor": "blk.15.ffn_gate.weight",
+      "type": "Q4_K",
+      "bytes": 33030144
+    },
+    {
+      "tensor": "blk.15.ffn_up.weight",
+      "type": "Q4_K",
+      "bytes": 33030144
+    }
+  ]
+}

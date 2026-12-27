@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "expert_domains": [
+    "programming",
+    "arithmetic"
+  ],
+  "teacher_source": "original Q4_K_M",
+  "train_per_domain": 64,
+  "dev_per_domain": 24,
+  "calibration_per_domain": 8,
+  "seed": 92417,
+  "restore_candidates": 16,
+  "maximum_restored_chunks": 8,
+  "maximum_extra_native_bytes": 24000000,
+  "chunk_groups": 16384,
+  "restore_format": "Original Q4_K groups",
+  "base": "protected30",
+  "adapter_rank": 8,
+  "distillation_epochs": 2,
+  "distillation_batch_size": 4,
+  "maximum_learning_rate": 0.0005,
+  "selection": "Verified teacher answers; development answer NLL only; fresh and previous heldout answers excluded.",
+  "scope": "Precision restoration pilot on the same 80 FFN tensors; other quantized matrices remain at their original precision. Not a test of ternarizing every model tensor."
+}

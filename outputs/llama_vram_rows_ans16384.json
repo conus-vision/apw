@@ -1,0 +1,408 @@
+{
+  "status": "completed",
+  "source_mode": "ans16384",
+  "records": [
+    {
+      "name": "blk.0.ffn_gate.weight.lvw",
+      "bytes": 12676096,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.0.ffn_up.weight.lvw",
+      "bytes": 12686592,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.1.ffn_gate.weight.lvw",
+      "bytes": 12667392,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.1.ffn_up.weight.lvw",
+      "bytes": 12675328,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.10.ffn_gate.weight.lvw",
+      "bytes": 14771968,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.10.ffn_up.weight.lvw",
+      "bytes": 17119744,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.11.ffn_down.weight.lvw",
+      "bytes": 20976640,
+      "extra_bytes": 295168
+    },
+    {
+      "name": "blk.11.ffn_gate.weight.lvw",
+      "bytes": 15026176,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.11.ffn_up.weight.lvw",
+      "bytes": 17618176,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.12.ffn_down.weight.lvw",
+      "bytes": 19656448,
+      "extra_bytes": 295168
+    },
+    {
+      "name": "blk.12.ffn_gate.weight.lvw",
+      "bytes": 14491648,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.12.ffn_up.weight.lvw",
+      "bytes": 16663296,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.13.ffn_gate.weight.lvw",
+      "bytes": 14637824,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.13.ffn_up.weight.lvw",
+      "bytes": 16983040,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.14.ffn_down.weight.lvw",
+      "bytes": 21302016,
+      "extra_bytes": 295168
+    },
+    {
+      "name": "blk.14.ffn_gate.weight.lvw",
+      "bytes": 14793216,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.14.ffn_up.weight.lvw",
+      "bytes": 17721344,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.15.ffn_down.weight.lvw",
+      "bytes": 20580864,
+      "extra_bytes": 295168
+    },
+    {
+      "name": "blk.15.ffn_gate.weight.lvw",
+      "bytes": 14529536,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.15.ffn_up.weight.lvw",
+      "bytes": 17300992,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.16.ffn_gate.weight.lvw",
+      "bytes": 14523392,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.16.ffn_up.weight.lvw",
+      "bytes": 16779776,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.17.ffn_down.weight.lvw",
+      "bytes": 22723328,
+      "extra_bytes": 295168
+    },
+    {
+      "name": "blk.17.ffn_gate.weight.lvw",
+      "bytes": 14677760,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.17.ffn_up.weight.lvw",
+      "bytes": 16895232,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.18.ffn_down.weight.lvw",
+      "bytes": 27026688,
+      "extra_bytes": 295168
+    },
+    {
+      "name": "blk.18.ffn_gate.weight.lvw",
+      "bytes": 14653952,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.18.ffn_up.weight.lvw",
+      "bytes": 16452608,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.19.ffn_gate.weight.lvw",
+      "bytes": 15305728,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.19.ffn_up.weight.lvw",
+      "bytes": 17111552,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.2.ffn_gate.weight.lvw",
+      "bytes": 13867008,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.2.ffn_up.weight.lvw",
+      "bytes": 14695168,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.20.ffn_down.weight.lvw",
+      "bytes": 23943680,
+      "extra_bytes": 295168
+    },
+    {
+      "name": "blk.20.ffn_gate.weight.lvw",
+      "bytes": 16232448,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.20.ffn_up.weight.lvw",
+      "bytes": 17958144,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.21.ffn_gate.weight.lvw",
+      "bytes": 15784192,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.21.ffn_up.weight.lvw",
+      "bytes": 17064448,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.22.ffn_down.weight.lvw",
+      "bytes": 21472000,
+      "extra_bytes": 295168
+    },
+    {
+      "name": "blk.22.ffn_gate.weight.lvw",
+      "bytes": 16887296,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.22.ffn_up.weight.lvw",
+      "bytes": 18058752,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.23.ffn_down.weight.lvw",
+      "bytes": 21008384,
+      "extra_bytes": 295168
+    },
+    {
+      "name": "blk.23.ffn_gate.weight.lvw",
+      "bytes": 16990720,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.23.ffn_up.weight.lvw",
+      "bytes": 18021376,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.24.ffn_gate.weight.lvw",
+      "bytes": 17487616,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.24.ffn_up.weight.lvw",
+      "bytes": 18490368,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.25.ffn_down.weight.lvw",
+      "bytes": 21722368,
+      "extra_bytes": 295168
+    },
+    {
+      "name": "blk.25.ffn_gate.weight.lvw",
+      "bytes": 17584640,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.25.ffn_up.weight.lvw",
+      "bytes": 18802688,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.26.ffn_down.weight.lvw",
+      "bytes": 21554944,
+      "extra_bytes": 295168
+    },
+    {
+      "name": "blk.26.ffn_gate.weight.lvw",
+      "bytes": 16649984,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.26.ffn_up.weight.lvw",
+      "bytes": 17865216,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.27.ffn_gate.weight.lvw",
+      "bytes": 16125696,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.27.ffn_up.weight.lvw",
+      "bytes": 17137408,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.28.ffn_gate.weight.lvw",
+      "bytes": 15476992,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.28.ffn_up.weight.lvw",
+      "bytes": 16144896,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.29.ffn_gate.weight.lvw",
+      "bytes": 15039232,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.29.ffn_up.weight.lvw",
+      "bytes": 15136512,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.3.ffn_gate.weight.lvw",
+      "bytes": 14481408,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.3.ffn_up.weight.lvw",
+      "bytes": 16359424,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.30.ffn_gate.weight.lvw",
+      "bytes": 13794304,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.30.ffn_up.weight.lvw",
+      "bytes": 13731328,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.31.ffn_gate.weight.lvw",
+      "bytes": 12836096,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.31.ffn_up.weight.lvw",
+      "bytes": 12908800,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.4.ffn_down.weight.lvw",
+      "bytes": 27843584,
+      "extra_bytes": 295168
+    },
+    {
+      "name": "blk.4.ffn_gate.weight.lvw",
+      "bytes": 14529536,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.4.ffn_up.weight.lvw",
+      "bytes": 17833216,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.5.ffn_down.weight.lvw",
+      "bytes": 21024512,
+      "extra_bytes": 295168
+    },
+    {
+      "name": "blk.5.ffn_gate.weight.lvw",
+      "bytes": 14718720,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.5.ffn_up.weight.lvw",
+      "bytes": 18068736,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.6.ffn_gate.weight.lvw",
+      "bytes": 14744064,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.6.ffn_up.weight.lvw",
+      "bytes": 17944832,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.7.ffn_down.weight.lvw",
+      "bytes": 20563456,
+      "extra_bytes": 295168
+    },
+    {
+      "name": "blk.7.ffn_gate.weight.lvw",
+      "bytes": 14867456,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.7.ffn_up.weight.lvw",
+      "bytes": 17581568,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.8.ffn_down.weight.lvw",
+      "bytes": 20350464,
+      "extra_bytes": 295168
+    },
+    {
+      "name": "blk.8.ffn_gate.weight.lvw",
+      "bytes": 14823424,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.8.ffn_up.weight.lvw",
+      "bytes": 17284096,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.9.ffn_down.weight.lvw",
+      "bytes": 20575744,
+      "extra_bytes": 295168
+    },
+    {
+      "name": "blk.9.ffn_gate.weight.lvw",
+      "bytes": 14900480,
+      "extra_bytes": 459008
+    },
+    {
+      "name": "blk.9.ffn_up.weight.lvw",
+      "bytes": 17567488,
+      "extra_bytes": 459008
+    }
+  ],
+  "total_bytes": 1367563264,
+  "extra_bytes": 34099200
+}

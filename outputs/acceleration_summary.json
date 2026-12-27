@@ -1,0 +1,37 @@
+{
+  "speculation": [
+    {
+      "case": "repetitive_positive_control",
+      "none": {
+        "median_tokens_s": 9.423947027245829,
+        "median_wall_s": 7.217569600004936,
+        "accepted": 0,
+        "drafted": 0
+      },
+      "ngram-simple": {
+        "median_tokens_s": 59.36798538982149,
+        "median_wall_s": 1.6877388999855611,
+        "accepted": 168,
+        "drafted": 168
+      },
+      "paired_output_identical": true
+    },
+    {
+      "case": "ordinary_explanation",
+      "none": {
+        "median_tokens_s": 9.466828233868526,
+        "median_wall_s": 7.164554200018756,
+        "accepted": 0,
+        "drafted": 0
+      },
+      "ngram-simple": {
+        "median_tokens_s": 11.774409050820031,
+        "median_wall_s": 5.867971500003478,
+        "accepted": 30,
+        "drafted": 72
+      },
+      "paired_output_identical": true
+    }
+  ],
+  "matrix_baseline_ms": 0.06963200122117996
+}

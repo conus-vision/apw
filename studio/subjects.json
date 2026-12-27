@@ -1,0 +1,1598 @@
+[
+  {
+    "id": "programming",
+    "label": "Python",
+    "group": "Software development",
+    "example": "Review a Python function that merges sorted iterators. Explain yield, exception handling, tuple unpacking, mutable defaults, dictionaries and generators. Write unit tests for empty inputs.",
+    "questions": [
+      [
+        "What does len([3, 4]) return?",
+        "2",
+        "3"
+      ],
+      [
+        "Which Python keyword declares a function?",
+        "def",
+        "fn"
+      ],
+      [
+        "What does 7 // 2 return?",
+        "3",
+        "4"
+      ],
+      [
+        "Which built-in sequence type is immutable?",
+        "tuple",
+        "list"
+      ]
+    ]
+  },
+  {
+    "id": "javascript",
+    "label": "JavaScript",
+    "group": "Software development",
+    "example": "Implement a debounced search using async functions, closures and AbortController. Explain how promises, the event loop and microtasks determine callback order.",
+    "questions": [
+      [
+        "Which keyword waits for a promise in an async function?",
+        "await",
+        "wait"
+      ],
+      [
+        "What does typeof true return?",
+        "boolean",
+        "number"
+      ],
+      [
+        "Which array method returns transformed elements?",
+        "map",
+        "forEach"
+      ],
+      [
+        "Which equality operator avoids type coercion?",
+        "===",
+        "=="
+      ]
+    ]
+  },
+  {
+    "id": "typescript",
+    "label": "TypeScript",
+    "group": "Software development",
+    "example": "Model HTTP events with discriminated unions. Use a generic mapped type, a type guard, keyof and an exhaustive switch to validate a stream of updates.",
+    "questions": [
+      [
+        "Which keyword extracts keys of an object type?",
+        "keyof",
+        "keys"
+      ],
+      [
+        "Which type represents unreachable values?",
+        "never",
+        "any"
+      ],
+      [
+        "What utility makes every property optional?",
+        "Partial",
+        "Required"
+      ],
+      [
+        "Which operator combines types into an intersection?",
+        "&",
+        "+"
+      ]
+    ]
+  },
+  {
+    "id": "rust",
+    "label": "Rust",
+    "group": "Software development",
+    "example": "Explain borrowing in a parser that returns string slices. Compare owned String with borrowed str, lifetimes, traits, pattern matching and Result error propagation.",
+    "questions": [
+      [
+        "What command builds a Cargo project?",
+        "cargo build",
+        "rust run"
+      ],
+      [
+        "Which macro prints a line?",
+        "println!",
+        "echo!"
+      ],
+      [
+        "Which enum has Some and None?",
+        "Option",
+        "Result"
+      ],
+      [
+        "What is the file extension for Rust source?",
+        ".rs",
+        ".rb"
+      ]
+    ]
+  },
+  {
+    "id": "cpp",
+    "label": "C++",
+    "group": "Software development",
+    "example": "Refactor a resource owner with RAII, move semantics, smart pointers and templates. Explain const references, vector capacity and destructor order.",
+    "questions": [
+      [
+        "Which operator accesses a member through a raw pointer?",
+        "->",
+        "::"
+      ],
+      [
+        "Which keyword defines a namespace?",
+        "namespace",
+        "package"
+      ],
+      [
+        "Which container is a dynamic array in the standard library?",
+        "vector",
+        "list"
+      ],
+      [
+        "Which header declares std::cout?",
+        "iostream",
+        "fstream"
+      ]
+    ]
+  },
+  {
+    "id": "java",
+    "label": "Java",
+    "group": "Software development",
+    "example": "Design a Java service with records and interfaces, streams, checked exceptions, thread pools and dependency injection. Explain how garbage collection affects latency.",
+    "questions": [
+      [
+        "Which keyword creates a subclass?",
+        "extends",
+        "inherits"
+      ],
+      [
+        "Which Java type holds true or false?",
+        "boolean",
+        "bool"
+      ],
+      [
+        "Which method starts a Thread?",
+        "start",
+        "execute"
+      ],
+      [
+        "Which file extension stores JVM bytecode?",
+        ".class",
+        ".java"
+      ]
+    ]
+  },
+  {
+    "id": "go",
+    "label": "Go",
+    "group": "Software development",
+    "example": "Build a Go worker pool that sends structs over buffered channels. Handle cancellation with context, defer cleanup and use a WaitGroup to stop all goroutines.",
+    "questions": [
+      [
+        "Which keyword launches a goroutine?",
+        "go",
+        "async"
+      ],
+      [
+        "What package provides WaitGroup?",
+        "sync",
+        "time"
+      ],
+      [
+        "Which keyword schedules a call on function return?",
+        "defer",
+        "finally"
+      ],
+      [
+        "What is a Go source file extension?",
+        ".go",
+        ".golang"
+      ]
+    ]
+  },
+  {
+    "id": "web",
+    "label": "HTML & CSS",
+    "group": "Software development",
+    "example": "Create a responsive HTML form and accessible navigation with CSS grid, flexbox, media queries, visible focus, semantic landmarks and keyboard controls.",
+    "questions": [
+      [
+        "Which HTML element creates a hyperlink?",
+        "a",
+        "p"
+      ],
+      [
+        "Which CSS property changes text color?",
+        "color",
+        "background"
+      ],
+      [
+        "Which selector prefix identifies a class?",
+        ".",
+        "#"
+      ],
+      [
+        "Which property sets the space inside a border?",
+        "padding",
+        "margin"
+      ]
+    ]
+  },
+  {
+    "id": "react",
+    "label": "React",
+    "group": "Software development",
+    "example": "Build a controlled input and a paginated results view. Discuss state updates, component props, effect cleanup, ref objects, stable keys and memoization.",
+    "questions": [
+      [
+        "Which hook stores component state?",
+        "useState",
+        "useEffect"
+      ],
+      [
+        "Which prop helps identify list elements?",
+        "key",
+        "indexOf"
+      ],
+      [
+        "Which hook preserves a mutable reference?",
+        "useRef",
+        "useMemo"
+      ],
+      [
+        "What syntax combines markup with JavaScript in React?",
+        "JSX",
+        "YAML"
+      ]
+    ]
+  },
+  {
+    "id": "backend",
+    "label": "APIs & backend",
+    "group": "Software development",
+    "example": "Design a REST endpoint with pagination, request validation, versioning and idempotent retries. Return useful JSON responses and HTTP status codes.",
+    "questions": [
+      [
+        "Which status code means resource not found?",
+        "404",
+        "201"
+      ],
+      [
+        "Which HTTP method typically reads a resource?",
+        "GET",
+        "DELETE"
+      ],
+      [
+        "What format uses braces and quoted object keys?",
+        "JSON",
+        "CSV"
+      ],
+      [
+        "Which status code means created?",
+        "201",
+        "500"
+      ]
+    ]
+  },
+  {
+    "id": "testing",
+    "label": "Software testing",
+    "group": "Software development",
+    "example": "Design an automated suite with isolated unit tests, mocks, fixtures, integration scenarios and regression cases. Include a boundary-value example and define coverage.",
+    "questions": [
+      [
+        "What kind of test checks a single isolated function?",
+        "unit",
+        "integration"
+      ],
+      [
+        "Which test type checks that a fixed bug stays fixed?",
+        "regression",
+        "load"
+      ],
+      [
+        "What assertion compares two values for equality in unittest?",
+        "assertEqual",
+        "assertTrue"
+      ],
+      [
+        "Which tests exercise interactions between modules?",
+        "integration",
+        "unit"
+      ]
+    ]
+  },
+  {
+    "id": "git",
+    "label": "Git",
+    "group": "Software development",
+    "example": "Explain a feature branch workflow, interactive rebasing, conflict resolution, cherry picking and writing a useful commit message. Show how to inspect changes and history.",
+    "questions": [
+      [
+        "Which command lists commits?",
+        "git log",
+        "git add"
+      ],
+      [
+        "Which command copies a remote repository?",
+        "git clone",
+        "git diff"
+      ],
+      [
+        "Which command stages a file?",
+        "git add",
+        "git show"
+      ],
+      [
+        "Which command shows unstaged changes?",
+        "git diff",
+        "git tag"
+      ]
+    ]
+  },
+  {
+    "id": "sql",
+    "label": "SQL",
+    "group": "Data & mathematics",
+    "example": "Design a relational table with a primary key. Write a query using SELECT, JOIN, WHERE, GROUP BY, HAVING and a window function to rank customer orders by revenue.",
+    "questions": [
+      [
+        "Which SQL keyword removes duplicate rows in SELECT?",
+        "DISTINCT",
+        "ORDER"
+      ],
+      [
+        "Which aggregate counts rows?",
+        "COUNT",
+        "AVG"
+      ],
+      [
+        "Which clause filters groups after aggregation?",
+        "HAVING",
+        "WHERE"
+      ],
+      [
+        "Which join returns only matching rows from both tables?",
+        "INNER",
+        "FULL"
+      ]
+    ]
+  },
+  {
+    "id": "analytics",
+    "label": "Data analysis",
+    "group": "Data & mathematics",
+    "example": "Clean a table with missing dates, standardize units, reshape a data frame and group monthly sales by cohort. Choose charts for trends and explain outliers.",
+    "questions": [
+      [
+        "Which chart is typically used to show a trend over time?",
+        "line",
+        "pie"
+      ],
+      [
+        "Which pandas method reads a CSV file?",
+        "read_csv",
+        "to_csv"
+      ],
+      [
+        "What is the middle value of sorted observations called?",
+        "median",
+        "range"
+      ],
+      [
+        "What does CSV stand for?",
+        "comma-separated values",
+        "common storage variables"
+      ]
+    ]
+  },
+  {
+    "id": "ml",
+    "label": "Machine learning",
+    "group": "Data & mathematics",
+    "example": "Train a classifier using separate training, validation and test splits. Compare precision, recall and F1. Discuss overfitting, regularization and gradient descent.",
+    "questions": [
+      [
+        "Which task predicts a continuous value?",
+        "regression",
+        "classification"
+      ],
+      [
+        "What is the harmonic mean of precision and recall called?",
+        "F1",
+        "MSE"
+      ],
+      [
+        "Which algorithm builds a collection of decision trees?",
+        "random forest",
+        "linear regression"
+      ],
+      [
+        "Which split is reserved for final evaluation?",
+        "test",
+        "training"
+      ]
+    ]
+  },
+  {
+    "id": "nlp",
+    "label": "Natural language processing",
+    "group": "Data & mathematics",
+    "example": "Describe a pipeline for text segmentation, byte pair encoding, contextual embeddings, attention, sequence labeling and translation. Compare token and sentence representations.",
+    "questions": [
+      [
+        "Which task assigns entity labels to words?",
+        "named entity recognition",
+        "summarization"
+      ],
+      [
+        "What does BPE stand for?",
+        "byte pair encoding",
+        "binary position embedding"
+      ],
+      [
+        "What is a word pair called in an n-gram model?",
+        "bigram",
+        "trigram"
+      ],
+      [
+        "Which architecture introduced self-attention as its central mechanism?",
+        "Transformer",
+        "perceptron"
+      ]
+    ]
+  },
+  {
+    "id": "arithmetic",
+    "label": "Arithmetic",
+    "group": "Data & mathematics",
+    "example": "Solve a sequence of short arithmetic exercises. Add 56 and 89, subtract 12 from 29, divide 168 by 7, and calculate 30 percent of 450. Explain the order of operations.",
+    "questions": [
+      [
+        "What is 17 plus 25?",
+        "42",
+        "32"
+      ],
+      [
+        "What is 12 times 8?",
+        "96",
+        "84"
+      ],
+      [
+        "What is 20 percent of 150?",
+        "30",
+        "15"
+      ],
+      [
+        "What is 77 divided by 7?",
+        "11",
+        "9"
+      ]
+    ]
+  },
+  {
+    "id": "algebra",
+    "label": "Algebra",
+    "group": "Data & mathematics",
+    "example": "Solve a quadratic equation by factoring. Simplify expressions with powers and parentheses, then solve two simultaneous linear equations by substitution.",
+    "questions": [
+      [
+        "If 2x equals 10, what is x?",
+        "5",
+        "8"
+      ],
+      [
+        "If x + 3 = 7, what is x?",
+        "4",
+        "10"
+      ],
+      [
+        "What is the positive root of x squared equals 49?",
+        "7",
+        "9"
+      ],
+      [
+        "What is the coefficient of x in 8x + 2?",
+        "8",
+        "2"
+      ]
+    ]
+  },
+  {
+    "id": "geometry",
+    "label": "Geometry",
+    "group": "Data & mathematics",
+    "example": "Derive the area of a triangle from a rectangle. Explain similar triangles, angle sums, coordinate distance, the Pythagorean theorem and circle circumference.",
+    "questions": [
+      [
+        "How many degrees are in a right angle?",
+        "90",
+        "180"
+      ],
+      [
+        "How many sides does a hexagon have?",
+        "6",
+        "8"
+      ],
+      [
+        "What is the area of a square of side 5?",
+        "25",
+        "20"
+      ],
+      [
+        "What is the hypotenuse of a right triangle with legs 3 and 4?",
+        "5",
+        "7"
+      ]
+    ]
+  },
+  {
+    "id": "calculus",
+    "label": "Calculus",
+    "group": "Data & mathematics",
+    "example": "Differentiate a composition of functions using the chain rule. Explain limits, continuity, definite integrals and how critical points help find extrema.",
+    "questions": [
+      [
+        "What is the derivative of x squared?",
+        "2x",
+        "x"
+      ],
+      [
+        "What is the derivative of sin(x)?",
+        "cos(x)",
+        "-cos(x)"
+      ],
+      [
+        "What is the derivative of a constant?",
+        "0",
+        "1"
+      ],
+      [
+        "What is the integral of x from 0 to 1?",
+        "0.5",
+        "1.5"
+      ]
+    ]
+  },
+  {
+    "id": "statistics",
+    "label": "Statistics",
+    "group": "Data & mathematics",
+    "example": "Compute sample variance and the standard error of a mean. Compare confidence intervals, probability distributions, correlation, hypothesis tests and sampling bias.",
+    "questions": [
+      [
+        "What is the mean of 2, 4 and 6?",
+        "4",
+        "6"
+      ],
+      [
+        "What is the square root of variance?",
+        "standard deviation",
+        "median"
+      ],
+      [
+        "What is the probability of heads for a fair coin?",
+        "0.5",
+        "0.25"
+      ],
+      [
+        "Which statistic is the most frequent observation?",
+        "mode",
+        "range"
+      ]
+    ]
+  },
+  {
+    "id": "spreadsheets",
+    "label": "Spreadsheets",
+    "group": "Data & mathematics",
+    "example": "Explain spreadsheet formulas with absolute cell references, lookup functions, pivot tables and conditional formatting. Build a monthly summary with criteria.",
+    "questions": [
+      [
+        "Which function adds a range of cells?",
+        "SUM",
+        "COUNT"
+      ],
+      [
+        "Which symbol starts a standard Excel formula?",
+        "=",
+        "#"
+      ],
+      [
+        "Which function returns the largest number?",
+        "MAX",
+        "MIN"
+      ],
+      [
+        "What is the cell at column C and row 5?",
+        "C5",
+        "5C"
+      ]
+    ]
+  },
+  {
+    "id": "linux",
+    "label": "Linux",
+    "group": "Systems & engineering",
+    "example": "Explain the Linux filesystem, file ownership, user groups, process IDs, environment variables, shell pipelines, service logs and scheduling periodic jobs.",
+    "questions": [
+      [
+        "Which command prints the working directory?",
+        "pwd",
+        "cd"
+      ],
+      [
+        "Which command lists directory contents?",
+        "ls",
+        "cat"
+      ],
+      [
+        "Which symbol represents the home directory in Bash?",
+        "tilde",
+        "asterisk"
+      ],
+      [
+        "Which command displays the first lines of a file?",
+        "head",
+        "tail"
+      ]
+    ]
+  },
+  {
+    "id": "cloud",
+    "label": "Cloud infrastructure",
+    "group": "Systems & engineering",
+    "example": "Plan a service deployment with a load balancer, horizontal scaling, regions, availability zones, object storage and a managed database. Compare capacity and latency.",
+    "questions": [
+      [
+        "Which service distributes traffic among servers?",
+        "load balancer",
+        "compiler"
+      ],
+      [
+        "Which scaling method increases the number of servers?",
+        "horizontal",
+        "vertical"
+      ],
+      [
+        "Which model offers virtual machines as a service?",
+        "IaaS",
+        "SaaS"
+      ],
+      [
+        "Which storage model uses buckets and keys?",
+        "object storage",
+        "block storage"
+      ]
+    ]
+  },
+  {
+    "id": "devops",
+    "label": "Containers & DevOps",
+    "group": "Systems & engineering",
+    "example": "Create a container image with a multistage build, continuous integration and a deployment pipeline. Discuss Kubernetes pods, services, readiness checks and rollbacks.",
+    "questions": [
+      [
+        "Which file describes a Docker image build?",
+        "Dockerfile",
+        "Makefile"
+      ],
+      [
+        "What is the smallest deployable unit in Kubernetes?",
+        "Pod",
+        "Cluster"
+      ],
+      [
+        "Which tool is the Kubernetes command line client?",
+        "kubectl",
+        "npm"
+      ],
+      [
+        "What does CI stand for in CI/CD?",
+        "continuous integration",
+        "central inventory"
+      ]
+    ]
+  },
+  {
+    "id": "networking",
+    "label": "Networking",
+    "group": "Systems & engineering",
+    "example": "Explain the TCP/IP model, routing tables, subnets, packet delivery, DNS resolution, DHCP leases and the role of Ethernet switches.",
+    "questions": [
+      [
+        "Which protocol resolves hostnames to IP addresses?",
+        "DNS",
+        "FTP"
+      ],
+      [
+        "How many bits are in an IPv4 address?",
+        "32",
+        "64"
+      ],
+      [
+        "Which transport protocol provides reliable ordered delivery?",
+        "TCP",
+        "UDP"
+      ],
+      [
+        "Which device routes traffic between networks?",
+        "router",
+        "repeater"
+      ]
+    ]
+  },
+  {
+    "id": "electronics",
+    "label": "Electronics",
+    "group": "Systems & engineering",
+    "example": "Describe a circuit with resistors, capacitors, an LED and a switch. Explain voltage, current, power, series connections and how a charge changes over time.",
+    "questions": [
+      [
+        "What is the SI unit of resistance?",
+        "ohm",
+        "volt"
+      ],
+      [
+        "What is the unit of capacitance?",
+        "farad",
+        "tesla"
+      ],
+      [
+        "Which component stores energy in an electric field?",
+        "capacitor",
+        "resistor"
+      ],
+      [
+        "What is the SI unit of current?",
+        "ampere",
+        "watt"
+      ]
+    ]
+  },
+  {
+    "id": "mechanical",
+    "label": "Mechanical engineering",
+    "group": "Systems & engineering",
+    "example": "Draw a free body diagram of a loaded beam. Explain force balance, torque, stress, strain, gear ratios and how to interpret material stiffness.",
+    "questions": [
+      [
+        "Which unit commonly measures torque?",
+        "newton metre",
+        "kilogram"
+      ],
+      [
+        "Which property describes resistance to elastic deformation?",
+        "stiffness",
+        "density"
+      ],
+      [
+        "What is force per unit area called?",
+        "stress",
+        "strain"
+      ],
+      [
+        "Which simple machine pivots around a fulcrum?",
+        "lever",
+        "pulley"
+      ]
+    ]
+  },
+  {
+    "id": "architecture",
+    "label": "Architecture & buildings",
+    "group": "Systems & engineering",
+    "example": "Develop a floor plan for a public library. Discuss circulation, daylight, site orientation, structural spans, facade materials and accessible entrances.",
+    "questions": [
+      [
+        "Which drawing shows a building from above?",
+        "plan",
+        "elevation"
+      ],
+      [
+        "Which vertical support carries a load?",
+        "column",
+        "window"
+      ],
+      [
+        "Which drawing cuts vertically through a building?",
+        "section",
+        "site plan"
+      ],
+      [
+        "Which term refers to the exterior face of a building?",
+        "facade",
+        "foundation"
+      ]
+    ]
+  },
+  {
+    "id": "physics",
+    "label": "Physics",
+    "group": "Natural sciences",
+    "example": "Explain conservation of energy using a moving pendulum. Relate acceleration to force, describe momentum in collisions and connect wave speed with frequency and wavelength.",
+    "questions": [
+      [
+        "What is the SI unit of force?",
+        "newton",
+        "joule"
+      ],
+      [
+        "What is the SI unit of energy?",
+        "joule",
+        "watt"
+      ],
+      [
+        "Which quantity is mass times velocity?",
+        "momentum",
+        "power"
+      ],
+      [
+        "Which particle has a negative electric charge?",
+        "electron",
+        "proton"
+      ]
+    ]
+  },
+  {
+    "id": "astronomy",
+    "label": "Astronomy",
+    "group": "Natural sciences",
+    "example": "Explain how telescopes observe stars, planets, galaxies and nebulae. Discuss stellar spectra, orbital periods, lunar phases, eclipses and cosmological redshift.",
+    "questions": [
+      [
+        "Which planet is closest to the Sun?",
+        "Mercury",
+        "Venus"
+      ],
+      [
+        "Which planet is known as the Red Planet?",
+        "Mars",
+        "Jupiter"
+      ],
+      [
+        "What is the name of our galaxy?",
+        "Milky Way",
+        "Andromeda"
+      ],
+      [
+        "Which is the largest planet in the Solar System?",
+        "Jupiter",
+        "Saturn"
+      ]
+    ]
+  },
+  {
+    "id": "chemistry",
+    "label": "Chemistry",
+    "group": "Natural sciences",
+    "example": "Explain the periodic table, valence electrons, covalent and ionic bonding, molecular geometry, atomic mass and how to balance a simple chemical equation.",
+    "questions": [
+      [
+        "What is the chemical symbol for oxygen?",
+        "O",
+        "N"
+      ],
+      [
+        "What is the atomic number of carbon?",
+        "6",
+        "12"
+      ],
+      [
+        "Which element has the symbol Fe?",
+        "iron",
+        "fluorine"
+      ],
+      [
+        "Which particle determines an element's atomic number?",
+        "proton",
+        "neutron"
+      ]
+    ]
+  },
+  {
+    "id": "earth",
+    "label": "Geology & Earth science",
+    "group": "Natural sciences",
+    "example": "Describe plate motion, earthquakes, volcanic landforms, the rock cycle, mineral identification and geological time. Compare erosion with weathering.",
+    "questions": [
+      [
+        "Which rock forms from cooling magma?",
+        "igneous",
+        "sedimentary"
+      ],
+      [
+        "What is Earth's outermost solid layer?",
+        "crust",
+        "core"
+      ],
+      [
+        "Which mineral has Mohs hardness 10?",
+        "diamond",
+        "quartz"
+      ],
+      [
+        "Which process moves weathered rock away?",
+        "erosion",
+        "condensation"
+      ]
+    ]
+  },
+  {
+    "id": "ecology",
+    "label": "Ecology",
+    "group": "Natural sciences",
+    "example": "Explain food webs and energy flow through ecosystems. Compare habitats, ecological niches, biodiversity, seasonal migration and conservation of wetlands.",
+    "questions": [
+      [
+        "What is an animal that eats only plants called?",
+        "herbivore",
+        "carnivore"
+      ],
+      [
+        "Which organisms are primary producers in a meadow?",
+        "grasses",
+        "foxes"
+      ],
+      [
+        "What is the natural home of an organism called?",
+        "habitat",
+        "climate"
+      ],
+      [
+        "Which term describes the variety of species in a region?",
+        "biodiversity",
+        "salinity"
+      ]
+    ]
+  },
+  {
+    "id": "climate",
+    "label": "Climate & weather",
+    "group": "Natural sciences",
+    "example": "Explain atmospheric circulation, rainfall, moisture, pressure systems, ocean currents and long-term climate records. Compare regional weather with seasonal averages.",
+    "questions": [
+      [
+        "Which instrument measures air pressure?",
+        "barometer",
+        "thermometer"
+      ],
+      [
+        "Which instrument measures wind speed?",
+        "anemometer",
+        "altimeter"
+      ],
+      [
+        "What is water vapor turning into liquid called?",
+        "condensation",
+        "evaporation"
+      ],
+      [
+        "What gas makes up most of Earth's atmosphere?",
+        "nitrogen",
+        "oxygen"
+      ]
+    ]
+  },
+  {
+    "id": "economics",
+    "label": "Economics",
+    "group": "Business & operations",
+    "example": "Compare supply and demand, opportunity cost, elasticity, market equilibrium and inflation. Explain the effect of scarcity and a production constraint with a simple example.",
+    "questions": [
+      [
+        "Which curve typically slopes downward as price rises?",
+        "demand",
+        "supply"
+      ],
+      [
+        "What does GDP stand for?",
+        "gross domestic product",
+        "general demand price"
+      ],
+      [
+        "What is a sustained increase in the general price level called?",
+        "inflation",
+        "deflation"
+      ],
+      [
+        "Which market structure has a single seller?",
+        "monopoly",
+        "oligopoly"
+      ]
+    ]
+  },
+  {
+    "id": "accounting",
+    "label": "Accounting",
+    "group": "Business & operations",
+    "example": "Describe double-entry bookkeeping for sample sales, expenses and inventory. Explain the structure of a balance sheet and the differences between cash and accrual accounting.",
+    "questions": [
+      [
+        "Which side of a T-account is the debit side?",
+        "left",
+        "right"
+      ],
+      [
+        "Which statement reports assets and liabilities?",
+        "balance sheet",
+        "income statement"
+      ],
+      [
+        "What is revenue minus expenses called?",
+        "net income",
+        "inventory"
+      ],
+      [
+        "Which account category includes amounts owed to suppliers?",
+        "liabilities",
+        "assets"
+      ]
+    ]
+  },
+  {
+    "id": "marketing",
+    "label": "Marketing",
+    "group": "Business & operations",
+    "example": "Define a target audience, positioning, campaign objectives and messaging for a fictional product. Compare channels, conversion rates and retention with a small A/B test.",
+    "questions": [
+      [
+        "What does CTR stand for in advertising?",
+        "click-through rate",
+        "customer tax report"
+      ],
+      [
+        "What is a group of intended customers called?",
+        "target audience",
+        "supplier base"
+      ],
+      [
+        "Which term describes dividing a market into groups?",
+        "segmentation",
+        "distribution"
+      ],
+      [
+        "What does SEO stand for?",
+        "search engine optimization",
+        "social engagement order"
+      ]
+    ]
+  },
+  {
+    "id": "product",
+    "label": "Product management",
+    "group": "Business & operations",
+    "example": "Turn customer interviews into a product brief. Define a problem statement, user stories, acceptance criteria, success metrics and a roadmap for an initial release.",
+    "questions": [
+      [
+        "What does MVP mean in product development?",
+        "minimum viable product",
+        "maximum value plan"
+      ],
+      [
+        "Which artifact shows the planned direction of a product over time?",
+        "roadmap",
+        "invoice"
+      ],
+      [
+        "What is the prioritized list of pending work called in Scrum?",
+        "backlog",
+        "ledger"
+      ],
+      [
+        "What does KPI stand for?",
+        "key performance indicator",
+        "knowledge planning index"
+      ]
+    ]
+  },
+  {
+    "id": "operations",
+    "label": "Supply chain & logistics",
+    "group": "Business & operations",
+    "example": "Plan warehouse replenishment from a demand forecast. Describe lead times, order quantities, stockouts, safety stock, supplier performance and shipment tracking.",
+    "questions": [
+      [
+        "What does FIFO stand for?",
+        "first in first out",
+        "final item first out"
+      ],
+      [
+        "What is extra inventory held to cover uncertainty called?",
+        "safety stock",
+        "revenue"
+      ],
+      [
+        "What is the time between placing and receiving an order called?",
+        "lead time",
+        "downtime"
+      ],
+      [
+        "Which facility stores inventory?",
+        "warehouse",
+        "runway"
+      ]
+    ]
+  },
+  {
+    "id": "support",
+    "label": "Customer support",
+    "group": "Business & operations",
+    "example": "Write a concise customer support reply that acknowledges the issue, requests missing details, outlines the next step and sets an expectation for follow-up.",
+    "questions": [
+      [
+        "What does FAQ stand for?",
+        "frequently asked questions",
+        "final account quota"
+      ],
+      [
+        "What is a tracked support request usually called?",
+        "ticket",
+        "invoice"
+      ],
+      [
+        "What term describes referring a difficult issue to a higher support level?",
+        "escalation",
+        "cancellation"
+      ],
+      [
+        "Which metric measures time until the first reply?",
+        "first response time",
+        "customer lifetime value"
+      ]
+    ]
+  },
+  {
+    "id": "general_knowledge",
+    "label": "General knowledge",
+    "group": "Humanities & languages",
+    "example": "Answer concise questions spanning countries, landmarks, famous works, inventions and sports. Distinguish names, places and dates and provide short factual answers.",
+    "questions": [
+      [
+        "Which city is the capital of France?",
+        "Paris",
+        "Madrid"
+      ],
+      [
+        "Which ocean is largest?",
+        "Pacific",
+        "Atlantic"
+      ],
+      [
+        "Which country uses the yen?",
+        "Japan",
+        "Canada"
+      ],
+      [
+        "Who wrote Hamlet?",
+        "William Shakespeare",
+        "Charles Dickens"
+      ]
+    ]
+  },
+  {
+    "id": "history",
+    "label": "World history",
+    "group": "Humanities & languages",
+    "example": "Place historical events on a timeline from classical antiquity to the industrial revolution. Compare evidence from primary sources, explain causes and identify major changes.",
+    "questions": [
+      [
+        "In which year did World War II end?",
+        "1945",
+        "1918"
+      ],
+      [
+        "In which country did the Renaissance begin?",
+        "Italy",
+        "Norway"
+      ],
+      [
+        "Who was the first president of the United States?",
+        "George Washington",
+        "Abraham Lincoln"
+      ],
+      [
+        "In which year did the Berlin Wall fall?",
+        "1989",
+        "1975"
+      ]
+    ]
+  },
+  {
+    "id": "geography",
+    "label": "Geography",
+    "group": "Humanities & languages",
+    "example": "Describe a region by latitude, climate, terrain, rivers, urban settlements and neighboring countries. Interpret physical and political maps with scale and coordinates.",
+    "questions": [
+      [
+        "What is the capital of Canada?",
+        "Ottawa",
+        "Toronto"
+      ],
+      [
+        "Which continent contains the Sahara?",
+        "Africa",
+        "Asia"
+      ],
+      [
+        "Which river flows through London?",
+        "Thames",
+        "Seine"
+      ],
+      [
+        "Which country contains Machu Picchu?",
+        "Peru",
+        "Chile"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy",
+    "label": "Philosophy",
+    "group": "Humanities & languages",
+    "example": "Compare deductive and inductive reasoning, theories of knowledge and arguments about ethics. Distinguish a premise from a conclusion and analyze a simple syllogism.",
+    "questions": [
+      [
+        "Who wrote the Republic?",
+        "Plato",
+        "Kant"
+      ],
+      [
+        "Which branch studies knowledge?",
+        "epistemology",
+        "aesthetics"
+      ],
+      [
+        "Who wrote Critique of Pure Reason?",
+        "Kant",
+        "Plato"
+      ],
+      [
+        "Which field studies moral principles?",
+        "ethics",
+        "geometry"
+      ]
+    ]
+  },
+  {
+    "id": "literature",
+    "label": "Literature",
+    "group": "Humanities & languages",
+    "example": "Analyze narrative point of view, characterization, imagery, symbolism and dramatic irony. Compare poetry, short fiction and a novel in terms of form and theme.",
+    "questions": [
+      [
+        "Who wrote Pride and Prejudice?",
+        "Jane Austen",
+        "Virginia Woolf"
+      ],
+      [
+        "Which literary device compares using like or as?",
+        "simile",
+        "hyperbole"
+      ],
+      [
+        "How many lines are in a traditional sonnet?",
+        "14",
+        "10"
+      ],
+      [
+        "Who wrote The Odyssey?",
+        "Homer",
+        "Virgil"
+      ]
+    ]
+  },
+  {
+    "id": "english",
+    "label": "English grammar",
+    "group": "Humanities & languages",
+    "example": "Edit a paragraph for subject-verb agreement, tense, punctuation, pronoun reference and article use. Explain why each correction improves the sentence.",
+    "questions": [
+      [
+        "What is the plural of child?",
+        "children",
+        "childs"
+      ],
+      [
+        "What is the past tense of go?",
+        "went",
+        "goed"
+      ],
+      [
+        "Which article precedes the word apple?",
+        "an",
+        "a"
+      ],
+      [
+        "Which part of speech describes a noun?",
+        "adjective",
+        "adverb"
+      ]
+    ]
+  },
+  {
+    "id": "spanish",
+    "label": "Spanish",
+    "group": "Humanities & languages",
+    "example": "Traduce frases del inglés al español. Explica el uso de los tiempos verbales, los artículos, el género y la concordancia con ejemplos breves.",
+    "questions": [
+      [
+        "What is the Spanish word for water?",
+        "agua",
+        "pan"
+      ],
+      [
+        "How do you say good night in Spanish?",
+        "buenas noches",
+        "buenos días"
+      ],
+      [
+        "What does rojo mean in English?",
+        "red",
+        "green"
+      ],
+      [
+        "What is the Spanish word for book?",
+        "libro",
+        "mesa"
+      ]
+    ]
+  },
+  {
+    "id": "french",
+    "label": "French",
+    "group": "Humanities & languages",
+    "example": "Écris un court dialogue en français. Corrige la conjugaison et explique les articles, les adjectifs, les accords et les temps du passé.",
+    "questions": [
+      [
+        "What is the French word for bread?",
+        "pain",
+        "lait"
+      ],
+      [
+        "What does maison mean in English?",
+        "house",
+        "tree"
+      ],
+      [
+        "How do you say thank you in French?",
+        "merci",
+        "bonjour"
+      ],
+      [
+        "What is the French word for blue?",
+        "bleu",
+        "vert"
+      ]
+    ]
+  },
+  {
+    "id": "german",
+    "label": "German",
+    "group": "Humanities & languages",
+    "example": "Übersetze einen Absatz ins Deutsche. Erkläre die Stellung des Verbs, die vier Fälle, bestimmte Artikel und die Bildung zusammengesetzter Wörter.",
+    "questions": [
+      [
+        "What does Haus mean in English?",
+        "house",
+        "street"
+      ],
+      [
+        "What is the German word for book?",
+        "Buch",
+        "Baum"
+      ],
+      [
+        "What does danke mean in English?",
+        "thank you",
+        "goodbye"
+      ],
+      [
+        "What is the German word for water?",
+        "Wasser",
+        "Milch"
+      ]
+    ]
+  },
+  {
+    "id": "ukrainian",
+    "label": "Ukrainian",
+    "group": "Humanities & languages",
+    "example": "Переклади текст українською мовою. Виправ помилки у відмінюванні іменників, поясни правопис і добери природні вислови для ділового листа.",
+    "questions": [
+      [
+        "What is the Ukrainian word for book?",
+        "книга",
+        "стіл"
+      ],
+      [
+        "What does дякую mean in English?",
+        "thank you",
+        "goodbye"
+      ],
+      [
+        "What is the Ukrainian word for city?",
+        "місто",
+        "вікно"
+      ],
+      [
+        "What does сонце mean in English?",
+        "sun",
+        "moon"
+      ]
+    ]
+  },
+  {
+    "id": "russian",
+    "label": "Russian",
+    "group": "Humanities & languages",
+    "example": "Переведи текст на русский язык. Проверь согласование слов, склонение существительных, виды глагола и расстановку запятых в сложном предложении.",
+    "questions": [
+      [
+        "What is the Russian word for book?",
+        "книга",
+        "ручка"
+      ],
+      [
+        "What does спасибо mean in English?",
+        "thank you",
+        "hello"
+      ],
+      [
+        "What is the Russian word for green?",
+        "зелёный",
+        "красный"
+      ],
+      [
+        "What does река mean in English?",
+        "river",
+        "forest"
+      ]
+    ]
+  },
+  {
+    "id": "writing",
+    "label": "Technical writing",
+    "group": "Creative work",
+    "example": "Explain a complex process in plain language. Organize prerequisites, numbered steps, warnings and troubleshooting. Remove repetition and use clear headings.",
+    "questions": [
+      [
+        "What section defines specialized terms?",
+        "glossary",
+        "index"
+      ],
+      [
+        "Which voice names the actor as the subject?",
+        "active",
+        "passive"
+      ],
+      [
+        "Which kind of list best shows ordered steps?",
+        "numbered",
+        "bulleted"
+      ],
+      [
+        "Which document teaches a user how to perform a task?",
+        "tutorial",
+        "invoice"
+      ]
+    ]
+  },
+  {
+    "id": "design",
+    "label": "UI & UX design",
+    "group": "Creative work",
+    "example": "Design an accessible checkout screen. Describe the information hierarchy, interaction states, typography, spacing, error recovery and a usability testing plan.",
+    "questions": [
+      [
+        "What does UX stand for?",
+        "user experience",
+        "universal extension"
+      ],
+      [
+        "What is a low-detail layout sketch called?",
+        "wireframe",
+        "stylesheet"
+      ],
+      [
+        "Which attribute supplies alternative text for an HTML image?",
+        "alt",
+        "src"
+      ],
+      [
+        "Which key usually moves focus to the next control?",
+        "Tab",
+        "Escape"
+      ]
+    ]
+  },
+  {
+    "id": "photography",
+    "label": "Photography",
+    "group": "Creative work",
+    "example": "Explain how aperture, shutter speed and ISO influence exposure. Plan a portrait using soft daylight, focal length, depth of field and a simple composition.",
+    "questions": [
+      [
+        "Which setting determines exposure duration?",
+        "shutter speed",
+        "focal length"
+      ],
+      [
+        "What unit commonly measures lens focal length?",
+        "millimetres",
+        "seconds"
+      ],
+      [
+        "Which aperture is wider, f/2 or f/8?",
+        "f/2",
+        "f/8"
+      ],
+      [
+        "What adjustment corrects a color cast from lighting?",
+        "white balance",
+        "cropping"
+      ]
+    ]
+  },
+  {
+    "id": "music",
+    "label": "Music theory",
+    "group": "Creative work",
+    "example": "Identify notes, intervals, scales and chord progressions. Explain rhythm, meter, harmonic tension and resolution with a short example in a major key.",
+    "questions": [
+      [
+        "How many semitones are in an octave?",
+        "12",
+        "8"
+      ],
+      [
+        "How many notes form a triad?",
+        "3",
+        "4"
+      ],
+      [
+        "Which symbol raises a note by a semitone?",
+        "sharp",
+        "flat"
+      ],
+      [
+        "Which clef is also called the G clef?",
+        "treble",
+        "bass"
+      ]
+    ]
+  },
+  {
+    "id": "film",
+    "label": "Film & editing",
+    "group": "Creative work",
+    "example": "Write a shot list with camera angles, blocking, framing, lighting and transitions. Explain continuity editing, pacing and how sound bridges connect scenes.",
+    "questions": [
+      [
+        "Which shot shows a face in detail?",
+        "close-up",
+        "wide shot"
+      ],
+      [
+        "What does FPS stand for in film?",
+        "frames per second",
+        "focus per scene"
+      ],
+      [
+        "What is a sequence of drawn shots called?",
+        "storyboard",
+        "soundtrack"
+      ],
+      [
+        "What is the process of combining separate shots called?",
+        "editing",
+        "casting"
+      ]
+    ]
+  }
+]

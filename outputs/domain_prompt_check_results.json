@@ -1,0 +1,778 @@
+{
+  "method": "Free exact short answer, no forced multiple-choice letter. Strict normalized scoring.",
+  "answers": [
+    {
+      "id": "programming_0",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "```\n3\n```",
+      "expected": "3",
+      "correct": true
+    },
+    {
+      "id": "programming_1",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "[1, 3]",
+      "expected": "[1, 3]",
+      "correct": true
+    },
+    {
+      "id": "programming_2",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "-2",
+      "expected": "-3",
+      "correct": false
+    },
+    {
+      "id": "programming_3",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "8",
+      "expected": "512",
+      "correct": false
+    },
+    {
+      "id": "programming_4",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "```\n3\n```",
+      "expected": "1",
+      "correct": false
+    },
+    {
+      "id": "programming_5",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "```\nFalse\nFalse\n```",
+      "expected": "False True",
+      "correct": false
+    },
+    {
+      "id": "programming_6",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "```\n34\n```",
+      "expected": "14",
+      "correct": false
+    },
+    {
+      "id": "programming_7",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "```\n7\n```",
+      "expected": "7",
+      "correct": true
+    },
+    {
+      "id": "programming_8",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "'ecdab'",
+      "expected": "eca",
+      "correct": false
+    },
+    {
+      "id": "programming_9",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "9",
+      "expected": "9",
+      "correct": true
+    },
+    {
+      "id": "programming_10",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "```\n2\n```",
+      "expected": "2",
+      "correct": true
+    },
+    {
+      "id": "programming_11",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "```\n2\n```",
+      "expected": "1",
+      "correct": false
+    },
+    {
+      "id": "programming_12",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "8",
+      "expected": "8",
+      "correct": true
+    },
+    {
+      "id": "programming_13",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "[3, 2, 1]",
+      "expected": "[3, 2, 1]",
+      "correct": true
+    },
+    {
+      "id": "programming_14",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "[0, 2, 4]",
+      "expected": "[1, 3, 5]",
+      "correct": false
+    },
+    {
+      "id": "programming_15",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "```\nTrue\n```",
+      "expected": "True",
+      "correct": true
+    },
+    {
+      "id": "programming_16",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "`None`",
+      "expected": "None",
+      "correct": true
+    },
+    {
+      "id": "programming_17",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "'xyxyxy'",
+      "expected": "xyxyxy",
+      "correct": true
+    },
+    {
+      "id": "programming_18",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "```\n0\n1\n2\n```",
+      "expected": "2",
+      "correct": false
+    },
+    {
+      "id": "programming_19",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "(2, 4, 6)",
+      "expected": "(2, 4, 6)",
+      "correct": true
+    },
+    {
+      "id": "programming_20",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "```\n2\n```",
+      "expected": "2",
+      "correct": true
+    },
+    {
+      "id": "programming_21",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "```\n8\n```",
+      "expected": "1",
+      "correct": false
+    },
+    {
+      "id": "programming_22",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "-1",
+      "expected": "-2",
+      "correct": false
+    },
+    {
+      "id": "programming_23",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "```\n9\n```",
+      "expected": "5",
+      "correct": false
+    },
+    {
+      "id": "programming_24",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "```\n2\n```",
+      "expected": "3",
+      "correct": false
+    },
+    {
+      "id": "programming_25",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "1",
+      "expected": "1",
+      "correct": true
+    },
+    {
+      "id": "programming_26",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "[2, 1]",
+      "expected": "[2, 1]",
+      "correct": true
+    },
+    {
+      "id": "programming_27",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "1",
+      "expected": "2",
+      "correct": false
+    },
+    {
+      "id": "programming_28",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "2",
+      "expected": "2",
+      "correct": true
+    },
+    {
+      "id": "programming_29",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "[1, 2, 3]",
+      "expected": "[2, 1, 3]",
+      "correct": false
+    },
+    {
+      "id": "programming_30",
+      "domain": "programming",
+      "split": "calibration",
+      "response": "(2, 2)",
+      "expected": "(3, 2)",
+      "correct": false
+    },
+    {
+      "id": "programming_31",
+      "domain": "programming",
+      "split": "heldout",
+      "response": "'bbb'",
+      "expected": "bbb",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_0",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Mercury",
+      "expected": "Mercury",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_1",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Canberra",
+      "expected": "Canberra",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_2",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Jane Austen",
+      "expected": "Jane Austen",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_3",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Iron",
+      "expected": "Iron",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_4",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "1969",
+      "expected": "1969",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_5",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Pacific Ocean",
+      "expected": "Pacific",
+      "correct": false
+    },
+    {
+      "id": "general_knowledge_6",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Ottawa",
+      "expected": "Ottawa",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_7",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Pablo Picasso",
+      "expected": "Pablo Picasso",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_8",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Pancreas",
+      "expected": "Pancreas",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_9",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Jordan",
+      "expected": "Jordan",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_10",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Johannes Kepler",
+      "expected": "Johannes Kepler",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_11",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Yen",
+      "expected": "Yen",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_12",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Portuguese",
+      "expected": "Portuguese",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_13",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "6",
+      "expected": "6",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_14",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "The Inca",
+      "expected": "Inca",
+      "correct": false
+    },
+    {
+      "id": "general_knowledge_15",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Franz Kafka",
+      "expected": "Franz Kafka",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_16",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Nitrogen (N2)",
+      "expected": "Nitrogen",
+      "correct": false
+    },
+    {
+      "id": "general_knowledge_17",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Ulaanbaatar",
+      "expected": "Ulaanbaatar",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_18",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Alexander Fleming",
+      "expected": "Alexander Fleming",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_19",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Tigris",
+      "expected": "Tigris",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_20",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Antonio Vivaldi",
+      "expected": "Antonio Vivaldi",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_21",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Ohm",
+      "expected": "Ohm",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_22",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Chile",
+      "expected": "Chile",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_23",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Gabriel Garcia Marquez",
+      "expected": "Gabriel Garcia Marquez",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_24",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Vitamin D",
+      "expected": "Vitamin D",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_25",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Athens",
+      "expected": "Athens",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_26",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Titan",
+      "expected": "Titan",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_27",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Dmitri Mendeleev",
+      "expected": "Dmitri Mendeleev",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_28",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Nairobi",
+      "expected": "Nairobi",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_29",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Treaty of Versailles",
+      "expected": "Treaty of Versailles",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_30",
+      "domain": "general_knowledge",
+      "split": "calibration",
+      "response": "Mercury",
+      "expected": "Mercury",
+      "correct": true
+    },
+    {
+      "id": "general_knowledge_31",
+      "domain": "general_knowledge",
+      "split": "heldout",
+      "response": "Cellulose",
+      "expected": "Cellulose",
+      "correct": true
+    },
+    {
+      "id": "arithmetic_0",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "33",
+      "expected": "33",
+      "correct": true
+    },
+    {
+      "id": "arithmetic_1",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "10",
+      "expected": "14",
+      "correct": false
+    },
+    {
+      "id": "arithmetic_2",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "x = 17",
+      "expected": "17",
+      "correct": false
+    },
+    {
+      "id": "arithmetic_3",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "55",
+      "expected": "66",
+      "correct": false
+    },
+    {
+      "id": "arithmetic_4",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "161",
+      "expected": "161",
+      "correct": true
+    },
+    {
+      "id": "arithmetic_5",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "26",
+      "expected": "30",
+      "correct": false
+    },
+    {
+      "id": "arithmetic_6",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "x = 29",
+      "expected": "29",
+      "correct": false
+    },
+    {
+      "id": "arithmetic_7",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "36",
+      "expected": "36",
+      "correct": true
+    },
+    {
+      "id": "arithmetic_8",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "140",
+      "expected": "140",
+      "correct": true
+    },
+    {
+      "id": "arithmetic_9",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "38 - 4 = 34",
+      "expected": "39",
+      "correct": false
+    },
+    {
+      "id": "arithmetic_10",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "x = 41.833",
+      "expected": "41",
+      "correct": false
+    },
+    {
+      "id": "arithmetic_11",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "66",
+      "expected": "78",
+      "correct": false
+    },
+    {
+      "id": "arithmetic_12",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "376",
+      "expected": "376",
+      "correct": true
+    },
+    {
+      "id": "arithmetic_13",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "50",
+      "expected": "55",
+      "correct": false
+    },
+    {
+      "id": "arithmetic_14",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "x = 47",
+      "expected": "53",
+      "correct": false
+    },
+    {
+      "id": "arithmetic_15",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "45",
+      "expected": "45",
+      "correct": true
+    },
+    {
+      "id": "arithmetic_16",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "295",
+      "expected": "295",
+      "correct": true
+    },
+    {
+      "id": "arithmetic_17",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "62 + 6 = 68\n68 - 4 = 64",
+      "expected": "64",
+      "correct": false
+    },
+    {
+      "id": "arithmetic_18",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "x = 65",
+      "expected": "65",
+      "correct": false
+    },
+    {
+      "id": "arithmetic_19",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "286",
+      "expected": "91",
+      "correct": false
+    },
+    {
+      "id": "arithmetic_20",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "639",
+      "expected": "639",
+      "correct": true
+    },
+    {
+      "id": "arithmetic_21",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "74 - 4 = 70",
+      "expected": "73",
+      "correct": false
+    },
+    {
+      "id": "arithmetic_22",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "x = 70.625",
+      "expected": "77",
+      "correct": false
+    },
+    {
+      "id": "arithmetic_23",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "55",
+      "expected": "55",
+      "correct": true
+    },
+    {
+      "id": "arithmetic_24",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "498",
+      "expected": "498",
+      "correct": true
+    },
+    {
+      "id": "arithmetic_25",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "86 - 4 = 82",
+      "expected": "89",
+      "correct": false
+    },
+    {
+      "id": "arithmetic_26",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "x = 86",
+      "expected": "89",
+      "correct": false
+    },
+    {
+      "id": "arithmetic_27",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "286",
+      "expected": "105",
+      "correct": false
+    },
+    {
+      "id": "arithmetic_28",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "285",
+      "expected": "285",
+      "correct": true
+    },
+    {
+      "id": "arithmetic_29",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "98",
+      "expected": "98",
+      "correct": true
+    },
+    {
+      "id": "arithmetic_30",
+      "domain": "arithmetic",
+      "split": "calibration",
+      "response": "x = 101",
+      "expected": "101",
+      "correct": false
+    },
+    {
+      "id": "arithmetic_31",
+      "domain": "arithmetic",
+      "split": "heldout",
+      "response": "55",
+      "expected": "66",
+      "correct": false
+    }
+  ],
+  "summary": {
+    "programming": 16,
+    "general_knowledge": 29,
+    "arithmetic": 12
+  }
+}

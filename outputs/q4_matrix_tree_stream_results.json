@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "source_bytes": 3655139328,
+  "weights": 6498025472,
+  "tensor_count": 193,
+  "chunk_blocks": 65536,
+  "scope": "All native Q4_K tensors only. Q6_K/F32 tensors and GGUF metadata are not in this denominator. Each stream part is serialized and decoded; the multi-GB concatenation is not retained.",
+  "results": {
+    "matrix_tree": {
+      "bytes": 3408776652,
+      "saving_pct": 6.740171957680296,
+      "header_directory_tables_bytes": 73460,
+      "probability_tables_bytes": 49152,
+      "payload_bytes": 3408703192,
+      "chunks": 464,
+      "bit_exact": true,
+      "encode_seconds_sum": 76.34796629999528,
+      "decode_seconds_sum": 58.11057549999805
+    }
+  },
+  "wall_seconds": 135.7857740999998
+}

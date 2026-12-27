@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "name": "protect_programming_regression_guard",
+  "protected_domains": [
+    "programming",
+    "arithmetic"
+  ],
+  "relaxed_domains": [
+    "general_knowledge"
+  ],
+  "requested_quantization": "Q3_K",
+  "alternative_test": "Q2_K",
+  "maximum_calibration_accuracy_drop": {
+    "programming": 0.0,
+    "arithmetic": 0.0,
+    "general_knowledge": 0.25
+  },
+  "note": "Bits belong to shared tensor regions, not exclusively to knowledge domains. Requested precision is an allocation preference, subject to cross-domain calibration and holdout validation.",
+  "maximum_protected_regressions": 0
+}

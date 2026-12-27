@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "rows": [
+    {
+      "shape": [
+        3,
+        7,
+        5
+      ],
+      "forward_max_abs": 2.384185791015625e-07,
+      "backward_max_abs": 2.384185791015625e-07,
+      "seconds": 0.5666390999977011
+    },
+    {
+      "shape": [
+        128,
+        256,
+        512
+      ],
+      "forward_max_abs": 7.3909759521484375e-06,
+      "backward_max_abs": 3.814697265625e-06,
+      "seconds": 0.0030065999999351334
+    },
+    {
+      "shape": [
+        64,
+        4096,
+        4096
+      ],
+      "forward_max_abs": 2.09808349609375e-05,
+      "backward_max_abs": 1.9311904907226562e-05,
+      "seconds": 0.07172259999788366
+    }
+  ],
+  "scope": "FP16 inputs/weights, FP32 accumulation; validates frozen-linear input gradients, not an entire training run."
+}

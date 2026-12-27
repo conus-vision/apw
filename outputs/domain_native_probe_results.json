@@ -1,0 +1,16 @@
+{
+  "selected_tensors": [
+    {
+      "name": "blk.15.ffn_gate.weight",
+      "source_type": "Q4_K",
+      "target_type": "Q3_K",
+      "source_bytes": 33030144,
+      "target_bytes": 25231360,
+      "sample_relative_mse": 0.02291574887931347
+    }
+  ],
+  "unselected_tensors_bit_exact": 291,
+  "file_bytes": 4912940160,
+  "source_file_bytes": 4920738944,
+  "saving_pct": 0.15848806629966683
+}

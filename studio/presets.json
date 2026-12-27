@@ -1,0 +1,124 @@
+[
+  {
+    "id": "code",
+    "name": "Python & math",
+    "subjects": {
+      "programming": 3,
+      "arithmetic": 3
+    }
+  },
+  {
+    "id": "web",
+    "name": "Web development",
+    "subjects": {
+      "web": 3,
+      "javascript": 3,
+      "typescript": 2,
+      "react": 2,
+      "design": 1
+    }
+  },
+  {
+    "id": "data",
+    "name": "SQL & statistics",
+    "subjects": {
+      "sql": 3,
+      "statistics": 2
+    }
+  },
+  {
+    "id": "ml",
+    "name": "Machine learning",
+    "subjects": {
+      "ml": 3,
+      "programming": 3,
+      "nlp": 2,
+      "statistics": 2,
+      "analytics": 1
+    }
+  },
+  {
+    "id": "infra",
+    "name": "Cloud operations",
+    "subjects": {
+      "linux": 3,
+      "devops": 3,
+      "cloud": 2,
+      "networking": 2,
+      "git": 1
+    }
+  },
+  {
+    "id": "systems",
+    "name": "Systems engineering",
+    "subjects": {
+      "cpp": 3,
+      "rust": 3,
+      "linux": 2,
+      "testing": 2
+    }
+  },
+  {
+    "id": "science",
+    "name": "Science & math",
+    "subjects": {
+      "physics": 3,
+      "calculus": 3,
+      "algebra": 2,
+      "geometry": 2,
+      "astronomy": 1
+    }
+  },
+  {
+    "id": "business",
+    "name": "Business analysis",
+    "subjects": {
+      "economics": 3,
+      "accounting": 3,
+      "spreadsheets": 2,
+      "analytics": 2,
+      "operations": 1
+    }
+  },
+  {
+    "id": "writing",
+    "name": "Editorial desk",
+    "subjects": {
+      "writing": 3,
+      "english": 3,
+      "literature": 2,
+      "general_knowledge": 1
+    }
+  },
+  {
+    "id": "creative",
+    "name": "Creative production",
+    "subjects": {
+      "film": 3,
+      "photography": 3,
+      "music": 2,
+      "design": 2
+    }
+  },
+  {
+    "id": "languages",
+    "name": "Multilingual support",
+    "subjects": {
+      "support": 3,
+      "english": 3,
+      "french": 2,
+      "spanish": 2,
+      "german": 2,
+      "ukrainian": 2,
+      "russian": 2
+    }
+  },
+  {
+    "id": "design",
+    "name": "Interface design",
+    "subjects": {
+      "web": 3,
+      "design": 2
+    }
+  }
+]

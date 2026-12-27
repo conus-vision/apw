@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "native_prefix_matches": 544,
+  "route_checks": {
+    "Write Python code": "programming",
+    "Calculate 12 * 5": "arithmetic",
+    "Расскажи историю": "base"
+  }
+}

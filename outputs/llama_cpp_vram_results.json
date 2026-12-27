@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-27",
+  "model": "Llama 3.1 8B Instruct Q4_K_M",
+  "gpu": "RTX 4090",
+  "summary": {
+    "original": {
+      "median_tps": 135.57093436805349,
+      "min_tps": 131.1367751401847,
+      "max_tps": 136.8507053630175,
+      "max_observed_vram_bytes": 5553258496,
+      "median_ttft_ms": 25.5796,
+      "median_switch_ms": 0.2937,
+      "max_observed_host_working_set": 5484515328,
+      "max_observed_host_private_bytes": 6441340928,
+      "max_observed_nonlocal": 88080384,
+      "graph_cache_peak": 4,
+      "sidecar_weight_h2d_after_load": 0,
+      "vram_saving_pct": 0.0,
+      "speed_pct": 100.0
+    },
+    "native": {
+      "median_tps": 124.80666781491773,
+      "min_tps": 119.65546386890209,
+      "max_tps": 128.4136415732592,
+      "max_observed_vram_bytes": 4418699264,
+      "median_ttft_ms": 84.97985,
+      "median_switch_ms": 0.2734,
+      "max_observed_host_working_set": 3125723136,
+      "max_observed_host_private_bytes": 5580128256,
+      "max_observed_nonlocal": 88080384,
+      "graph_cache_peak": 4,
+      "sidecar_weight_h2d_after_load": 0,
+      "vram_saving_pct": 20.43051359516617,
+      "speed_pct": 92.06004841427699
+    },
+    "ans16384": {
+      "median_tps": 30.997937388719173,
+      "min_tps": 30.64916031678007,
+      "max_tps": 31.414308272515314,
+      "max_observed_vram_bytes": 4387241984,
+      "median_ttft_ms": 109.4199,
+      "median_switch_ms": 0.28795000000000004,
+      "max_observed_host_working_set": 3127914496,
+      "max_observed_host_private_bytes": 5419057152,
+      "max_observed_nonlocal": 88080384,
+      "graph_cache_peak": 4,
+      "sidecar_weight_h2d_after_load": 0,
+      "vram_saving_pct": 20.996978851963743,
+      "speed_pct": 22.864736850278476
+    }
+  },
+  "quality": {
+    "programming": {
+      "n": 64,
+      "correct": 51,
+      "previous_correct": 51,
+      "same_text": 64,
+      "lost": 0,
+      "gained": 0
+    },
+    "arithmetic": {
+      "n": 64,
+      "correct": 51,
+      "previous_correct": 51,
+      "same_text": 64,
+      "lost": 0,
+      "gained": 0
+    }
+  },
+  "validation": {
+    "native": {
+      "dot_max_absolute_error": 1.2351580807035134e-06,
+      "dot_reference_squared": 5284.164128777867,
+      "dot_rows": 5120,
+      "dot_squared_error": 1.7482962039641955e-10,
+      "fp16_mismatch": 0,
+      "fp16_values_checked": 10508288,
+      "native_bytes_checked": 1368899842,
+      "native_bytes_mismatch": 0
+    },
+    "ans16384_rows": {
+      "dot_max_absolute_error": 1.294762725478904e-06,
+      "dot_reference_squared": 5284.164128777847,
+      "dot_rows": 5120,
+      "dot_squared_error": 1.6653958307932202e-10,
+      "fp16_mismatch": 0,
+      "fp16_values_checked": 10508288,
+      "native_bytes_checked": 1368899842,
+      "native_bytes_mismatch": 0
+    }
+  },
+  "ans_vs_native_tokens_exact": true,
+  "graph_stress_requests": 129,
+  "graph_stress_max_vram": 4418699264,
+  "graph_stress_final_evictions": 129,
+  "context4096": {
+    "original": {
+      "tokens_per_second": 129.0333592890201,
+      "input_tokens": 232,
+      "first_token_s": 0.0933754,
+      "memory": {
+        "ans_tables": 0,
+        "dxgi_status": 0,
+        "graph_cache_evictions": 2,
+        "graph_cache_peak_entries": 4,
+        "host_decode_enqueues": 0,
+        "host_mat_enqueues": 0,
+        "host_private_bytes": 7397986304,
+        "host_working_set": 5468692480,
+        "local_budget": 22900899840,
+        "local_used": 6492782592,
+        "nonlocal_used": 90177536,
+        "sidecar_resident": 0,
+        "sidecar_tensors": 0,
+        "sidecar_uploaded": 0
+      }
+    },
+    "native": {
+      "tokens_per_second": 120.09147377013092,
+      "input_tokens": 232,
+      "first_token_s": 0.2064599,
+      "memory": {
+        "ans_tables": 0,
+        "dxgi_status": 0,
+        "graph_cache_evictions": 11,
+        "graph_cache_peak_entries": 4,
+        "host_decode_enqueues": 0,
+        "host_mat_enqueues": 958,
+        "host_private_bytes": 6531842048,
+        "host_working_set": 3063447552,
+        "local_budget": 22900899840,
+        "local_used": 5318377472,
+        "nonlocal_used": 90177536,
+        "sidecar_resident": 1401587712,
+        "sidecar_tensors": 80,
+        "sidecar_uploaded": 1401587712
+      }
+    }
+  },
+  "compatibility": {
+    "check": {
+      "status": "passed",
+      "long_prefix_tokens": 12,
+      "long_top10_bit_exact": true,
+      "interpretation": "The stock F16 cuBLAS path uses COMPUTE_16F and F16 output; the fast tiled path uses F32 accumulation/output. Stock dispatch on a temporary full F16 matrix matches the saved expanded reference on this request. This is not a proof for arbitrary prompts."
+    },
+    "pilot_median_tps": 20.111604147840403,
+    "pilot_max_observed_vram": 4464836608
+  },
+  "long_prompt_fast_path_differs": true
+}

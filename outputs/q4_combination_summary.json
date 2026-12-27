@@ -1,0 +1,39 @@
+{
+  "source_bytes": 99090432,
+  "target_30_percent_bytes": 69363302.39999999,
+  "previous_best_bytes": 95027729,
+  "new_best_bytes": 92687004,
+  "new_saving_percent": 6.462206159319194,
+  "variants": [
+    {
+      "label": "fast",
+      "bytes": 95498973,
+      "cpu_decode_sum_of_medians_seconds": 0.21961409999858006,
+      "saving_percent": 3.624425615583149
+    },
+    {
+      "label": "best_rans",
+      "bytes": 92855394,
+      "cpu_decode_sum_of_medians_seconds": 1.4021853000012925,
+      "saving_percent": 6.292270478748141
+    },
+    {
+      "label": "rans_zero_scale",
+      "bytes": 92687004,
+      "cpu_decode_sum_of_medians_seconds": 1.9449816000014835,
+      "saving_percent": 6.462206159319194
+    },
+    {
+      "label": "rans_zero_previous",
+      "bytes": 92875505,
+      "cpu_decode_sum_of_medians_seconds": 2.5974710999998933,
+      "saving_percent": 6.271974876444175
+    },
+    {
+      "label": "adaptive",
+      "bytes": 92855394,
+      "cpu_decode_sum_of_medians_seconds": 1.398989999999685,
+      "saving_percent": 6.292270478748141
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "completed",
+  "parameters": 8030261312,
+  "tensors": 292,
+  "bitset_bytes": 1073741824,
+  "definition": "Distinct FP32 bit patterns after gguf reference dequantization; +0 and -0 are separate if present.",
+  "unique_fp32_values": 2645306,
+  "extra_occurrences": 8027616006,
+  "fixed_global_reference_bits": 22,
+  "groups_with_repetitions": 2350178,
+  "singleton_groups": 295128,
+  "parameters_by_type": {
+    "Q4_K": 6498025472,
+    "F32": 266304,
+    "Q6_K": 1531969536
+  },
+  "seconds": 175.04693179999958
+}

@@ -1,0 +1,777 @@
+{
+  "status": "completed",
+  "source_bytes": 99090432,
+  "source": "All gate/up/down weights of layer 15; native Q4_K",
+  "scope": "Two heuristic compensated permutations; not an exhaustive optimum. Native Q4 quantization groups and all coefficients are preserved.",
+  "permutations": [
+    {
+      "name": "original",
+      "tensors": [
+        {
+          "tensor": "ffn_gate",
+          "bit_exact_inverse_permutation": true,
+          "direct": {
+            "bytes": 30842716,
+            "source_bytes": 33030144,
+            "saving_pct": 6.62252032567584,
+            "offered_modes": [
+              "rans_zero_scale"
+            ],
+            "chosen_chunks": {
+              "rans_zero_scale": 1
+            },
+            "header_tables_offsets_bytes": 8229,
+            "bit_exact": true,
+            "encode_seconds": 0.7553824000005989,
+            "cpu_decode_seconds": 0.49997310000071593,
+            "chunk_blocks": 229376
+          },
+          "code15_zstd": {
+            "groups_removed": 15,
+            "kind": "zstd_bitmaps",
+            "bytes": 33942728,
+            "source_bytes": 33030144,
+            "saving_pct": -2.762882293216773,
+            "mask_lengths_bits": [
+              58720256,
+              52690845,
+              46704504,
+              41046221,
+              35516626,
+              30573649,
+              25810746,
+              21770779,
+              17932619,
+              14839128,
+              11936436,
+              9516578,
+              7280623,
+              5211346,
+              3257976
+            ],
+            "raw_mask_bytes": 47851048,
+            "encoded_mask_bytes": 30934860,
+            "remaining_codes": 1530725,
+            "code_order": [
+              7,
+              8,
+              6,
+              9,
+              5,
+              10,
+              4,
+              11,
+              3,
+              12,
+              0,
+              2,
+              13,
+              15,
+              14,
+              1
+            ],
+            "bit_exact": true
+          },
+          "numeric4_zstd": {
+            "groups_removed": 4,
+            "bytes": 30859884,
+            "source_bytes": 33030144,
+            "saving_pct": 6.570543561662944,
+            "raw_mask_bytes": 29357897,
+            "compressed_mask_bytes": 21443,
+            "removed_values": 11135,
+            "exception_codes": 0,
+            "bit_exact": true
+          }
+        },
+        {
+          "tensor": "ffn_up",
+          "bit_exact_inverse_permutation": true,
+          "direct": {
+            "bytes": 30807126,
+            "source_bytes": 33030144,
+            "saving_pct": 6.7302703857421875,
+            "offered_modes": [
+              "rans_zero_scale"
+            ],
+            "chosen_chunks": {
+              "rans_zero_scale": 1
+            },
+            "header_tables_offsets_bytes": 8229,
+            "bit_exact": true,
+            "encode_seconds": 0.780609800000093,
+            "cpu_decode_seconds": 0.4940195999997741,
+            "chunk_blocks": 229376
+          },
+          "code15_zstd": {
+            "groups_removed": 15,
+            "kind": "zstd_bitmaps",
+            "bytes": 33883316,
+            "source_bytes": 33030144,
+            "saving_pct": -2.5830102345300032,
+            "mask_lengths_bits": [
+              58720256,
+              52650710,
+              46631368,
+              40953134,
+              35406580,
+              30457382,
+              25695351,
+              21669717,
+              17845767,
+              14772419,
+              11889688,
+              9472545,
+              7252718,
+              5196348,
+              3243263
+            ],
+            "raw_mask_bytes": 47732160,
+            "encoded_mask_bytes": 30908167,
+            "remaining_codes": 1521789,
+            "code_order": [
+              7,
+              8,
+              6,
+              9,
+              5,
+              10,
+              4,
+              11,
+              3,
+              12,
+              0,
+              2,
+              13,
+              15,
+              14,
+              1
+            ],
+            "bit_exact": true
+          },
+          "numeric4_zstd": {
+            "groups_removed": 4,
+            "bytes": 30825926,
+            "source_bytes": 33030144,
+            "saving_pct": 6.673352680509048,
+            "raw_mask_bytes": 29357677,
+            "compressed_mask_bytes": 23568,
+            "removed_values": 12425,
+            "exception_codes": 0,
+            "bit_exact": true
+          }
+        },
+        {
+          "tensor": "ffn_down",
+          "bit_exact_inverse_permutation": true,
+          "direct": {
+            "bytes": 30792463,
+            "source_bytes": 33030144,
+            "saving_pct": 6.774663168286521,
+            "offered_modes": [
+              "rans_zero_scale"
+            ],
+            "chosen_chunks": {
+              "rans_zero_scale": 1
+            },
+            "header_tables_offsets_bytes": 8229,
+            "bit_exact": true,
+            "encode_seconds": 0.7210477999997238,
+            "cpu_decode_seconds": 0.49658630000067205,
+            "chunk_blocks": 229376
+          },
+          "code15_zstd": {
+            "groups_removed": 15,
+            "kind": "zstd_bitmaps",
+            "bytes": 33898479,
+            "source_bytes": 33030144,
+            "saving_pct": -2.6289167858305484,
+            "mask_lengths_bits": [
+              58720256,
+              52660925,
+              46651139,
+              40974473,
+              35431842,
+              30482510,
+              25717514,
+              21684379,
+              17857349,
+              14777915,
+              11889714,
+              9474405,
+              7249737,
+              5192642,
+              3242859
+            ],
+            "raw_mask_bytes": 47750966,
+            "encoded_mask_bytes": 30912870,
+            "remaining_codes": 1522834,
+            "code_order": [
+              7,
+              8,
+              6,
+              9,
+              5,
+              10,
+              4,
+              11,
+              3,
+              12,
+              0,
+              2,
+              13,
+              15,
+              14,
+              1
+            ],
+            "bit_exact": true
+          },
+          "numeric4_zstd": {
+            "groups_removed": 4,
+            "bytes": 30810985,
+            "source_bytes": 33030144,
+            "saving_pct": 6.7185871184818335,
+            "raw_mask_bytes": 29357792,
+            "compressed_mask_bytes": 23137,
+            "removed_values": 12077,
+            "exception_codes": 0,
+            "bit_exact": true
+          }
+        }
+      ],
+      "runtime_coordinate_map_bytes_for_compensated_model": 0,
+      "optional_original_order_map_bytes": 0,
+      "totals": {
+        "direct": {
+          "bytes": 92442305,
+          "saving_pct": 6.70915129323485,
+          "with_original_order_map_bytes": 92442305
+        },
+        "code15_zstd": {
+          "bytes": 101724523,
+          "saving_pct": -2.658269771192434,
+          "with_original_order_map_bytes": 101724523
+        },
+        "numeric4_zstd": {
+          "bytes": 92496795,
+          "saving_pct": 6.654161120217939,
+          "with_original_order_map_bytes": 92496795
+        }
+      },
+      "seconds": 46.56870929999968
+    },
+    {
+      "name": "anchor_lexicographic_within32",
+      "tensors": [
+        {
+          "tensor": "ffn_gate",
+          "bit_exact_inverse_permutation": true,
+          "direct": {
+            "bytes": 30842412,
+            "source_bytes": 33030144,
+            "saving_pct": 6.623440697079608,
+            "offered_modes": [
+              "rans_zero_scale"
+            ],
+            "chosen_chunks": {
+              "rans_zero_scale": 1
+            },
+            "header_tables_offsets_bytes": 8229,
+            "bit_exact": true,
+            "encode_seconds": 0.7028922999998031,
+            "cpu_decode_seconds": 0.50660550000066,
+            "chunk_blocks": 229376
+          },
+          "code15_zstd": {
+            "groups_removed": 15,
+            "kind": "zstd_bitmaps",
+            "bytes": 33943160,
+            "source_bytes": 33030144,
+            "saving_pct": -2.7641901894221332,
+            "mask_lengths_bits": [
+              58720256,
+              52690845,
+              46704504,
+              41046221,
+              35516626,
+              30573649,
+              25810746,
+              21770779,
+              17932619,
+              14839128,
+              11936436,
+              9516578,
+              7280623,
+              5211346,
+              3257976
+            ],
+            "raw_mask_bytes": 47851048,
+            "encoded_mask_bytes": 30935596,
+            "remaining_codes": 1530725,
+            "code_order": [
+              7,
+              8,
+              6,
+              9,
+              5,
+              10,
+              4,
+              11,
+              3,
+              12,
+              0,
+              2,
+              13,
+              15,
+              14,
+              1
+            ],
+            "bit_exact": true
+          },
+          "numeric4_zstd": {
+            "groups_removed": 4,
+            "bytes": 30859705,
+            "source_bytes": 33030144,
+            "saving_pct": 6.571085490877671,
+            "raw_mask_bytes": 29357897,
+            "compressed_mask_bytes": 21568,
+            "removed_values": 11135,
+            "exception_codes": 0,
+            "bit_exact": true
+          }
+        },
+        {
+          "tensor": "ffn_up",
+          "bit_exact_inverse_permutation": true,
+          "direct": {
+            "bytes": 30806824,
+            "source_bytes": 33030144,
+            "saving_pct": 6.731184702070935,
+            "offered_modes": [
+              "rans_zero_scale"
+            ],
+            "chosen_chunks": {
+              "rans_zero_scale": 1
+            },
+            "header_tables_offsets_bytes": 8229,
+            "bit_exact": true,
+            "encode_seconds": 0.7329621999997471,
+            "cpu_decode_seconds": 0.4855881000003137,
+            "chunk_blocks": 229376
+          },
+          "code15_zstd": {
+            "groups_removed": 15,
+            "kind": "zstd_bitmaps",
+            "bytes": 33883441,
+            "source_bytes": 33030144,
+            "saving_pct": -2.583388676719056,
+            "mask_lengths_bits": [
+              58720256,
+              52650710,
+              46631368,
+              40953134,
+              35406580,
+              30457382,
+              25695351,
+              21669717,
+              17845767,
+              14772419,
+              11889688,
+              9472545,
+              7252718,
+              5196348,
+              3243263
+            ],
+            "raw_mask_bytes": 47732160,
+            "encoded_mask_bytes": 30908594,
+            "remaining_codes": 1521789,
+            "code_order": [
+              7,
+              8,
+              6,
+              9,
+              5,
+              10,
+              4,
+              11,
+              3,
+              12,
+              0,
+              2,
+              13,
+              15,
+              14,
+              1
+            ],
+            "bit_exact": true
+          },
+          "numeric4_zstd": {
+            "groups_removed": 4,
+            "bytes": 30825592,
+            "source_bytes": 33030144,
+            "saving_pct": 6.674363878038192,
+            "raw_mask_bytes": 29357677,
+            "compressed_mask_bytes": 23536,
+            "removed_values": 12425,
+            "exception_codes": 0,
+            "bit_exact": true
+          }
+        },
+        {
+          "tensor": "ffn_down",
+          "bit_exact_inverse_permutation": true,
+          "direct": {
+            "bytes": 30792463,
+            "source_bytes": 33030144,
+            "saving_pct": 6.774663168286521,
+            "offered_modes": [
+              "rans_zero_scale"
+            ],
+            "chosen_chunks": {
+              "rans_zero_scale": 1
+            },
+            "header_tables_offsets_bytes": 8229,
+            "bit_exact": true,
+            "encode_seconds": 0.7054411999997683,
+            "cpu_decode_seconds": 0.49011130000053527,
+            "chunk_blocks": 229376
+          },
+          "code15_zstd": {
+            "groups_removed": 15,
+            "kind": "zstd_bitmaps",
+            "bytes": 33895347,
+            "source_bytes": 33030144,
+            "saving_pct": -2.619434538341703,
+            "mask_lengths_bits": [
+              58720256,
+              52660925,
+              46651139,
+              40974473,
+              35431842,
+              30482510,
+              25717514,
+              21684379,
+              17857349,
+              14777915,
+              11889714,
+              9474405,
+              7249737,
+              5192642,
+              3242859
+            ],
+            "raw_mask_bytes": 47750966,
+            "encoded_mask_bytes": 30909738,
+            "remaining_codes": 1522834,
+            "code_order": [
+              7,
+              8,
+              6,
+              9,
+              5,
+              10,
+              4,
+              11,
+              3,
+              12,
+              0,
+              2,
+              13,
+              15,
+              14,
+              1
+            ],
+            "bit_exact": true
+          },
+          "numeric4_zstd": {
+            "groups_removed": 4,
+            "bytes": 30811059,
+            "source_bytes": 33030144,
+            "saving_pct": 6.718363080705913,
+            "raw_mask_bytes": 29357792,
+            "compressed_mask_bytes": 23211,
+            "removed_values": 12077,
+            "exception_codes": 0,
+            "bit_exact": true
+          }
+        }
+      ],
+      "runtime_coordinate_map_bytes_for_compensated_model": 0,
+      "optional_original_order_map_bytes": 28672,
+      "totals": {
+        "direct": {
+          "bytes": 92441699,
+          "saving_pct": 6.709762855812351,
+          "with_original_order_map_bytes": 92470371
+        },
+        "code15_zstd": {
+          "bytes": 101721948,
+          "saving_pct": -2.6556711348276307,
+          "with_original_order_map_bytes": 101750620
+        },
+        "numeric4_zstd": {
+          "bytes": 92496356,
+          "saving_pct": 6.654604149873922,
+          "with_original_order_map_bytes": 92525028
+        }
+      },
+      "seconds": 43.16552359999969
+    },
+    {
+      "name": "cluster_within32_and_superblocks",
+      "tensors": [
+        {
+          "tensor": "ffn_gate",
+          "bit_exact_inverse_permutation": true,
+          "direct": {
+            "bytes": 30842619,
+            "source_bytes": 33030144,
+            "saving_pct": 6.622813996814547,
+            "offered_modes": [
+              "rans_zero_scale"
+            ],
+            "chosen_chunks": {
+              "rans_zero_scale": 1
+            },
+            "header_tables_offsets_bytes": 8229,
+            "bit_exact": true,
+            "encode_seconds": 0.7629297000003135,
+            "cpu_decode_seconds": 0.4953222000003734,
+            "chunk_blocks": 229376
+          },
+          "code15_zstd": {
+            "groups_removed": 15,
+            "kind": "zstd_bitmaps",
+            "bytes": 33942736,
+            "source_bytes": 33030144,
+            "saving_pct": -2.7629065135168718,
+            "mask_lengths_bits": [
+              58720256,
+              52690845,
+              46704504,
+              41046221,
+              35516626,
+              30573649,
+              25810746,
+              21770779,
+              17932619,
+              14839128,
+              11936436,
+              9516578,
+              7280623,
+              5211346,
+              3257976
+            ],
+            "raw_mask_bytes": 47851048,
+            "encoded_mask_bytes": 30934964,
+            "remaining_codes": 1530725,
+            "code_order": [
+              7,
+              8,
+              6,
+              9,
+              5,
+              10,
+              4,
+              11,
+              3,
+              12,
+              0,
+              2,
+              13,
+              15,
+              14,
+              1
+            ],
+            "bit_exact": true
+          },
+          "numeric4_zstd": {
+            "groups_removed": 4,
+            "bytes": 30859906,
+            "source_bytes": 33030144,
+            "saving_pct": 6.5704769558376785,
+            "raw_mask_bytes": 29357897,
+            "compressed_mask_bytes": 21561,
+            "removed_values": 11135,
+            "exception_codes": 0,
+            "bit_exact": true
+          }
+        },
+        {
+          "tensor": "ffn_up",
+          "bit_exact_inverse_permutation": true,
+          "direct": {
+            "bytes": 30806591,
+            "source_bytes": 33030144,
+            "saving_pct": 6.731890118311323,
+            "offered_modes": [
+              "rans_zero_scale"
+            ],
+            "chosen_chunks": {
+              "rans_zero_scale": 1
+            },
+            "header_tables_offsets_bytes": 8229,
+            "bit_exact": true,
+            "encode_seconds": 0.7245277000001806,
+            "cpu_decode_seconds": 0.49169419999998354,
+            "chunk_blocks": 229376
+          },
+          "code15_zstd": {
+            "groups_removed": 15,
+            "kind": "zstd_bitmaps",
+            "bytes": 33882685,
+            "source_bytes": 33030144,
+            "saving_pct": -2.581099858359681,
+            "mask_lengths_bits": [
+              58720256,
+              52650710,
+              46631368,
+              40953134,
+              35406580,
+              30457382,
+              25695351,
+              21669717,
+              17845767,
+              14772419,
+              11889688,
+              9472545,
+              7252718,
+              5196348,
+              3243263
+            ],
+            "raw_mask_bytes": 47732160,
+            "encoded_mask_bytes": 30908071,
+            "remaining_codes": 1521789,
+            "code_order": [
+              7,
+              8,
+              6,
+              9,
+              5,
+              10,
+              4,
+              11,
+              3,
+              12,
+              0,
+              2,
+              13,
+              15,
+              14,
+              1
+            ],
+            "bit_exact": true
+          },
+          "numeric4_zstd": {
+            "groups_removed": 4,
+            "bytes": 30825406,
+            "source_bytes": 33030144,
+            "saving_pct": 6.674927000015495,
+            "raw_mask_bytes": 29357677,
+            "compressed_mask_bytes": 23583,
+            "removed_values": 12425,
+            "exception_codes": 0,
+            "bit_exact": true
+          }
+        },
+        {
+          "tensor": "ffn_down",
+          "bit_exact_inverse_permutation": true,
+          "direct": {
+            "bytes": 30792293,
+            "source_bytes": 33030144,
+            "saving_pct": 6.775177849663628,
+            "offered_modes": [
+              "rans_zero_scale"
+            ],
+            "chosen_chunks": {
+              "rans_zero_scale": 1
+            },
+            "header_tables_offsets_bytes": 8229,
+            "bit_exact": true,
+            "encode_seconds": 0.7340580000000045,
+            "cpu_decode_seconds": 0.5325938999994833,
+            "chunk_blocks": 229376
+          },
+          "code15_zstd": {
+            "groups_removed": 15,
+            "kind": "zstd_bitmaps",
+            "bytes": 33898849,
+            "source_bytes": 33030144,
+            "saving_pct": -2.630036974710137,
+            "mask_lengths_bits": [
+              58720256,
+              52660925,
+              46651139,
+              40974473,
+              35431842,
+              30482510,
+              25717514,
+              21684379,
+              17857349,
+              14777915,
+              11889714,
+              9474405,
+              7249737,
+              5192642,
+              3242859
+            ],
+            "raw_mask_bytes": 47750966,
+            "encoded_mask_bytes": 30913410,
+            "remaining_codes": 1522834,
+            "code_order": [
+              7,
+              8,
+              6,
+              9,
+              5,
+              10,
+              4,
+              11,
+              3,
+              12,
+              0,
+              2,
+              13,
+              15,
+              14,
+              1
+            ],
+            "bit_exact": true
+          },
+          "numeric4_zstd": {
+            "groups_removed": 4,
+            "bytes": 30810793,
+            "source_bytes": 33030144,
+            "saving_pct": 6.719168405684217,
+            "raw_mask_bytes": 29357792,
+            "compressed_mask_bytes": 23115,
+            "removed_values": 12077,
+            "exception_codes": 0,
+            "bit_exact": true
+          }
+        }
+      ],
+      "runtime_coordinate_map_bytes_for_compensated_model": 0,
+      "optional_original_order_map_bytes": 28672,
+      "totals": {
+        "direct": {
+          "bytes": 92441503,
+          "saving_pct": 6.709960654929836,
+          "with_original_order_map_bytes": 92470175
+        },
+        "code15_zstd": {
+          "bytes": 101724270,
+          "saving_pct": -2.6580144488622226,
+          "with_original_order_map_bytes": 101752942
+        },
+        "numeric4_zstd": {
+          "bytes": 92496105,
+          "saving_pct": 6.654857453845797,
+          "with_original_order_map_bytes": 92524777
+        }
+      },
+      "seconds": 43.080580900000314
+    }
+  ],
+  "floating_point_note": "G and U rows and D columns share the permutation. This preserves the real-arithmetic SwiGLU function. Floating-point accumulation order can change, so identical inference output bits are not claimed."
+}

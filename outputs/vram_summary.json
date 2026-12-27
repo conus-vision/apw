@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-27",
+  "status": "completed",
+  "device": "NVIDIA GeForce RTX 4090",
+  "driver": "621.47",
+  "context": 512,
+  "batch": 1,
+  "rows": [
+    {
+      "tag": "original_none0",
+      "label": "Исходная Q4_K_M, наш движок",
+      "dxgi_local_bytes": 5410652160,
+      "owned_bytes": 5047964932,
+      "saving_percent": 0.0,
+      "median_tokens_per_second": 4.031635484483744,
+      "min_tokens_per_second": 3.95266481099898,
+      "max_tokens_per_second": 4.040269755109025,
+      "median_first_token_seconds": 7.253264250000939,
+      "median_switch_microseconds": 3.4499989851610735,
+      "cache_allocator": "none"
+    },
+    {
+      "tag": "mixed_native_none0",
+      "label": "Смешанная точность, без ANS",
+      "dxgi_local_bytes": 4219469824,
+      "owned_bytes": 3854313046,
+      "saving_percent": 22.01550387596899,
+      "median_tokens_per_second": 4.103741035930097,
+      "min_tokens_per_second": 4.089840567524938,
+      "max_tokens_per_second": 4.112757211388897,
+      "median_first_token_seconds": 7.13528734999818,
+      "median_switch_microseconds": 2.7000023692380637,
+      "cache_allocator": "none"
+    },
+    {
+      "tag": "mixed_ans_none0",
+      "label": "ANS, страницы 16 КиБ",
+      "dxgi_local_bytes": 4160749568,
+      "owned_bytes": 3790724939,
+      "saving_percent": 23.10077519379845,
+      "median_tokens_per_second": 2.4127696166649097,
+      "min_tokens_per_second": 2.40825349938121,
+      "max_tokens_per_second": 2.41435406974832,
+      "median_first_token_seconds": 12.06490069999927,
+      "median_switch_microseconds": 2.70000055024866,
+      "cache_allocator": "none"
+    },
+    {
+      "tag": "mixed_ans_4k_none0",
+      "label": "ANS, страницы 4 КиБ",
+      "dxgi_local_bytes": 4227858432,
+      "owned_bytes": 3857477408,
+      "saving_percent": 21.86046511627907,
+      "median_tokens_per_second": 3.268715597622143,
+      "min_tokens_per_second": 3.2521954864733824,
+      "max_tokens_per_second": 3.2723867427318556,
+      "median_first_token_seconds": 8.944961200000762,
+      "median_switch_microseconds": 2.950000634882599,
+      "cache_allocator": "none"
+    },
+    {
+      "tag": "mixed_ans_native256",
+      "label": "ANS 16 КиБ + native-кэш 256 МиБ¹",
+      "dxgi_local_bytes": 4582277120,
+      "owned_bytes": 4059092737,
+      "saving_percent": 15.310077519379849,
+      "median_tokens_per_second": 2.5635176669174733,
+      "min_tokens_per_second": 2.5587164801744464,
+      "max_tokens_per_second": 2.56523919098776,
+      "median_first_token_seconds": 11.295825400000467,
+      "median_switch_microseconds": 2.7999994927085936,
+      "cache_allocator": "individual_allocations"
+    },
+    {
+      "tag": "mixed_ans_fp16256",
+      "label": "ANS 16 КиБ + FP16-кэш 256 МиБ¹",
+      "dxgi_local_bytes": 4422893568,
+      "owned_bytes": 4052868939,
+      "saving_percent": 18.255813953488374,
+      "median_tokens_per_second": 2.4545311418064717,
+      "min_tokens_per_second": 2.440744480975072,
+      "max_tokens_per_second": 2.461195981590923,
+      "median_first_token_seconds": 11.843214599997737,
+      "median_switch_microseconds": 2.7999994927085936,
+      "cache_allocator": "individual_allocations"
+    },
+    {
+      "tag": "original_none0_graph",
+      "label": "Исходная Q4_K_M + CUDA Graphs",
+      "dxgi_local_bytes": 5431623680,
+      "owned_bytes": 5047964940,
+      "saving_percent": -0.3875968992248069,
+      "median_tokens_per_second": 4.211494455932031,
+      "min_tokens_per_second": 4.192896118300726,
+      "max_tokens_per_second": 4.219489244769459,
+      "median_first_token_seconds": 6.987957799998185,
+      "median_switch_microseconds": 2.749999111983925,
+      "cache_allocator": "none"
+    },
+    {
+      "tag": "mixed_native_none0_graph",
+      "label": "Смешанная точность + CUDA Graphs",
+      "dxgi_local_bytes": 4294967296,
+      "owned_bytes": 3854313054,
+      "saving_percent": 20.62015503875969,
+      "median_tokens_per_second": 4.178766295857666,
+      "min_tokens_per_second": 4.169231877213296,
+      "max_tokens_per_second": 4.19413674271733,
+      "median_first_token_seconds": 7.034096999999747,
+      "median_switch_microseconds": 2.6500001695239916,
+      "cache_allocator": "none"
+    },
+    {
+      "tag": "mixed_ans_none0_graph",
+      "label": "ANS 16 КиБ + CUDA Graphs",
+      "dxgi_local_bytes": 4284481536,
+      "owned_bytes": 3790724947,
+      "saving_percent": 20.813953488372093,
+      "median_tokens_per_second": 2.4560228132835027,
+      "min_tokens_per_second": 2.4524318847709883,
+      "max_tokens_per_second": 2.4592164611312706,
+      "median_first_token_seconds": 11.85177350000049,
+      "median_switch_microseconds": 2.749999111983925,
+      "cache_allocator": "none"
+    },
+    {
+      "tag": "mixed_ans_4k_none0_graph",
+      "label": "ANS 4 КиБ + CUDA Graphs",
+      "dxgi_local_bytes": 4351590400,
+      "owned_bytes": 3857477416,
+      "saving_percent": 19.573643410852714,
+      "median_tokens_per_second": 3.327124381377386,
+      "min_tokens_per_second": 3.314006002299102,
+      "max_tokens_per_second": 3.338401752933493,
+      "median_first_token_seconds": 8.790721150000536,
+      "median_switch_microseconds": 3.0000010156072676,
+      "cache_allocator": "single_slab"
+    },
+    {
+      "tag": "mixed_ans_native256_graph",
+      "label": "ANS 16 КиБ + native-кэш 256 МиБ + Graphs²",
+      "dxgi_local_bytes": 4544528384,
+      "owned_bytes": 4059160403,
+      "saving_percent": 16.007751937984494,
+      "median_tokens_per_second": 2.612673209056716,
+      "min_tokens_per_second": 2.6004506015576596,
+      "max_tokens_per_second": 2.6149856070631508,
+      "median_first_token_seconds": 11.095202599999539,
+      "median_switch_microseconds": 2.6999987312592566,
+      "cache_allocator": "single_slab"
+    }
+  ],
+  "cross_codec_generation_exact": {
+    "mixed_native_none0": {
+      "programming": true,
+      "arithmetic": true
+    },
+    "mixed_ans_none0": {
+      "programming": true,
+      "arithmetic": true
+    },
+    "mixed_ans_4k_none0": {
+      "programming": true,
+      "arithmetic": true
+    },
+    "mixed_ans_native256": {
+      "programming": true,
+      "arithmetic": true
+    },
+    "mixed_ans_fp16256": {
+      "programming": true,
+      "arithmetic": true
+    },
+    "mixed_native_none0_graph": {
+      "programming": true,
+      "arithmetic": true
+    },
+    "mixed_ans_none0_graph": {
+      "programming": true,
+      "arithmetic": true
+    },
+    "mixed_ans_4k_none0_graph": {
+      "programming": true,
+      "arithmetic": true
+    },
+    "mixed_ans_native256_graph": {
+      "programming": true,
+      "arithmetic": true
+    }
+  },
+  "lossless_vram_extra_saving_bytes": 58720256,
+  "lossless_vram_extra_saving_percent": 1.391650099403574,
+  "native_llama_median_tokens_per_second": 137.96116770897345,
+  "accounting": "DXGI calling-process local CurrentUsage snapshots after GPU synchronization; explicit allocation ledger includes both profiles, all caches, KV, maps, tables and scratch. Not a continuous transient-peak sampler.",
+  "scope": "Quantization was already lossy; ANS and switching are lossless relative to those fixed profiles. GPU-resident weights with no weight transfers during requests. Experimental batch-one inference, not a production llama.cpp integration."
+}

@@ -1,0 +1,191 @@
+{
+  "status": "completed",
+  "policy": {
+    "version": 1,
+    "name": "protect_programming_relax_knowledge",
+    "protected_domains": [
+      "programming",
+      "arithmetic"
+    ],
+    "relaxed_domains": [
+      "general_knowledge"
+    ],
+    "requested_quantization": "Q3_K",
+    "alternative_test": "Q2_K",
+    "maximum_calibration_accuracy_drop": {
+      "programming": 0.0,
+      "arithmetic": 0.0,
+      "general_knowledge": 0.25
+    },
+    "note": "Bits belong to shared tensor regions, not exclusively to knowledge domains. Requested precision is an allocation preference, subject to cross-domain calibration and holdout validation.",
+    "maximum_protected_regressions": 0
+  },
+  "regression_test_passed": true,
+  "profiles": {
+    "Q3_original": {
+      "accepted_by_config": false,
+      "violations": [
+        "arithmetic/calibration: 1 protected regressions"
+      ],
+      "metrics": {
+        "programming": {
+          "calibration": {
+            "n": 16,
+            "lost": 0,
+            "gained": 0,
+            "accuracy_drop": 0.0
+          },
+          "heldout": {
+            "n": 16,
+            "lost": 0,
+            "gained": 1,
+            "accuracy_drop": -0.0625
+          }
+        },
+        "arithmetic": {
+          "calibration": {
+            "n": 16,
+            "lost": 1,
+            "gained": 1,
+            "accuracy_drop": 0.0
+          },
+          "heldout": {
+            "n": 16,
+            "lost": 0,
+            "gained": 1,
+            "accuracy_drop": -0.0625
+          }
+        },
+        "general_knowledge": {
+          "calibration": {
+            "n": 16,
+            "lost": 1,
+            "gained": 0,
+            "accuracy_drop": 0.0625
+          },
+          "heldout": {
+            "n": 16,
+            "lost": 1,
+            "gained": 0,
+            "accuracy_drop": 0.0625
+          }
+        }
+      },
+      "protected_regressions_total": 1,
+      "zero_protected_regressions": false,
+      "scope": "Only the supplied questions. Does not certify an entire knowledge domain."
+    },
+    "Q2_same_regions": {
+      "accepted_by_config": false,
+      "violations": [
+        "programming/heldout: 1 protected regressions",
+        "arithmetic/calibration: 1 protected regressions",
+        "arithmetic/heldout: 2 protected regressions"
+      ],
+      "metrics": {
+        "programming": {
+          "calibration": {
+            "n": 16,
+            "lost": 0,
+            "gained": 0,
+            "accuracy_drop": 0.0
+          },
+          "heldout": {
+            "n": 16,
+            "lost": 1,
+            "gained": 1,
+            "accuracy_drop": 0.0
+          }
+        },
+        "arithmetic": {
+          "calibration": {
+            "n": 16,
+            "lost": 1,
+            "gained": 1,
+            "accuracy_drop": 0.0
+          },
+          "heldout": {
+            "n": 16,
+            "lost": 2,
+            "gained": 2,
+            "accuracy_drop": 0.0
+          }
+        },
+        "general_knowledge": {
+          "calibration": {
+            "n": 16,
+            "lost": 0,
+            "gained": 0,
+            "accuracy_drop": 0.0
+          },
+          "heldout": {
+            "n": 16,
+            "lost": 0,
+            "gained": 0,
+            "accuracy_drop": 0.0
+          }
+        }
+      },
+      "protected_regressions_total": 4,
+      "zero_protected_regressions": false,
+      "scope": "Only the supplied questions. Does not certify an entire knowledge domain."
+    },
+    "Q3_strict_selection": {
+      "accepted_by_config": false,
+      "violations": [
+        "programming/heldout: 1 protected regressions",
+        "arithmetic/calibration: accuracy drop 0.0625 > 0.0",
+        "arithmetic/calibration: 1 protected regressions",
+        "arithmetic/heldout: accuracy drop 0.125 > 0.0",
+        "arithmetic/heldout: 2 protected regressions"
+      ],
+      "metrics": {
+        "programming": {
+          "calibration": {
+            "n": 16,
+            "lost": 0,
+            "gained": 1,
+            "accuracy_drop": -0.0625
+          },
+          "heldout": {
+            "n": 16,
+            "lost": 1,
+            "gained": 2,
+            "accuracy_drop": -0.0625
+          }
+        },
+        "arithmetic": {
+          "calibration": {
+            "n": 16,
+            "lost": 1,
+            "gained": 0,
+            "accuracy_drop": 0.0625
+          },
+          "heldout": {
+            "n": 16,
+            "lost": 2,
+            "gained": 0,
+            "accuracy_drop": 0.125
+          }
+        },
+        "general_knowledge": {
+          "calibration": {
+            "n": 16,
+            "lost": 1,
+            "gained": 0,
+            "accuracy_drop": 0.0625
+          },
+          "heldout": {
+            "n": 16,
+            "lost": 1,
+            "gained": 0,
+            "accuracy_drop": 0.0625
+          }
+        }
+      },
+      "protected_regressions_total": 4,
+      "zero_protected_regressions": false,
+      "scope": "Only the supplied questions. Does not certify an entire knowledge domain."
+    }
+  }
+}

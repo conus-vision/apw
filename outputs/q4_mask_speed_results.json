@@ -1,0 +1,120 @@
+{
+  "status": "completed",
+  "source": "blk.15.ffn_down.weight",
+  "source_bytes": 33030144,
+  "repetitions": 3,
+  "scope": "CPU complete native-byte restoration from already resident compressed bytes; no disk, transfer, model inference or GPU kernels.",
+  "results": [
+    {
+      "name": "direct_rans",
+      "bytes": 30792463,
+      "saving_pct": 6.774663168286521,
+      "decode_seconds": [
+        0.4870386000002327,
+        0.48813160000008793,
+        0.4887266000005184
+      ],
+      "median_seconds": 0.48813160000008793,
+      "bit_exact": true
+    },
+    {
+      "name": "code_masks_kind1_k1",
+      "bytes": 31313596,
+      "saving_pct": 5.19691346183656,
+      "decode_seconds": [
+        0.7785284999999931,
+        0.7681830999999875,
+        0.7772969999996349
+      ],
+      "median_seconds": 0.7772969999996349,
+      "bit_exact": true,
+      "groups": 1,
+      "mask_kind": "zstd_bitmaps"
+    },
+    {
+      "name": "code_masks_kind1_k15",
+      "bytes": 33898479,
+      "saving_pct": -2.6289167858305484,
+      "decode_seconds": [
+        1.8074312999997346,
+        1.7897670000002108,
+        1.80083680000007
+      ],
+      "median_seconds": 1.80083680000007,
+      "bit_exact": true,
+      "groups": 15,
+      "mask_kind": "zstd_bitmaps"
+    },
+    {
+      "name": "code_masks_kind2_k1",
+      "bytes": 30792590,
+      "saving_pct": 6.774278671022449,
+      "decode_seconds": [
+        1.1147132000005513,
+        1.0978696000001946,
+        1.135142299999643
+      ],
+      "median_seconds": 1.1147132000005513,
+      "bit_exact": true,
+      "groups": 1,
+      "mask_kind": "conditional_rans_masks"
+    },
+    {
+      "name": "code_masks_kind2_k15",
+      "bytes": 30792560,
+      "saving_pct": 6.774369497147815,
+      "decode_seconds": [
+        4.28061660000003,
+        4.222722099999373,
+        4.241641800000252
+      ],
+      "median_seconds": 4.241641800000252,
+      "bit_exact": true,
+      "groups": 15,
+      "mask_kind": "conditional_rans_masks"
+    },
+    {
+      "name": "numeric_masks_k1",
+      "bytes": 30797332,
+      "saving_pct": 6.759922088138637,
+      "decode_seconds": [
+        0.7132224999995742,
+        0.7195738999998866,
+        0.6956067000000985
+      ],
+      "median_seconds": 0.7132224999995742,
+      "bit_exact": true,
+      "groups": 1,
+      "removed_values": 3287
+    },
+    {
+      "name": "numeric_masks_k4",
+      "bytes": 30810985,
+      "saving_pct": 6.7185871184818335,
+      "decode_seconds": [
+        0.9533162999996421,
+        0.9536213999999745,
+        0.927773100000195
+      ],
+      "median_seconds": 0.9533162999996421,
+      "bit_exact": true,
+      "groups": 4,
+      "removed_values": 12077
+    },
+    {
+      "name": "numeric_masks_k32",
+      "bytes": 30932894,
+      "saving_pct": 6.349503047882566,
+      "decode_seconds": [
+        3.359031899999536,
+        3.3056539999997767,
+        3.2949088999994274
+      ],
+      "median_seconds": 3.3056539999997767,
+      "bit_exact": true,
+      "groups": 32,
+      "removed_values": 89407
+    }
+  ],
+  "native_memory_copy_median_seconds": 0.003993799999989278
+}

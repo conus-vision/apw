@@ -1,0 +1,291 @@
+{
+  "config": {
+    "adapters": [
+      "${APW_PROFILES}/recovery_adapter_r8.gguf",
+      "${APW_PROFILES}/expert_adapter_r8.gguf"
+    ],
+    "context": 512,
+    "model": "${APW_MODEL}",
+    "new_tokens": 16,
+    "requests": [
+      {
+        "id": "0_programming",
+        "profile": 0,
+        "tokens": [
+          128000,
+          128006,
+          882,
+          128007,
+          271,
+          8144,
+          264,
+          13325,
+          734,
+          430,
+          4780,
+          279,
+          2694,
+          315,
+          279,
+          32440,
+          315,
+          264,
+          1160,
+          315,
+          5219,
+          13,
+          83017,
+          1268,
+          433,
+          4375,
+          13,
+          128009,
+          128006,
+          78191,
+          128007,
+          271
+        ]
+      },
+      {
+        "id": "0_arithmetic",
+        "profile": 1,
+        "tokens": [
+          128000,
+          128006,
+          882,
+          128007,
+          271,
+          849,
+          21435,
+          1268,
+          311,
+          11294,
+          220,
+          868,
+          3346,
+          315,
+          220,
+          8273,
+          11,
+          1243,
+          1501,
+          264,
+          2132,
+          3187,
+          449,
+          2204,
+          5219,
+          13,
+          128009,
+          128006,
+          78191,
+          128007,
+          271
+        ]
+      }
+    ],
+    "stop_eos": false
+  },
+  "load_seconds": 3.8768259,
+  "loaded": {
+    "ans_tables": 0,
+    "dxgi_status": 0,
+    "host_decode_enqueues": 0,
+    "host_mat_enqueues": 0,
+    "host_private_bytes": 4821389312,
+    "host_working_set": 2643845120,
+    "local_budget": 22900899840,
+    "local_used": 4278190080,
+    "nonlocal_used": 85983232,
+    "sidecar_resident": 1401587712,
+    "sidecar_tensors": 80,
+    "sidecar_uploaded": 1401587712
+  },
+  "runs": [
+    {
+      "decode_s": 0.1630201,
+      "decode_steps": 15,
+      "first_token_s": 0.1131684,
+      "first_top": [
+        {
+          "id": 8586,
+          "logit": 24.48482894897461
+        },
+        {
+          "id": 334,
+          "logit": 20.67365264892578
+        },
+        {
+          "id": 755,
+          "logit": 19.803604125976562
+        },
+        {
+          "id": 567,
+          "logit": 19.05793571472168
+        },
+        {
+          "id": 791,
+          "logit": 18.275110244750977
+        },
+        {
+          "id": 2,
+          "logit": 17.203699111938477
+        },
+        {
+          "id": 39314,
+          "logit": 17.19409942626953
+        },
+        {
+          "id": 32,
+          "logit": 16.90243148803711
+        },
+        {
+          "id": 475,
+          "logit": 16.38385581970215
+        },
+        {
+          "id": 14711,
+          "logit": 16.129934310913086
+        }
+      ],
+      "id": "0_programming",
+      "input_tokens": 32,
+      "memory": {
+        "ans_tables": 0,
+        "dxgi_status": 0,
+        "host_decode_enqueues": 0,
+        "host_mat_enqueues": 400,
+        "host_private_bytes": 5444939776,
+        "host_working_set": 2931580928,
+        "local_budget": 22900899840,
+        "local_used": 4464836608,
+        "nonlocal_used": 88080384,
+        "sidecar_resident": 1401587712,
+        "sidecar_tensors": 80,
+        "sidecar_uploaded": 1401587712
+      },
+      "profile": 0,
+      "switch_s": 0.0002771,
+      "text": "Here is a Python function that returns the sum of the squares of a list of",
+      "tokens": [
+        8586,
+        374,
+        264,
+        13325,
+        734,
+        430,
+        4780,
+        279,
+        2694,
+        315,
+        279,
+        32440,
+        315,
+        264,
+        1160,
+        315
+      ],
+      "tokens_per_second": 92.01319346510031
+    },
+    {
+      "decode_s": 0.1560577,
+      "decode_steps": 15,
+      "first_token_s": 0.0728802,
+      "first_top": [
+        {
+          "id": 1271,
+          "logit": 27.339187622070312
+        },
+        {
+          "id": 868,
+          "logit": 21.522476196289062
+        },
+        {
+          "id": 5451,
+          "logit": 20.5623722076416
+        },
+        {
+          "id": 334,
+          "logit": 19.27501106262207
+        },
+        {
+          "id": 791,
+          "logit": 18.347145080566406
+        },
+        {
+          "id": 998,
+          "logit": 18.112937927246094
+        },
+        {
+          "id": 8586,
+          "logit": 17.673297882080078
+        },
+        {
+          "id": 48966,
+          "logit": 16.656692504882812
+        },
+        {
+          "id": 16,
+          "logit": 16.526512145996094
+        },
+        {
+          "id": 2,
+          "logit": 16.392581939697266
+        }
+      ],
+      "id": "0_arithmetic",
+      "input_tokens": 31,
+      "memory": {
+        "ans_tables": 0,
+        "dxgi_status": 0,
+        "host_decode_enqueues": 0,
+        "host_mat_enqueues": 640,
+        "host_private_bytes": 5457956864,
+        "host_working_set": 2944593920,
+        "local_budget": 22900899840,
+        "local_used": 4473225216,
+        "nonlocal_used": 88080384,
+        "sidecar_resident": 1401587712,
+        "sidecar_tensors": 80,
+        "sidecar_uploaded": 1401587712
+      },
+      "profile": 1,
+      "switch_s": 0.0002939,
+      "text": "To calculate 15 percent of 240, you can follow these steps:\n\n1",
+      "tokens": [
+        1271,
+        11294,
+        220,
+        868,
+        3346,
+        315,
+        220,
+        8273,
+        11,
+        499,
+        649,
+        1833,
+        1521,
+        7504,
+        1473,
+        16
+      ],
+      "tokens_per_second": 96.11829470766261
+    }
+  ],
+  "status": "completed",
+  "warmed": {
+    "ans_tables": 0,
+    "dxgi_status": 0,
+    "host_decode_enqueues": 0,
+    "host_mat_enqueues": 160,
+    "host_private_bytes": 5399887872,
+    "host_working_set": 2815979520,
+    "local_budget": 22900899840,
+    "local_used": 4454350848,
+    "nonlocal_used": 88080384,
+    "sidecar_resident": 1401587712,
+    "sidecar_tensors": 80,
+    "sidecar_uploaded": 1401587712
+  }
+}
