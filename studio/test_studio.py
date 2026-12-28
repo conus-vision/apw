@@ -12,7 +12,7 @@ import numpy as np
 
 from . import engine, formats
 from .planner import (DEFAULT, DOMAINS, FFN_BYTES, GROUPS, HERE, PACKET_OVERHEAD,
-                      SIZES, SOURCE_BYTES, allocate, plan, read)
+                      SIZES, SOURCE_BYTES, allocate, plan, plan_alternatives, read)
 from .server import Jobs
 
 
@@ -36,6 +36,25 @@ class Planning(unittest.TestCase):
             bits = allocate(costs, goal)
             self.assertGreaterEqual(saving(bits), goal)
             self.assertEqual(error(bits), min(error(b) for b in all_options if saving(b) >= goal))
+        q3_options = list(itertools.product((3, 4), repeat=4))
+        for goal in range(69):
+            bits = allocate(costs, goal, min_bits=3)
+            self.assertNotIn(2, bits)
+            self.assertGreaterEqual(saving(bits), goal)
+            self.assertEqual(error(bits), min(error(b) for b in q3_options if saving(b) >= goal))
+
+    def test_min_bits_guardrail_and_warnings(self):
+        low = plan({"saving": 1})
+        self.assertGreater(low["counts"]["2"], 0)
+        self.assertTrue(any("Q2_K" in w for w in low["warnings"]))
+        safe = plan({"saving": 1, "min_bits": 3})
+        self.assertEqual(safe["counts"]["2"], 0)
+        self.assertFalse(any("Q2_K" in w for w in safe["warnings"]))
+        alts = plan_alternatives({"saving": 8})
+        self.assertIsNotNone(alts["q3_only"])
+        self.assertEqual(alts["q3_only"]["counts"]["2"], 0)
+        self.assertGreater(alts["mixed"]["counts"]["2"], 0)
+        self.assertIsNone(plan_alternatives({"saving": 20})["q3_only"])
 
     def test_sizes_priorities_and_reproducibility(self):
         self.assertEqual(plan({}), plan(DEFAULT))

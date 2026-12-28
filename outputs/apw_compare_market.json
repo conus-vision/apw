@@ -1,0 +1,1738 @@
+{
+  "author": "Volodymyr Moskvin, Conus Vision · info@conus.vision",
+  "model": "Llama 3.1 8B Instruct Q4_K_M",
+  "reference": "Q4_K_M F32 KV, FA off",
+  "hardware": "RTX 4090",
+  "units": "bytes, tok/s, TTFT ms, nats",
+  "protocol": "All except ref use Q8_0 KV, FA on. 5 x 1024+128 at ctx8192. Separately, 4 x 128 forced positions at ctx512. Quiz = highest letter logit among A/B/C/D per item in apw_compare_questions.json. Changes vs stock.",
+  "rows": {
+    "catalog_bf16": {
+      "name": "Public BF16",
+      "disk": 16068891296,
+      "raw": {
+        "repeat": "b83a3b6a80c0ce1730fbe4cb5883a0a704ea2f7b7ced51a54eb49ba2874ce2cd",
+        "tf": "df932a159813eca5c4b28b35673d1b7f531807fe8a042c936cfcba00cb2a02ca",
+        "quiz": "d2bab19fdc4e32068a0916f20e045658838383fe4dc93b0e4b7b51d993ae2978"
+      },
+      "peak": 17345544192,
+      "decode": {
+        "samples": [
+          50.23435115907854,
+          50.427886573626814,
+          50.68484403435395,
+          50.1036079489729,
+          50.58186066768454
+        ],
+        "median": 50.427886573626814,
+        "minimum": 50.1036079489729,
+        "maximum": 50.68484403435395
+      },
+      "ttft": {
+        "samples": [
+          233.65050000000002,
+          130.00310000000002,
+          129.63230000000001,
+          129.904,
+          128.60840000000002
+        ],
+        "median": 129.904,
+        "minimum": 128.60840000000002,
+        "maximum": 233.65050000000002
+      },
+      "kl_windows": [
+        0.04277466995365132,
+        0.031033213486844808,
+        0.034298878624994825,
+        0.03131745218476131
+      ],
+      "kl": 0.034856053562563064,
+      "nll": 3.7601920469343106,
+      "top1": 447,
+      "quiz": {
+        "correct": 195,
+        "lost": 24,
+        "gained": 25,
+        "by_domain": {
+          "SQL": {
+            "correct": 46,
+            "lost": 3,
+            "gained": 6
+          },
+          "Python": {
+            "correct": 44,
+            "lost": 2,
+            "gained": 6
+          },
+          "Arithmetic": {
+            "correct": 33,
+            "lost": 12,
+            "gained": 2
+          },
+          "Ordering": {
+            "correct": 72,
+            "lost": 7,
+            "gained": 11
+          }
+        },
+        "passed": "10000011000001100001110111101111000011000111100100000110011111000101111000000100001011000000100010101100000000010110101011011111001001110000000000000100011000100100001101001010010010111100010100100010111010001100001111010011000000100111100000101000001010101111011000001011000110011000000110110111000001000000000011100000000001100000110000000001100001000001001001001110010011001100000111000101011000001100010100011000001011010010100000010001100110010001011101000010000110000001100100110000101110011111000100000110",
+        "letters": {
+          "C": 53,
+          "A": 352,
+          "B": 67,
+          "D": 40
+        },
+        "predictions": "CAAAAAAAABAABDAAAAACCDAAADAADAAAAAAACAABBBCABACADAAAABAAAADADAAAADABBBBACBAABAAAAACADAABAAABCAAADADBAABAABAAAAAAADAAAACACCACDACAACAAABDAADAAAAACCAABAAAAAAAADDBACCAABCDBAAAAAAAAAABACAAACAAAAAAAABAAAAAADABAAAAADBAAACAADAAAAAABAAADAAAABAACAABAAAAAAAAACCAAAACCABAAACACDAAADCAAACAAABDAAAAABCABBABBBAABAABAABAAAADADAAAAAAAAAAAADABAABDADAAABAAADAAAABCAACAAAAAABABACABAAAAAAAACADADDBAACBBAAABCBAAAADCABAAAAAAAAAAAAACAAAAAAAAAACCAACBAADBBACAABAAABBBAAADCAAAAAAAAAADACAAAAAAAAACCACBACACDAAAAAADAABAAACABBAAABAAAAAAAAAABAAA"
+      },
+      "short": {
+        "correct": 199,
+        "lost": 26,
+        "gained": 29,
+        "by_domain": {
+          "SQL": {
+            "correct": 49,
+            "lost": 5,
+            "gained": 7
+          },
+          "Python": {
+            "correct": 20,
+            "lost": 9,
+            "gained": 9
+          },
+          "Arithmetic": {
+            "correct": 65,
+            "lost": 5,
+            "gained": 9
+          },
+          "Ordering": {
+            "correct": 65,
+            "lost": 7,
+            "gained": 4
+          }
+        },
+        "passed": "00000001000101100010001110100001100000011111100011001100011010110101111001000010001010010000100011100010001000000010100011110000010001110000000000001011000001111000101100000110001010101111000010100101101110000101101101010100100101010101000000001000001000101111110101000010000010110100101010010000010000100000101110010011000101001110011101010111010000000001000000011100000100101010001111101000111010111100100000100101000101000101101001010011110011100001000100010110100110001001001010110100001000001010100110001000",
+        "unfinished": 16,
+        "sha256": "81a869e3a774e1d30b4a3ae30e1f193f0337fa6b4316152849d37fc1448fc84a"
+      }
+    },
+    "aligned_bf16": {
+      "name": "BF16 + RoPE",
+      "disk": 16068891584,
+      "raw": {
+        "repeat": "0f4c252f7afd561cdc66099b9bd25f151b00307584527341e681426f2e56b2ff",
+        "tf": "9ddd19383dfd33741d8732752548d918d9b78a56d08654e59509cfab69a0d67b",
+        "quiz": "d37379a65d75da710404178affdc863f8a895c98437ceb0146df80b67ec08069"
+      },
+      "peak": 17345544192,
+      "decode": {
+        "samples": [
+          50.662467612421906,
+          50.694081813222724,
+          50.84922408288119,
+          50.35731289096059,
+          50.88749188254349
+        ],
+        "median": 50.694081813222724,
+        "minimum": 50.35731289096059,
+        "maximum": 50.88749188254349
+      },
+      "ttft": {
+        "samples": [
+          169.62550000000002,
+          128.0704,
+          128.1449,
+          131.76489999999998,
+          129.6223
+        ],
+        "median": 129.6223,
+        "minimum": 128.0704,
+        "maximum": 169.62550000000002
+      },
+      "kl_windows": [
+        0.04118559037693651,
+        0.029544619757749056,
+        0.03360395206950786,
+        0.029535161975793485
+      ],
+      "kl": 0.033467331044996725,
+      "nll": 3.7587194815559073,
+      "top1": 454,
+      "quiz": {
+        "correct": 194,
+        "lost": 23,
+        "gained": 23,
+        "by_domain": {
+          "SQL": {
+            "correct": 44,
+            "lost": 3,
+            "gained": 4
+          },
+          "Python": {
+            "correct": 43,
+            "lost": 2,
+            "gained": 5
+          },
+          "Arithmetic": {
+            "correct": 34,
+            "lost": 11,
+            "gained": 2
+          },
+          "Ordering": {
+            "correct": 73,
+            "lost": 7,
+            "gained": 12
+          }
+        },
+        "passed": "10000011000000100001100111101111000011000111101100000110011111000101111000001100001011000000100010101100000000010110101011011111001001110000000000000100011000100100001101001010010000111100010100100010111010001100001111010011000000100111100000101000001010101111011000001011000110011000000110110111000001000000000011100000000001100000110000000001100001000001001001001110010011001100000110000101011000001100010100011000001011010010100000010011100110010001011101000010000110000001100100110000101110011111000100000110",
+        "letters": {
+          "C": 50,
+          "A": 360,
+          "B": 64,
+          "D": 38
+        },
+        "predictions": "CAAAAAAAABAABAAAAAACCAAAADAADAAAAAAACAABBBCABAAADAAAABAAAADADAAAADABBBBACBAADAAAAACADAABAAABCAAADADBAABAABAAAAAAADAAAACACCACDACAACAAABDAADAAAAACCAABAAAAAAAADDBACCAABCDBAAAAAAAAAABAAAAACAAAAAAAABAAAAAADABAAAAADBAAACAADAAAAAABAAADAAAABAACAABAAAAAAAAACCAAAACCABAAACACDAAADCAAACAAABDAAAAABCABBABBBAABAABAABAAAAAADAAAAAAAAAAAADABAABDADAAABAAADAAAAACAACAAAAAABABACABAAAAAAAACADADDBAACBBAAABCAAAAADCABAAAAAAAAAAAAACAAAAAAAAAACCAACBAADBBACAABAAABABAAADCAAAAAAAAAADACAAAAAAAAACCABBACACDAAAAAADAABAAACABBAAABAAAAAAAAAABAAA"
+      },
+      "short": {
+        "correct": 201,
+        "lost": 24,
+        "gained": 29,
+        "by_domain": {
+          "SQL": {
+            "correct": 49,
+            "lost": 4,
+            "gained": 6
+          },
+          "Python": {
+            "correct": 21,
+            "lost": 9,
+            "gained": 10
+          },
+          "Arithmetic": {
+            "correct": 65,
+            "lost": 5,
+            "gained": 9
+          },
+          "Ordering": {
+            "correct": 66,
+            "lost": 6,
+            "gained": 4
+          }
+        },
+        "passed": "00000001000101100010001110100001100000011111100011001100011010110101111001000010001010010000100011100010001000000110100011110000010001110000000000001011000001111000101110001110001010101111000010100001101110000101101101010100100101010101000000001000001000101111110101000010000010110100101010010000010000100000101110010011000101001110011101010111010000000001000000011100000100101010001111101000111010111100100000100101000101000101101001010011110011100001000100010110100110001001001010010100001000001010100110001010",
+        "unfinished": 18,
+        "sha256": "ef5c1cb28074354381c8184eca39058584cb30025d28f93f883feed7bf3d4a50"
+      }
+    },
+    "ref": {
+      "name": "Q4_K_M · F32 KV",
+      "disk": 4920738944,
+      "raw": {
+        "repeat": "93dce7a1d96756b660eecaca8cf1eff8e4da361b86cabf51e8503c1a81a3eeb1",
+        "tf": "be56974c2bd6c46eea84ddf9ae17e2e8df6d937d79fbf4aba682ca6f2b019379",
+        "quiz": "7436400e3ad560798c1a64a5eb1705969e8c84ce45f8eefcb44909be2c0bbf63"
+      },
+      "peak": 8082423808,
+      "decode": {
+        "samples": [
+          117.79300430129967,
+          123.8586715991676,
+          123.61869492336955,
+          121.84405898442114,
+          123.72286584632238
+        ],
+        "median": 123.61869492336955,
+        "minimum": 117.79300430129967,
+        "maximum": 123.8586715991676
+      },
+      "ttft": {
+        "samples": [
+          208.4331,
+          118.23599999999999,
+          113.7887,
+          116.74629999999999,
+          116.9278
+        ],
+        "median": 116.9278,
+        "minimum": 113.7887,
+        "maximum": 208.4331
+      },
+      "kl_windows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "kl": 0,
+      "nll": 3.8224620420864337,
+      "top1": 512,
+      "quiz": {
+        "correct": 198,
+        "lost": 9,
+        "gained": 13,
+        "by_domain": {
+          "SQL": {
+            "correct": 45,
+            "lost": 1,
+            "gained": 3
+          },
+          "Python": {
+            "correct": 42,
+            "lost": 0,
+            "gained": 2
+          },
+          "Arithmetic": {
+            "correct": 42,
+            "lost": 5,
+            "gained": 4
+          },
+          "Ordering": {
+            "correct": 69,
+            "lost": 3,
+            "gained": 4
+          }
+        },
+        "passed": "10001011000000100001110110101111000011001111100110000110011111000100111000001100011011000001000010100100000000110110100011010101001001110000000000000100011000100100001101001010010010111100010100100010111110001101001101010111000000110111100000101110001010100111010000001111000110011000000110101111000001000000100111100000000001110000110000100001100001000011001001001110010011001000000111000101011000001100010100011000001011010010100000000001100111010000011001001010000110000001000100110000101110011101000100000010",
+        "letters": {
+          "C": 70,
+          "A": 329,
+          "B": 70,
+          "D": 43
+        },
+        "predictions": "CAAACAAAABAABAAAAAACCDCAAAAADAAAAAAACAAADBCABADACAACABAAAADADAAABDAABBBACBADDAAAABCADAABAAADAAAADADACABAABAAAADAADAAAABACCBCAAAAACAAABDAADAAAAACCDACAAAAAAACDDBACCAABCDBCADAAAAAAACACAAACAAAAAAAABAAAAAADABDAAAADBABDCAACAAAACABAAADAAACBAACAABAAAAAABCACCAAAACCBBAAACCCBAAADDAAAADAABCAAAAABCABBABAAAABAABAABAAAADABAABAAAAAAAAADABAABCADAAABAAADBAACACAACAAAAABBDBACABAAACAAAACADADDBAAABAAAABCBAAAADCABAAAAAAAAAAAAACAAAAAAAAAACCAADBBADBBACAABABABBBAAADCCCAAAACAAACACAACAAAAAACCACAACACCAAAAAADAABAAACABBAAABCAAAAAAAABBBAA"
+      },
+      "short": {
+        "correct": 201,
+        "lost": 8,
+        "gained": 13,
+        "by_domain": {
+          "SQL": {
+            "correct": 46,
+            "lost": 3,
+            "gained": 2
+          },
+          "Python": {
+            "correct": 23,
+            "lost": 2,
+            "gained": 5
+          },
+          "Arithmetic": {
+            "correct": 61,
+            "lost": 2,
+            "gained": 2
+          },
+          "Ordering": {
+            "correct": 71,
+            "lost": 1,
+            "gained": 4
+          }
+        },
+        "passed": "00000101100001100010011010100001100000001111100010000000011101100101111001000010001011010011100111100010000000000110100011110000010001110000000000011011000001111000101100000110001001001111000010100001101010000100101001010101100101010101000000001001001000111111110101000000000010110110101010010000010000100000101111010010000000001110011101000111010000001001000000011110101100001010001111110000011110010101100000100101010101010101101001010111100011100001000100010100100110001001001000110100001100001000101110001011",
+        "unfinished": 9,
+        "sha256": "9cd15f64ec8b1cd30f23df3fa02218895d6fc5f1adb6d96505f3b087715c2f27"
+      }
+    },
+    "stock": {
+      "name": "Q4_K_M",
+      "disk": 4920738944,
+      "raw": {
+        "repeat": "94777c3a21f513587d511b4b6de58822d517a3f5752918ff0e32678b207ad790",
+        "tf": "fa56ef43a74f7ae73000dc76e1758d413cc7f05880c01120dc77207674e49ff7",
+        "quiz": "13ef77a28eb7ce5d8b7f251302de97c6d914af34cd6cfbe266a9cf90ab84a953"
+      },
+      "peak": 6178209792,
+      "decode": {
+        "samples": [
+          131.57575748785203,
+          133.36594323168362,
+          133.09112843880752,
+          130.62047295924796,
+          132.87564126883055
+        ],
+        "median": 132.87564126883055,
+        "minimum": 130.62047295924796,
+        "maximum": 133.36594323168362
+      },
+      "ttft": {
+        "samples": [
+          111.2436,
+          102.5706,
+          103.7863,
+          102.89059999999999,
+          104.9618
+        ],
+        "median": 103.7863,
+        "minimum": 102.5706,
+        "maximum": 111.2436
+      },
+      "kl_windows": [
+        0.000942459999355656,
+        0.001049936619523117,
+        0.0009315620969461627,
+        0.0008107058131297626
+      ],
+      "kl": 0.0009336661322386746,
+      "nll": 3.824433339204981,
+      "top1": 505,
+      "quiz": {
+        "correct": 194,
+        "lost": 0,
+        "gained": 0,
+        "by_domain": {
+          "SQL": {
+            "correct": 43,
+            "lost": 0,
+            "gained": 0
+          },
+          "Python": {
+            "correct": 40,
+            "lost": 0,
+            "gained": 0
+          },
+          "Arithmetic": {
+            "correct": 43,
+            "lost": 0,
+            "gained": 0
+          },
+          "Ordering": {
+            "correct": 68,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        "passed": "10000011000010100001110110101111000011000111100110000110011111000100111000001100001011000001000010110100000000010110100011010101001001110000000000100100011000100100001111001010010000111100010000100010110111001101001101010111000000010111100000101010001010101111010000001111000110011000000110101111000001000000000111100010000001110000110000100001100001000011001001001110010011001000000100000101011000001100010100011000001011000010100000000011100111010000011001001010000110000001000100110010101110011101000100000010",
+        "letters": {
+          "C": 70,
+          "A": 330,
+          "D": 47,
+          "B": 65
+        },
+        "predictions": "CAAADAAAABAADAAAAAACCDCAAAAADAAAAAAACAABBBCABADACAACABAAAADADAAABDAABBBACBADDAAAAACADAABAAADAAAADADCCABAABAAAAAAADAAAABACCBCAAAAACAAABDAAAAAAAACCDDCAAAAAAACDDBACCAABCDBBADAAAAAAACAAAAACAAAAAABABAAAAAADACDACAADBABDCAACAAAACABAAADAADCBAACADBAAAAAAACACCAAAACCABAAACCCBAAADDAAAADAABDAAAAABCABBABAAAABABBAABAAAADADAABAAAAAACAADABAABCADAAABAAADBAACACAACAAAAAABDBACABAAACAAAACADADDBAAABAAAABAAAAAADCABAAAAAAAAAAAAACAAAAAAAAAACCAACABADBBACAABABABABAAADCCCAAAACAAACACAACCAAAAACCABBACACCAAAAAADADAAAACABBAAABCAAAAAAAAABBAA"
+      },
+      "short": {
+        "correct": 196,
+        "lost": 0,
+        "gained": 0,
+        "by_domain": {
+          "SQL": {
+            "correct": 47,
+            "lost": 0,
+            "gained": 0
+          },
+          "Python": {
+            "correct": 20,
+            "lost": 0,
+            "gained": 0
+          },
+          "Arithmetic": {
+            "correct": 61,
+            "lost": 0,
+            "gained": 0
+          },
+          "Ordering": {
+            "correct": 68,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        "passed": "00000001000001100010011010100001100000001111100010000000011101100101111001000010001011010011100111100010000000000100100011110000010001110000000000001011000001111000101100000110001001101111000010100001101010000001101101010101100101010001000000001001001000111111110101000010100010110100101010010000010000100000101110010010000000001110011101000111010000001001000000011100101100001010001011110000011110110101110000100101010101010101101001010111100111100001000100010100100110001001001000010100001000001000101110001010",
+        "unfinished": 10,
+        "sha256": "83b9b9c3c499d2252432f1070052dd80c9c84e4420bd7cf3df8fdb64ee0f4f7d"
+      }
+    },
+    "catalog_Q3_K_M": {
+      "name": "Public Q3_K_M",
+      "disk": 4018922912,
+      "raw": {
+        "repeat": "564c587262b98cf0c834209f78b39af1713cc112ddc08d7a8155343eb5a07937",
+        "tf": "c1583ca02496c72cbdc2fb958f3c9a1a1004ddb2d51969487b647766a316e402",
+        "quiz": "d396fc586eb910e10dfcaf567e8d7d404482cc01c52c6d55fd4e5dc7137c1900"
+      },
+      "peak": 5276434432,
+      "decode": {
+        "samples": [
+          151.04541864378578,
+          151.75373547196963,
+          153.70964925031447,
+          151.40724089035086,
+          153.41223231830404
+        ],
+        "median": 151.75373547196963,
+        "minimum": 151.04541864378578,
+        "maximum": 153.70964925031447
+      },
+      "ttft": {
+        "samples": [
+          190.7787,
+          110.14649999999999,
+          108.9131,
+          107.5748,
+          109.8678
+        ],
+        "median": 109.8678,
+        "minimum": 107.5748,
+        "maximum": 190.7787
+      },
+      "kl_windows": [
+        0.0992039724738957,
+        0.07795051682692575,
+        0.11096817325885493,
+        0.08990591013881416
+      ],
+      "kl": 0.09450714317462264,
+      "nll": 3.861121297676348,
+      "top1": 406,
+      "quiz": {
+        "correct": 167,
+        "lost": 62,
+        "gained": 35,
+        "by_domain": {
+          "SQL": {
+            "correct": 39,
+            "lost": 11,
+            "gained": 7
+          },
+          "Python": {
+            "correct": 43,
+            "lost": 8,
+            "gained": 11
+          },
+          "Arithmetic": {
+            "correct": 33,
+            "lost": 15,
+            "gained": 5
+          },
+          "Ordering": {
+            "correct": 52,
+            "lost": 28,
+            "gained": 12
+          }
+        },
+        "passed": "00000010000000100001100111101100100011010010110000000110001110000101010010000100001001000001100110100100001000000110111010011101001001010100100010000100010000100010001101001010010010111100010000100000110101001100011101010011000000000011101000100000001010100111000000000011010100010010000110110111000001000000100111100010001001110000100000100000000001000001000001000100110001001100000101000001001000001100010100001101001011010000000000000001001100100001001001001000000110000001100110110000100010011101000100000010",
+        "letters": {
+          "B": 124,
+          "A": 257,
+          "C": 77,
+          "D": 54
+        },
+        "predictions": "BACAAAADACAABBAAAAACCAAAADAADABCBBAACABCBDCDBBCBDAACCBAAABDADCAABDABDBDABBBDBAAAAACABAABBAADCAABDADBCABAABBAAAABADAAABCCCDBCDAAAACAAABBAABAACAACDDCBAAAAAABADDBACDCABCDBAABAAAAAAABACAAACAAAAAABABAAAACADACDDCABDBAAABAACAAADBABDAADAACABCACAACBAAAABAAACAAAAACCBBAABBCCBAAABCAAADDACBCADDBABCABBDBBBAABAABAABBBBADBBBBBAAAAAACAADCBAABCADAAACAABDBABABDDACAAAAABCBBACDBAADCBACABADABDBCACBBAAABBBAAADDCACAAABAAAAAAAAACAAACABADACCCAACBBABCCABAABABABBBDABDDABBBAAACBACACAACABABAACCACBACACDAAABAADAABAAABBBBBAABCAAAAAAACBABAA"
+      },
+      "short": {
+        "correct": 168,
+        "lost": 57,
+        "gained": 29,
+        "by_domain": {
+          "SQL": {
+            "correct": 39,
+            "lost": 15,
+            "gained": 7
+          },
+          "Python": {
+            "correct": 20,
+            "lost": 9,
+            "gained": 9
+          },
+          "Arithmetic": {
+            "correct": 44,
+            "lost": 22,
+            "gained": 5
+          },
+          "Ordering": {
+            "correct": 65,
+            "lost": 11,
+            "gained": 8
+          }
+        },
+        "passed": "00000011000111100010000110100000100000001111100011100000011011100101111001000010001011000000101111000000000000000100100011110000010000110000100000001010000001101000001100001110001010101111010010100001101100000000101001010001110100010001000000000000001000101011010001010100000010110100000110010000000000100000100110010010000000001110011101010101000000000001000000011010000100001010000111100000010000110101101000010001000101000101000001000111110011000001000100010000100111001001001000110000001010001011000110001001",
+        "unfinished": 38,
+        "sha256": "bc218d5b0cf9858613b33426fb38d81a892499c4b1769aabb71cf0a0107429dd"
+      }
+    },
+    "catalog_IQ3_M": {
+      "name": "Public IQ3_M",
+      "disk": 3784828320,
+      "raw": {
+        "repeat": "58f2d2eaa7fb8c8a853e3ee3605defb75556bcc8c3ca0a2734273a895b2ea788",
+        "tf": "2af574324e533fe7e59f46950b792ab25fa1000d2d1ec374f2daab632dd6ba62",
+        "quiz": "2b18b4d33b34363db0fa112b820bb9a44dbe25cb9aec125bc191ab5a5313d310"
+      },
+      "peak": 5043650560,
+      "decode": {
+        "samples": [
+          156.68147162640426,
+          160.9537995425617,
+          160.17154246078226,
+          159.50515722875488,
+          160.51374509532556
+        ],
+        "median": 160.17154246078226,
+        "minimum": 156.68147162640426,
+        "maximum": 160.9537995425617
+      },
+      "ttft": {
+        "samples": [
+          168.27349999999998,
+          102.1917,
+          103.0174,
+          102.66300000000001,
+          103.9637
+        ],
+        "median": 103.0174,
+        "minimum": 102.1917,
+        "maximum": 168.27349999999998
+      },
+      "kl_windows": [
+        0.11321328761251648,
+        0.12359065051452223,
+        0.12001938661011542,
+        0.09387371405322616
+      ],
+      "kl": 0.11267425969759506,
+      "nll": 3.899502106558951,
+      "top1": 405,
+      "quiz": {
+        "correct": 212,
+        "lost": 55,
+        "gained": 73,
+        "by_domain": {
+          "SQL": {
+            "correct": 61,
+            "lost": 9,
+            "gained": 27
+          },
+          "Python": {
+            "correct": 40,
+            "lost": 14,
+            "gained": 14
+          },
+          "Arithmetic": {
+            "correct": 37,
+            "lost": 15,
+            "gained": 9
+          },
+          "Ordering": {
+            "correct": 74,
+            "lost": 17,
+            "gained": 23
+          }
+        },
+        "passed": "10101010000001101000010111101101100011000110000010000110011111000110111010000100111001000000101010101100001011000110101011011110001001110100100110000101010000110010001100001010000110101111110101110010111010001100001111011111001001010100100000100010011110100111000000001110100100101100010111110100000000010010101111110010000001110000010010101000001010100001000101011100000001001101001111000101010000000100010100011101001011010010100010000001101100010000001111001100000110000011000100110000101010011101000000000010",
+        "letters": {
+          "C": 100,
+          "A": 214,
+          "B": 125,
+          "D": 73
+        },
+        "predictions": "CABACAADABAABDAADAABBDCAADABDABABAAACABBBBCDCDCBCAAAABAAAADADAAABDCCBBBDBBADCAAACBCABADDAAABCACADADAAABAABBDCCABBDAAACCACCACDACBACAAABDAABBACCCDDDABAACDDADCBDBDBBCABBDBACBAAAAAABCCCAABCABBCAAAADADAAAADABCADBADBAADCAADAAABCABAACBACCCBABBADBACAAABACADDACAACBBBAABACCDAAADDACBBDADBBDABCCBDABBBBBBACDABBAACADBBBBBACBAAADAACAABDBAABCABAACBAADDBACCBDDADABBCCBBABACBCCAADAADCCBDAADBAACCCABBBCBAAAADCABDACCAADAAAAABCAAAAABADAACCAACBBBDBBADACBABBBBBAABDDACACAACCBADCCAACBDAAAACCABBACCCCAAACAADCDCAAACCBBAAABDAAABBAACCCBAB"
+      },
+      "short": {
+        "correct": 180,
+        "lost": 46,
+        "gained": 30,
+        "by_domain": {
+          "SQL": {
+            "correct": 44,
+            "lost": 12,
+            "gained": 9
+          },
+          "Python": {
+            "correct": 18,
+            "lost": 7,
+            "gained": 5
+          },
+          "Arithmetic": {
+            "correct": 60,
+            "lost": 8,
+            "gained": 7
+          },
+          "Ordering": {
+            "correct": 58,
+            "lost": 19,
+            "gained": 9
+          }
+        },
+        "passed": "00000010101001100010001011100001000000001111100010101001111110100101111001000010001011010011100111100000001000000100100110110000010001011000000000011011000000001000101010000110001000000111000010100001101110000001101101000101100001010101000000001000001000101011010001010100100010110000101110010000010000110000101010000011000001001100011101000101000000000001000000011110101100001010001011100000010000010101100100010101000001010100101001000011100001100001000101010100100011001001001000010100001000001110100110001001",
+        "unfinished": 7,
+        "sha256": "3fdc39d141931aa7955df1cfae6b448bb2fb6c75a02cb5bc92b76398f580a860"
+      }
+    },
+    "Q3_K_M": {
+      "name": "Q3_K_M",
+      "disk": 4018922624,
+      "raw": {
+        "repeat": "a40b0bf4be37f2c000c22b570d807f17f1c038be819a71885c05c6861b217ff4",
+        "tf": "e2d77d8bbfe8f7dc3e626423a367370c576cfb2dabb0c362960cfe5e01d64c45",
+        "quiz": "546a6ecd876bf9d38fd356a4ba41c7d48451b1d93bb31b8165ad6bcc73b07470"
+      },
+      "peak": 5276434432,
+      "decode": {
+        "samples": [
+          150.74196500816083,
+          151.29881695047106,
+          152.0560552851871,
+          149.48385109478087,
+          153.35347214599832
+        ],
+        "median": 151.29881695047106,
+        "minimum": 149.48385109478087,
+        "maximum": 153.35347214599832
+      },
+      "ttft": {
+        "samples": [
+          824.5289,
+          107.3463,
+          110.4064,
+          109.9487,
+          109.3154
+        ],
+        "median": 109.9487,
+        "minimum": 107.3463,
+        "maximum": 824.5289
+      },
+      "kl_windows": [
+        0.09590923862840932,
+        0.07525210130480109,
+        0.1371041571778485,
+        0.06991540789453264
+      ],
+      "kl": 0.09454522625139788,
+      "nll": 3.9368640512188677,
+      "top1": 419,
+      "quiz": {
+        "correct": 179,
+        "lost": 64,
+        "gained": 49,
+        "by_domain": {
+          "SQL": {
+            "correct": 43,
+            "lost": 9,
+            "gained": 9
+          },
+          "Python": {
+            "correct": 44,
+            "lost": 6,
+            "gained": 10
+          },
+          "Arithmetic": {
+            "correct": 38,
+            "lost": 18,
+            "gained": 13
+          },
+          "Ordering": {
+            "correct": 54,
+            "lost": 31,
+            "gained": 17
+          }
+        },
+        "passed": "00001011000001100001110111101100100001001010100000000110001110000100010000001100111011000000000010100100001000100110101010011101011000110000100010110100010000111010001111001010010010110100010001100010110110001101001111010011000001101110100100101000011010000011001000001010100110000000010011000111000000010000000011100010000111110000010010101100110001000000001001011110010001001100001001001001000000000100000100001001001001010010000000100001100100010000001101000100000010000001100100110000100010011101000000000110",
+        "letters": {
+          "B": 92,
+          "A": 263,
+          "C": 52,
+          "D": 105
+        },
+        "predictions": "BAAACAAAABAABDAAADACCDCAADAADADCBAAAAAABDDCDBADBDAACDBAAABDADCAABDBADBDADBADDAAACBCADAABBAABAAAADADBDABAABBABADBADAAACCACDBCDAAAABAAADDAADAACAACDDDDAAAAAABADDBDDDCABCDBBABAAAAAAABACAAADAAADAABADAAAAAADACDAAAADBABDCAADAAADBABAAADACABCAADAABDCAAAAABBCDAAAADCCCAABAABBAAADCABBCDAABDDDDCABDADBBAABAABABBAADADBADBDAAAAAAAAACAADDCDABCADAADBAADDBACBBDADCAAAAABBBDACADAAADAAAACADABDBCACBDAABDABAABDDCADBAAAAADAAAADACAAADADADADCCBACBBADDAABAABDBABBBAAADDAAACAACABADACAADBDAAAADCABBACACDAAADAADADBAAAABBBAAABCAAAABAAABBAAA"
+      },
+      "short": {
+        "correct": 172,
+        "lost": 43,
+        "gained": 19,
+        "by_domain": {
+          "SQL": {
+            "correct": 40,
+            "lost": 12,
+            "gained": 5
+          },
+          "Python": {
+            "correct": 21,
+            "lost": 3,
+            "gained": 4
+          },
+          "Arithmetic": {
+            "correct": 44,
+            "lost": 21,
+            "gained": 4
+          },
+          "Ordering": {
+            "correct": 67,
+            "lost": 7,
+            "gained": 6
+          }
+        },
+        "passed": "00000001000011100010011011100001100000001111000010010000011101100111111001000010001011000010100111100000000000000000100011111000010000110100100000001010000011101000101100001110001001101111000010100001101010000000100001010001000100000001001000001001001000111111010101000001100010110110111010010000000000100000101100000010000000001100011101000101000000001001000000011110100100000010001111100000010000110000101000000101000101010101100000000110100011100001000100010100100100001001001000111100001000001000000110001001",
+        "unfinished": 15,
+        "sha256": "6a2967d0ff79b63c0c9ffe20a42bd7f5dd6c26256ae3ac0c6334e2fecbbc055b"
+      }
+    },
+    "IQ3_M": {
+      "name": "IQ3_M",
+      "disk": 3784828032,
+      "raw": {
+        "repeat": "1ee63f60373ae3790b5ba34679e5aebe09151045763800569b5e4f7109906394",
+        "tf": "392c99ca65cb555e87ff7115516ccbaf819d79f63b7b4720299f3f3021818a80",
+        "quiz": "91b0d08fb37e078551c52471a9db46059d9f0880abde964901572881e4978408"
+      },
+      "peak": 5043650560,
+      "decode": {
+        "samples": [
+          160.53937183851207,
+          161.1451200626309,
+          163.4739264879635,
+          162.62246784332774,
+          160.0388125624167
+        ],
+        "median": 161.1451200626309,
+        "minimum": 160.0388125624167,
+        "maximum": 163.4739264879635
+      },
+      "ttft": {
+        "samples": [
+          130.4409,
+          102.4531,
+          100.7137,
+          102.6712,
+          102.4572
+        ],
+        "median": 102.4572,
+        "minimum": 100.7137,
+        "maximum": 130.4409
+      },
+      "kl_windows": [
+        0.10737911077787522,
+        0.08259355210121459,
+        0.08421464627477328,
+        0.07959017499313756
+      ],
+      "kl": 0.08844437103675017,
+      "nll": 3.915263493611217,
+      "top1": 422,
+      "quiz": {
+        "correct": 199,
+        "lost": 49,
+        "gained": 54,
+        "by_domain": {
+          "SQL": {
+            "correct": 53,
+            "lost": 5,
+            "gained": 15
+          },
+          "Python": {
+            "correct": 44,
+            "lost": 6,
+            "gained": 10
+          },
+          "Arithmetic": {
+            "correct": 38,
+            "lost": 17,
+            "gained": 12
+          },
+          "Ordering": {
+            "correct": 64,
+            "lost": 21,
+            "gained": 17
+          }
+        },
+        "passed": "10000011000001100001010110101111000001001110101011000100111101000001111000000000011001000001100010001100101000100010100011010100011001010000000000000100010101100100011011001010010011111101010100100010110110001101011101010011000100100111100000001100111010101111000100001010100100011000000110111111000001100000100011110010010001000000111001110110110011000001001101001110010000001000000010000101001010000000010100011100000011110011000000000101110110010001001001010010000110000101000100110000101010011111000000100010",
+        "letters": {
+          "C": 67,
+          "A": 301,
+          "B": 115,
+          "D": 29
+        },
+        "predictions": "CAAAAAAAABAABDAAAAACADAAAAAADAAAAAAAAAAADBCCBAABCBABABBABADAAAAABBABBBBACBADBBAAABCACAABABADCAAADACAAABADBBAAADBBCAAAABACCACAABBBBAAABCAAAAABAACCDACAAAAAABBCCBACCAABADABABAAAAACACACBAACAABAAAAABAABAAADACDAAAADBABDBAAAAAAABABAABCAAABBAACADAAAABAABAABDAAAACCABAABACABABADCABBADACBCAAAAABCBBBABBAAABADBBABCABAABBBAAAAADAACAAAABAAABADAAABBAACBDBBCAADCABAACACBBACACAAACAAAACACABCBAAABBAAACCAAAAAACAAAABBAABCAAAAACAAAAABAAAAACAAABBADAAABBABABAABBABADCACABAAAABACACACACAAAAACCACBAAACCAAAAAADADBAAACBBBAAABAAAAABAABAABAB"
+      },
+      "short": {
+        "correct": 179,
+        "lost": 52,
+        "gained": 35,
+        "by_domain": {
+          "SQL": {
+            "correct": 30,
+            "lost": 23,
+            "gained": 6
+          },
+          "Python": {
+            "correct": 28,
+            "lost": 5,
+            "gained": 13
+          },
+          "Arithmetic": {
+            "correct": 52,
+            "lost": 15,
+            "gained": 6
+          },
+          "Ordering": {
+            "correct": 69,
+            "lost": 9,
+            "gained": 10
+          }
+        },
+        "passed": "00000111000101100010001001100001100000001111100010011011111101000000111001000010001011110011101011100010100000000100010010111000010000110000000000011101000011101000101100001110000000001111000010100011101100000000111101000101000101000101000000000000001000101101010101000000100010110000111010000000010000100000100000100010000000001100011101001101010000000001000000010110101100001010001111000000010000110100100000010101000001010100101000000111100011100001000100010100100110001001001010010110001110000110000110001011",
+        "unfinished": 24,
+        "sha256": "6b7df5b3209246e44ad5cd2151fe9c950fb6d63122e2a562f9d8fad02ab18151"
+      }
+    },
+    "Q3_K_S": {
+      "name": "Q3_K_S",
+      "disk": 3664503936,
+      "raw": {
+        "repeat": "2737b72225d2435118044daa3360032d7f1aeb4b465899ce75ba5c4a8d09b14d",
+        "tf": "61d261ac67d697c07aa9df79e514ecf9f81fcc3db9b52d560f1fe7d0f0c76a17",
+        "quiz": "6c84c311a52392f29c5c170137bea6d37dab18a08ea3b8db6cf2f619b1e0647f"
+      },
+      "peak": 4922015744,
+      "decode": {
+        "samples": [
+          160.0227408695056,
+          162.05325299575216,
+          162.11725647562702,
+          159.31241264473908,
+          161.48439507627722
+        ],
+        "median": 161.48439507627722,
+        "minimum": 159.31241264473908,
+        "maximum": 162.11725647562702
+      },
+      "ttft": {
+        "samples": [
+          131.3718,
+          110.8685,
+          110.09339999999999,
+          110.3918,
+          111.6848
+        ],
+        "median": 110.8685,
+        "minimum": 110.09339999999999,
+        "maximum": 131.3718
+      },
+      "kl_windows": [
+        0.2876629617033245,
+        0.27816953295385866,
+        0.34076637867922527,
+        0.2076737201978711
+      ],
+      "kl": 0.27856814838356986,
+      "nll": 4.182062934472876,
+      "top1": 332,
+      "quiz": {
+        "correct": 167,
+        "lost": 80,
+        "gained": 53,
+        "by_domain": {
+          "SQL": {
+            "correct": 33,
+            "lost": 13,
+            "gained": 3
+          },
+          "Python": {
+            "correct": 46,
+            "lost": 10,
+            "gained": 16
+          },
+          "Arithmetic": {
+            "correct": 34,
+            "lost": 16,
+            "gained": 7
+          },
+          "Ordering": {
+            "correct": 54,
+            "lost": 41,
+            "gained": 27
+          }
+        },
+        "passed": "01000010010000100000010111111101000001001000001100010110001111000100000001001100000001010101000110100100010000011110100010001101011000110100000110110101010000001000101101001010010000100000010101100000011110011000001111010010000000000110100000101000011010011111001000001011000110000000010000100110000000000001000011000000000001000000000000001000111001001100010001011110010001011010001100000100001000001100100000011001000111000010000000010011100100011001001100000000000010100100100000110010000010011101000100000110",
+        "letters": {
+          "B": 49,
+          "A": 306,
+          "D": 152,
+          "C": 5
+        },
+        "predictions": "BBAAAAADADAAAAAAADADBDDAADADDADADBAADAADDDDDAAAADAADDBAAABDADADAADBADDDADAAADAAAAADABAAAADADAAABDADADABAADAAAAAADDAAADDACDADDABAABAAADDAABAABDADDDDDAAADAADADDAADDAADBDBDAAAAAAAAAAADAABDDAADAAAADAAAADAAABDADADDDAAADAADAAADBACAABDAADABAADAABBAAAAAAAADDAAAADDABAAADABDABADAAAAADAAADDDDCABDADDDBABAADADBAADABBADDDAAAAABAAAAAADDDAADDADAABAAABDDACADDADDAAAAADAADADDDAADDAAAADADAADBBADADAABBADAAAADDADAADAAAAAAADDAAAAAAAAADADADAADDAADDDADAABAAADABAAADDAAADAAAABADAAAADABAAAADCADAAAADDAABAAADAAAABAABBBDAABDAAAAAAAAAAAAA"
+      },
+      "short": {
+        "correct": 152,
+        "lost": 80,
+        "gained": 36,
+        "by_domain": {
+          "SQL": {
+            "correct": 25,
+            "lost": 27,
+            "gained": 5
+          },
+          "Python": {
+            "correct": 23,
+            "lost": 5,
+            "gained": 8
+          },
+          "Arithmetic": {
+            "correct": 38,
+            "lost": 29,
+            "gained": 6
+          },
+          "Ordering": {
+            "correct": 66,
+            "lost": 19,
+            "gained": 17
+          }
+        },
+        "passed": "00100001000000000000000001000001100000001111000010010000011011100011101001010010001011000010100101100100100000000000001010111000000000110100000000001000000001101000001101001110000000111101000010100011100010000000110001000101010100100001000001001001001000111111010101010101000010110100011100010001000000100000000000000010000000000100011101000001001000000001000001011110100100000010001101100000010000010000100000010000000001010100000000000011110011100001000100010100100110001001001000010101001010001010000100000101",
+        "unfinished": 0,
+        "sha256": "593e01e219aa10871a7ca1ecca0eba87450e7515d5257cab772b069a4282d660"
+      }
+    },
+    "IQ3_XXS": {
+      "name": "IQ3_XXS",
+      "disk": 3274916992,
+      "raw": {
+        "repeat": "b6586f1c56ea49e31415e5b93b8511e482ef220588fead581d83715794b3ce87",
+        "tf": "ef337f459312f74f63a747be6e78c61fb976d7e63a37b801b8f5c644a5e65704",
+        "quiz": "e6edb6f56496de67b2402a2e9606c4ebe48dc8a962cdcdf4c54d4c04a0ef9745"
+      },
+      "peak": 4531945472,
+      "decode": {
+        "samples": [
+          177.87326599826469,
+          178.07161619761857,
+          180.32359992923364,
+          176.98150654740994,
+          178.17744397020874
+        ],
+        "median": 178.07161619761857,
+        "minimum": 176.98150654740994,
+        "maximum": 180.32359992923364
+      },
+      "ttft": {
+        "samples": [
+          163.1455,
+          100.79589999999999,
+          100.3788,
+          100.32969999999999,
+          101.6854
+        ],
+        "median": 100.79589999999999,
+        "minimum": 100.32969999999999,
+        "maximum": 163.1455
+      },
+      "kl_windows": [
+        0.2281939166548695,
+        0.19238099744988008,
+        0.24830717045344253,
+        0.2099231008838443
+      ],
+      "kl": 0.2197012963605091,
+      "nll": 4.029061574714363,
+      "top1": 362,
+      "quiz": {
+        "correct": 187,
+        "lost": 120,
+        "gained": 113,
+        "by_domain": {
+          "SQL": {
+            "correct": 49,
+            "lost": 28,
+            "gained": 34
+          },
+          "Python": {
+            "correct": 47,
+            "lost": 30,
+            "gained": 37
+          },
+          "Arithmetic": {
+            "correct": 39,
+            "lost": 28,
+            "gained": 24
+          },
+          "Ordering": {
+            "correct": 52,
+            "lost": 34,
+            "gained": 18
+          }
+        },
+        "passed": "00001011000011011011010011100001001010000010000001011000001001100001110010000011111000000001110101001110101000100010101010011010101011010100000000000010000100110010011110000011100001000011001000000110101100010101010001001011100010000000000000010000000011101101010000010000100000100010000111110011100001100010100100010010001000111000011101111001010000000001100000001010110010000100001011011010000110000001100111100100001000010011100010101100111001001000100001011100001010001101011011000001001011000100011000000101",
+        "letters": {
+          "D": 82,
+          "A": 74,
+          "B": 248,
+          "C": 108
+        },
+        "predictions": "DAABCBAABBBADDDBDDBCADCBADAABDBAABBACBBBBACDCCBBBBBDBDDACBDCBABABCBBBBDDBBADBBCBCBCBCCDDBBBDCBABBBCBAACCDBBBBBDBAAABACCCCBCCDBCBDCABBBAAABBBBDCCCDAADCBADBBBCBBDBBCBBADBBBBACAADBCCBDBDBBDBBDBBBDCDBBBAADBBDDBBDABDBDBCBBABDBBABBBBDBBCBBCBBDDBBCBBBBCBBCBBAADCCABBABCBBBBBCBCBDBCDBCCBDCABBBBDBBBBBBBABBBBBDBCBBBBBBBBBCBBDBBCABBCDCCBCCBABBBBDBCBDCCBCCDABDBBCABBBBBBBCCBAACAABACADCBADCBBBBBCCBDDBDCDADBBBADABCDBDDBCBBBCBBBBBDCCBBCBBADABCDDCBDCDACAABBCDCCBDABCBBBCACBCCBBABBBACABBCABCCBCBBBBCCDCDBACCBCBBBBCBCBDBABCBCABD"
+      },
+      "short": {
+        "correct": 161,
+        "lost": 67,
+        "gained": 32,
+        "by_domain": {
+          "SQL": {
+            "correct": 28,
+            "lost": 22,
+            "gained": 3
+          },
+          "Python": {
+            "correct": 22,
+            "lost": 7,
+            "gained": 9
+          },
+          "Arithmetic": {
+            "correct": 44,
+            "lost": 20,
+            "gained": 3
+          },
+          "Ordering": {
+            "correct": 67,
+            "lost": 18,
+            "gained": 17
+          }
+        },
+        "passed": "10000101000000010000011010010001000000001011100000000000011101000101111001000010001011010011000100000010000000001010100011011000010000110000100000001000000011001010001100001110000001001000000010000011101011000000011101000100000100000001000000001000001000101110110111000000100010010110111110110000010000100000000000000010000010101110011101001111011000000001000000010100100000001010001101110000011110010000100100010001010001010101000000000001100111101001000000000100100111001001001000010000000010001110001110001100",
+        "unfinished": 25,
+        "sha256": "fbb03fb25e48f0dc9a38c53d7e64914d595922a82c8fae64b5422569de7bbd01"
+      }
+    },
+    "IQ2_M": {
+      "name": "IQ2_M",
+      "disk": 2948285568,
+      "raw": {
+        "repeat": "30af953f1ac1473166c48a3b6c77a4caf53f074410160b4a49e8414d15a512c2",
+        "tf": "5655d2ac0e38ee35b94c3614bd3770a283adda0b1c6ac919d5874ce59b6766ca",
+        "quiz": "9ab7c5ce6120b216dc92c59985636dd6dd5d7b23f6618e85a1e6749aaeb83252"
+      },
+      "peak": 4206886912,
+      "decode": {
+        "samples": [
+          194.08232299730346,
+          196.61064914489074,
+          194.88026525812737,
+          195.01675378182784,
+          194.19165125748268
+        ],
+        "median": 194.88026525812737,
+        "minimum": 194.08232299730346,
+        "maximum": 196.61064914489074
+      },
+      "ttft": {
+        "samples": [
+          149.32590000000002,
+          109.2834,
+          111.04390000000001,
+          111.2535,
+          111.8745
+        ],
+        "median": 111.2535,
+        "minimum": 109.2834,
+        "maximum": 149.32590000000002
+      },
+      "kl_windows": [
+        0.35958098007968403,
+        0.3070041169252416,
+        0.4266522214676886,
+        0.3374245843224091
+      ],
+      "kl": 0.35766547569875584,
+      "nll": 4.17327923919654,
+      "top1": 315,
+      "quiz": {
+        "correct": 148,
+        "lost": 122,
+        "gained": 76,
+        "by_domain": {
+          "SQL": {
+            "correct": 44,
+            "lost": 22,
+            "gained": 23
+          },
+          "Python": {
+            "correct": 35,
+            "lost": 26,
+            "gained": 21
+          },
+          "Arithmetic": {
+            "correct": 36,
+            "lost": 22,
+            "gained": 15
+          },
+          "Ordering": {
+            "correct": 33,
+            "lost": 52,
+            "gained": 17
+          }
+        },
+        "passed": "01000001000000110010001011100101000001000001001001001100010001100001010000000100000000000000000100001000101000000010110000000000001010000100010001000110100010100000010110001010100001000011011100000110110110000101111001000011000000100100100010100100001010001111001100000011110010011000000101110010100001000000000010000000010001000100001000010100100010010100000001001110100000001000000000001000001010010000110011011100010001110001000000010100111000100001101001000101001000000100000000000000000000001011010100000110",
+        "letters": {
+          "B": 240,
+          "A": 254,
+          "D": 15,
+          "C": 3
+        },
+        "predictions": "BBABABBAABBABBABBBBAAABBADABAABAABAABABABAAAAAABABBBBBBBCAABAABAABBBABABABAABAAABAABABABBBBBBABBBAAAABBBDBBBBBABBAABABAAAAAABBBBBAABBAABABBBBBAAABAAAABABBDAAABBAAABAAABBBBAAAABBBBBBBBBABBBBABAAABBABAADAADAAABABABBBABAAADABABAABAAAABBABAABABBBAABBBACBABAAAAABAABAAAABBABAAABDBBABAAAAABBABBABBBBBAABABBABABBBABABAAABBAABBBAAADAAABAABBBABABAADBBBAABABBBBBAABAABBBBADAAAAABBAABABAABBBABAABABBBBADAAAABBDBBBBADABABBAAABAABBAABAABBBBAAABBABBABABAABBADABBBAAABBAABCADABBBBBBAAAAAAAAAAAABAABAAABBBABBABBBAAAAABBAAAAABAAB"
+      },
+      "short": {
+        "correct": 111,
+        "lost": 108,
+        "gained": 23,
+        "by_domain": {
+          "SQL": {
+            "correct": 23,
+            "lost": 27,
+            "gained": 3
+          },
+          "Python": {
+            "correct": 15,
+            "lost": 11,
+            "gained": 6
+          },
+          "Arithmetic": {
+            "correct": 16,
+            "lost": 47,
+            "gained": 2
+          },
+          "Ordering": {
+            "correct": 57,
+            "lost": 23,
+            "gained": 12
+          }
+        },
+        "passed": "00000001001000100000010100000000000000001111000001000000001001100101101000010010000011000000000001000000000000000000000001010000000000110000000010001001000011001000011000000110000011101100000010100010000100000000000001000000000100000001000000000000001000110110110011000100000010110110010100010000000000010000100100000000000000000100011010010001000000001000000000011100101000000000000111000000010000011001100000000000010101010100100000000000110110100000000100011000100100001001001000010000001000000000000000000001",
+        "unfinished": 147,
+        "sha256": "ba19c420c464968cba08630e0b30ccc1d68fd32f5b9e77f97141119c5fc3acec"
+      }
+    },
+    "ffn3": {
+      "name": "FFN Q3im",
+      "disk": 4296836224,
+      "raw": {
+        "repeat": "b1bbe55c2e215f1a2dd3409b944047c9b3e71b3b4e571d99f8791c6355b73870",
+        "tf": "60dc0cde189669e49bb9e234ef7b758ee141920788ad101e1e08140978eb80e0",
+        "quiz": "711ef40e7f9180610478bf0abff20557ee6200298e473081a222f49ceefed34b"
+      },
+      "peak": 5555355648,
+      "decode": {
+        "samples": [
+          144.83190717620434,
+          143.6996202709247,
+          146.32459126472148,
+          146.31006027974485,
+          142.51801730729824
+        ],
+        "median": 144.83190717620434,
+        "minimum": 142.51801730729824,
+        "maximum": 146.32459126472148
+      },
+      "ttft": {
+        "samples": [
+          156.9092,
+          112.05969999999999,
+          110.1889,
+          108.86110000000001,
+          110.101
+        ],
+        "median": 110.1889,
+        "minimum": 108.86110000000001,
+        "maximum": 156.9092
+      },
+      "kl_windows": [
+        0.0769375101960732,
+        0.06627368820488655,
+        0.10335442068602065,
+        0.06386827405750901
+      ],
+      "kl": 0.07760847328612236,
+      "nll": 3.932374274847736,
+      "top1": 418,
+      "quiz": {
+        "correct": 169,
+        "lost": 73,
+        "gained": 48,
+        "by_domain": {
+          "SQL": {
+            "correct": 36,
+            "lost": 13,
+            "gained": 6
+          },
+          "Python": {
+            "correct": 37,
+            "lost": 17,
+            "gained": 14
+          },
+          "Arithmetic": {
+            "correct": 35,
+            "lost": 18,
+            "gained": 10
+          },
+          "Ordering": {
+            "correct": 61,
+            "lost": 25,
+            "gained": 18
+          }
+        },
+        "passed": "00001011000011100001111111101101100001001011000000000110011001000100000001000100101011000101000010100100001010000110101010010100001000110000000010110101010000010000001101001010010010100000010001100000011110001101001101010011000011100000100100101000011010011111001000001110110110011000000111000110000000000000100011100010000101000000110010111100010000000000000001011110010001011100001000000001000000000100000000011000001001010010100000000001101100000000001101000100000010100001100000110000001010001111000100000100",
+        "letters": {
+          "B": 97,
+          "A": 265,
+          "C": 52,
+          "D": 98
+        },
+        "predictions": "BAAACAAAABAADDAAADACCDBAADAADADABAAABAABDDCAAACBDAACCBAAAADCAAAABDBADDDADABDBAAACACADAACBDADAAAADADBDABAABBACAABADAAACCACDBCCAABACAAADDAADBAAACCDDDDAAADAABADDADADAABCDBCABAAAAACABACAABADAADAABADAAAACAAABDADAADBABDCAACABADBABAABDBCABBCBDAABDCAAAAAAACDAAAADDABAABAACDBBADDABBDDAAADAAACABCABBBAABAAAABBAADAAAADBBBAAAAAAAACAADDCAADDADAAABAADDBDCBBDDDCAABAAABADACBDAADDAAAACADABDBBACBDAABDAAAAADDCAABADAAADAAAADAAAAAAADABADCCBACBBADDBADAABABABBBAABDDACBBAACABADACAAABDAAAADCADBABACDAABAAADADBABACBBBBBABAAAAAAAAABBACA"
+      },
+      "short": {
+        "correct": 175,
+        "lost": 48,
+        "gained": 27,
+        "by_domain": {
+          "SQL": {
+            "correct": 41,
+            "lost": 11,
+            "gained": 5
+          },
+          "Python": {
+            "correct": 13,
+            "lost": 12,
+            "gained": 5
+          },
+          "Arithmetic": {
+            "correct": 49,
+            "lost": 17,
+            "gained": 5
+          },
+          "Ordering": {
+            "correct": 72,
+            "lost": 8,
+            "gained": 12
+          }
+        },
+        "passed": "00000001000001100000011011100001100000001111100010000000111101100111111001000010001011000001100011100100000000000000100011111000010000110100000000001010000001111000001000001110001001001010000010000011101010000000100001000101010100000001000001001001001000111011010101010101000010110100111110010000000000100000100100000010000000001100011101100101011000001001000000011110100000001010001111100000011010010100101000010101000101010100100000000011100011100001000100010100100110001001001000111100001010001110000110001011",
+        "unfinished": 17,
+        "sha256": "427a076ea6ed4a48493e409e7014c52ca16cd8bfd83b7d5258dd1b390a5c7063"
+      }
+    },
+    "plain": {
+      "name": "APW GGUF",
+      "disk": 3901875328,
+      "raw": {
+        "repeat": "055921be8b7dde53ac519cffc2f577fecd9adf765a3fed515c7723417f39bc5e",
+        "tf": "095d012cefd7744371b355984a22a2d0c8ce5c14ca22628f237c9a5265de7c18",
+        "quiz": "3149962870850a8153636b896cb415ca8f17597f488ced8ae921e7ef519c4ddd"
+      },
+      "peak": 5158993920,
+      "decode": {
+        "samples": [
+          157.85876885573273,
+          157.40651571257868,
+          160.05272918259055,
+          158.47680579640772,
+          157.99165978200384
+        ],
+        "median": 157.99165978200384,
+        "minimum": 157.40651571257868,
+        "maximum": 160.05272918259055
+      },
+      "ttft": {
+        "samples": [
+          135.0538,
+          110.8856,
+          107.757,
+          108.09140000000001,
+          108.3041
+        ],
+        "median": 108.3041,
+        "minimum": 107.757,
+        "maximum": 135.0538
+      },
+      "kl_windows": [
+        0.11925073456305747,
+        0.10663095456780873,
+        0.1653020619722472,
+        0.10692237560251289
+      ],
+      "kl": 0.12452653167640657,
+      "nll": 3.9938908874785675,
+      "top1": 395,
+      "quiz": {
+        "correct": 203,
+        "lost": 83,
+        "gained": 92,
+        "by_domain": {
+          "SQL": {
+            "correct": 60,
+            "lost": 16,
+            "gained": 33
+          },
+          "Python": {
+            "correct": 47,
+            "lost": 18,
+            "gained": 25
+          },
+          "Arithmetic": {
+            "correct": 39,
+            "lost": 19,
+            "gained": 15
+          },
+          "Ordering": {
+            "correct": 57,
+            "lost": 30,
+            "gained": 19
+          }
+        },
+        "passed": "10010010010111101001110011101101000001001010100000110110011111110100000000001100111001000101100010100100001010101110111010011100101100110000101110110101010100111010101101001010000110100100010001110010111100011101011011000011000010000000100101101010011000011111000001001100110100000001010010000110000000010100001111110010100011010000011010111000010000101010010010011111000001010100001011000001000001000000000101001001001001011010100000101001100100001010000111000100000010000010100000010001001010001101101000000000",
+        "letters": {
+          "C": 51,
+          "A": 151,
+          "D": 217,
+          "B": 93
+        },
+        "predictions": "CAADDAADADADDDAADDACCDDBADAADADADAAADABBDDCDBDDBDADDDBADAADADABDBDDDDDDDDBBDDAADCBCDBADDBDADCAAADADBDABAABBBCDDBDDAAABCACDBCDABDDCADADDADDDACDDDDDDDAADDDACBDDBDDDCADCDBDABAAAAACDBCCDABDAAADAABADADAAAADABDDDADDBABDBABDAADDBABABDDBBDBBCBDADBDDDAAAACBCDAADADDABAABDCCDDBADDBBBDDACBDDDDCDDDBDBDDDBAADADBADDADBDDBDACBAAADAACADDDDDADCADBADBBADDBDCDDDDDCDABCDDBDDADDDDCADAAADCDDABDBBDCBDAABDCBAADDDCADBADDDADDADADBCABADADADADCCDACBDADDBDDAABDBDDDBAADDDACBDADCDBBDCCAADBDAAAADCACBACCDDAABDADDADBDBACCBDDBABDADADBAADBBDBA"
+      },
+      "short": {
+        "correct": 187,
+        "lost": 46,
+        "gained": 37,
+        "by_domain": {
+          "SQL": {
+            "correct": 39,
+            "lost": 18,
+            "gained": 10
+          },
+          "Python": {
+            "correct": 21,
+            "lost": 7,
+            "gained": 8
+          },
+          "Arithmetic": {
+            "correct": 54,
+            "lost": 15,
+            "gained": 8
+          },
+          "Ordering": {
+            "correct": 73,
+            "lost": 6,
+            "gained": 11
+          }
+        },
+        "passed": "00000001000001100000001011100001100000001111000010000001011101100110111001000010001111000011100111100100000000000000100011110000010001110100100000001010000001101000001000001110001000101010000010100011101010000100100001000101100100000001000001001010001000111010010101010101100010110100101110010000000010100000100100000010000010001110011100000101101001001001000000111110101100101010001111100000011000010001101000010111001101010101001000000111100011100001000101010100100111001001001000111100000010001110101110001001",
+        "unfinished": 20,
+        "sha256": "05dbd57cb074b8ed0ba4883dff769d9bc97c512a7abacd7499408692c3ea170c"
+      }
+    },
+    "uniform": {
+      "name": "FFN Q2im",
+      "disk": 3819734144,
+      "raw": {
+        "repeat": "e3cdac81d0d90fcbb9ce32f9e7bee432b43e8c2024fcba18f557e0fd1e9295e9",
+        "tf": "e6454a2f7d80c5945cf016966697b567d7efe7307897ba993ef177129f57a80c",
+        "quiz": "2690cd5ac9e6099b7c65d01f6bdc03eee1163862cf6d4384cbfc4474ca98e1c3"
+      },
+      "peak": 5077204992,
+      "decode": {
+        "samples": [
+          160.31924484838723,
+          159.80101125099782,
+          160.82858888996108,
+          159.61834374225083,
+          158.74942453333608
+        ],
+        "median": 159.80101125099782,
+        "minimum": 158.74942453333608,
+        "maximum": 160.82858888996108
+      },
+      "ttft": {
+        "samples": [
+          496.19,
+          125.99579999999999,
+          123.4613,
+          123.5442,
+          124.6913
+        ],
+        "median": 124.6913,
+        "minimum": 123.4613,
+        "maximum": 496.19
+      },
+      "kl_windows": [
+        0.27528091032377555,
+        0.2623859425354854,
+        0.3331665744266895,
+        0.26367988637710155
+      ],
+      "kl": 0.283628328415763,
+      "nll": 4.156075215493263,
+      "top1": 351,
+      "quiz": {
+        "correct": 178,
+        "lost": 71,
+        "gained": 55,
+        "by_domain": {
+          "SQL": {
+            "correct": 45,
+            "lost": 22,
+            "gained": 24
+          },
+          "Python": {
+            "correct": 41,
+            "lost": 6,
+            "gained": 7
+          },
+          "Arithmetic": {
+            "correct": 36,
+            "lost": 16,
+            "gained": 9
+          },
+          "Ordering": {
+            "correct": 56,
+            "lost": 27,
+            "gained": 15
+          }
+        },
+        "passed": "00000000000101110001110111101001100000010110000010100111000110010100101001000100001101010000100010001100000000010110111011010001010001010000000000100100010000010110000001001010010001111101010000110110111100001100001101011011000000000011000100101000000010110101010001001001000100100101000110001111000000000010110111100000000101010010110110100000111001000000101011010001110000001010000100000101001000101100000100001000001010011000001001010011100000010101011001001010010110000001000000010010001010010101000100000000",
+        "letters": {
+          "A": 260,
+          "C": 99,
+          "B": 83,
+          "D": 70
+        },
+        "predictions": "AACBAACDABADADABAACCCDAAADAADDCABAAAACACBBCCAACBCADADBACACBADCADADBABDBDCAABCAACAACCCAAAAAAACAAADACBAAAAABAAAAAAADACABCACCACACAAABCAABCAADAADCACCADCAADBDADABBADCCCABCAACAAAAAABCAAABBAACACBDACCACADABAADABDDBABDBAAAAAACAAABAABDADDAACAABACDABDABAAAAAAABDAAACDBBDAACCCDDAADCBAAABACABDCBCDBCABBAAAAAABAAAADDBAAABABCABAAAAAAAAABBCAACCABCAABADDDBAAABBADDBAADDCBADBBADDAADBCBDBADAACBCAAADAAABBCAAAABCACAACABAAAAAADDCAAACACBBACCCACCBDAABCCAAAAAAACABAADCDAAAADAAAAACDCAACAADACCCCDCBABACCAACAADDAAACCACCBBAADBCAAAAAAAABABBA"
+      },
+      "short": {
+        "correct": 151,
+        "lost": 85,
+        "gained": 40,
+        "by_domain": {
+          "SQL": {
+            "correct": 17,
+            "lost": 34,
+            "gained": 4
+          },
+          "Python": {
+            "correct": 22,
+            "lost": 6,
+            "gained": 8
+          },
+          "Arithmetic": {
+            "correct": 32,
+            "lost": 36,
+            "gained": 7
+          },
+          "Ordering": {
+            "correct": 80,
+            "lost": 9,
+            "gained": 21
+          }
+        },
+        "passed": "00000001000000100000000110000001100010001111000011000000011001000101001001000000001011000000000100101010000000000110000011101000010000110000000000111000000101001100001100001110000000101111000110100011101100000000100001000001000100000001101000001010001000111011010101010000100010110100000110110000000000000000010100000010010000001100011101100001001000001101000000010010101000010010000100100000010000110000101100010000001101010101000100000101100010100000000101010100110110001001000000010000001010001111000100000001",
+        "unfinished": 2,
+        "sha256": "ef27dbfc2656a4f079b2d02634e4c1c82902e5d44c4becb327267b043e88ba67"
+      }
+    },
+    "mix700": {
+      "name": "APW mix700",
+      "disk": 6468003712,
+      "raw": {
+        "repeat": "91c93ba84d101c42755739a0b985cb6147657ada1599408b86469b04312b5969",
+        "tf": "12e9861262b98654cade2b5d90d8df9f9996e60195ee1ba8c9d2631ba386ba3a",
+        "quiz": "29aace700877ce3feb6e4db6e2715dac05b7c3f6129c8aa208a31cbd485e4c38"
+      },
+      "peak": 5224005632,
+      "decode": {
+        "samples": [
+          145.68017557787712,
+          145.3916513366244,
+          144.23749077646676,
+          145.76454710094401,
+          145.8070038796144
+        ],
+        "median": 145.68017557787712,
+        "minimum": 144.23749077646676,
+        "maximum": 145.8070038796144
+      },
+      "ttft": {
+        "samples": [
+          304.3882,
+          159.1649,
+          158.025,
+          158.9308,
+          158.61249999999998
+        ],
+        "median": 158.9308,
+        "minimum": 158.025,
+        "maximum": 304.3882
+      },
+      "kl_windows": [
+        0.15014189820353224,
+        0.12522657213437258,
+        0.21439815899566647,
+        0.13696268777559162
+      ],
+      "kl": 0.15668232927729073,
+      "nll": 4.020927485879952,
+      "top1": 392,
+      "quiz": {
+        "correct": 180,
+        "lost": 93,
+        "gained": 79,
+        "by_domain": {
+          "SQL": {
+            "correct": 46,
+            "lost": 23,
+            "gained": 26
+          },
+          "Python": {
+            "correct": 42,
+            "lost": 19,
+            "gained": 21
+          },
+          "Arithmetic": {
+            "correct": 34,
+            "lost": 19,
+            "gained": 10
+          },
+          "Ordering": {
+            "correct": 58,
+            "lost": 32,
+            "gained": 22
+          }
+        },
+        "passed": "00000010000111101001011111101101100001001000000000110110101111010100010000001000000010100101000010100100001000101111110110001000011001110000001110110101000100111000101100001010100001100100010001110010101100011101011111000011000010000100100101100000011010011101000001001000110100000011010011100111100000010100100111010000000001100000011010010000011000000000000001011111110001010100101101000001000001000100000100001000000101010010110000100001100100000100001101000100000010000000100000010001000010000100000110000000",
+        "letters": {
+          "D": 189,
+          "A": 170,
+          "B": 144,
+          "C": 9
+        },
+        "predictions": "DADADAADBBADDDAADDACBDBAADAADADABAAADABBDDBDAADBDADDDBADBBDADAADBDBDDBDDDBADDBADDADDDBBDBDADAAAADADBDABBABBABADBDDADABDDCDAADBBDABABABDADDDADDDDDDDDAAADDDBBDDBDDDBADDDBDDBAAAAABDBADBABDAAADAABADADAAAADBBDDDADDBABDBAADABDDBABAABDBBBBBABDAABDDDAABABBDDAAAADDABDABABBDDBADCBDBDDADBDDDDBDBDADBBBDBAABBDBBDDADBDDBBBABAADDAAAAABDDAABDABAADBBADDDDBDBDDDDDABADBBADABDDAADDAAADBADABDBBDCBDDBBBBBAAADDCADBADDDADAAAADACAAADADABBDADBABBBADBBBDAABDBBDDBAADDDAABBDBCDBADACAADBDDAAADCABBABADDAABDADDAABDBAABBBBBDBDBAAAABAABBBBA"
+      },
+      "short": {
+        "correct": 166,
+        "lost": 66,
+        "gained": 36,
+        "by_domain": {
+          "SQL": {
+            "correct": 25,
+            "lost": 28,
+            "gained": 6
+          },
+          "Python": {
+            "correct": 18,
+            "lost": 10,
+            "gained": 8
+          },
+          "Arithmetic": {
+            "correct": 52,
+            "lost": 17,
+            "gained": 8
+          },
+          "Ordering": {
+            "correct": 71,
+            "lost": 11,
+            "gained": 14
+          }
+        },
+        "passed": "00000101000001100000001010100001100000001111000010000001011111100100101001000010001011000011100011100100000000000000000111110000010100110100000000001000000000101000001000001110001000111110000010100001101110010100100001000100000000000001000000001000001000101000010101010101100110110010111110000000000000100000100100000010000001101100011101000101001000001001000000010110000000101010001101100000111000110001101100010101001101000101000000000111100011100001000101010110100110001001001000011100000000000110001110001001",
+        "unfinished": 57,
+        "sha256": "3c3a30a8a71d5ccea22c20d436d2f9c949be33eee2b22ea5fd0a84deffe5b731"
+      }
+    },
+    "mix850": {
+      "name": "APW mix850",
+      "disk": 6318002304,
+      "raw": {
+        "repeat": "4aada58357ec44d67773646a8cb6bbbfcaed27f4a50970159fcdbde4fcf3fd40",
+        "tf": "635ebfebe3e77b2d12ddd05fa85d0e90703427b82efac8f35ceca2fd3157a68d",
+        "quiz": "9becd1247e1c767d589b2fbe1c09d8d05bd9a61e1408464eb571e856f1560429"
+      },
+      "peak": 5073010688,
+      "decode": {
+        "samples": [
+          148.01055746486585,
+          149.11959555947675,
+          149.33609522798272,
+          147.9560684647484,
+          146.96037913463482
+        ],
+        "median": 148.01055746486585,
+        "minimum": 146.96037913463482,
+        "maximum": 149.33609522798272
+      },
+      "ttft": {
+        "samples": [
+          201.1574,
+          157.7183,
+          157.8657,
+          159.82750000000001,
+          158.7924
+        ],
+        "median": 158.7924,
+        "minimum": 157.7183,
+        "maximum": 201.1574
+      },
+      "kl_windows": [
+        0.21461726045394136,
+        0.18617241247806154,
+        0.2628697624936478,
+        0.20624268487946487
+      ],
+      "kl": 0.2174755300762789,
+      "nll": 4.094521636539968,
+      "top1": 377,
+      "quiz": {
+        "correct": 189,
+        "lost": 76,
+        "gained": 71,
+        "by_domain": {
+          "SQL": {
+            "correct": 49,
+            "lost": 26,
+            "gained": 32
+          },
+          "Python": {
+            "correct": 46,
+            "lost": 4,
+            "gained": 10
+          },
+          "Arithmetic": {
+            "correct": 34,
+            "lost": 18,
+            "gained": 9
+          },
+          "Ordering": {
+            "correct": 60,
+            "lost": 28,
+            "gained": 20
+          }
+        },
+        "passed": "00000001000101111000010111101001100001001100001100110110011111010101011001001100001011010100000010101100001000011110100110000001010100110100000110110101000000011000101100001010110001110101010001110110011110011100011111010001000000000110100100100000011010001101000000001111010100000011010011111110000000000000100111010000000001100000011010100000111001000000101011001111110001001010000101000001001010000100000100000000000111011000111000010011100100010101001100000000000010000000000100010011000010000101000110000000",
+        "letters": {
+          "A": 263,
+          "D": 136,
+          "B": 108,
+          "C": 5
+        },
+        "predictions": "AADBAABAABADADABDAAADDAAADAADDDABBAAAAAADBDDAAAADADDDBADAADADAADADBBDBBDDAAADAAAAACADAAAADAAAAAADADAAABBABBAADAADDAAAABDCDAAABAAABBDADDADBAADDADDADDAADDDDDADDADDDAADDDBDBBAAAABBABDDBAAAAABDAABADADABAAAABDAAADDBAAABAADAAADABBAABDAABABAABAAADABAABAAADDAAAADAABBAADBDDBAADDAAADDADBDDDABDBDADBBBBAAAAABBADDAABADABBABAADDAAAABDBDAABDABBADBBADDBAAABDADDBAADDABADBBADDAAAAAADBADAADBAABADAAABBBAAADDCADAABAAADAAAADBCAAADBDBAADADAABBDAABBBAAABAAABABAAADDAAABDAAABADDAAAAADDABADCDBBABBDBAAAAADDAAADBAABBBABDBDAAAAABAABABBA"
+      },
+      "short": {
+        "correct": 152,
+        "lost": 79,
+        "gained": 35,
+        "by_domain": {
+          "SQL": {
+            "correct": 20,
+            "lost": 32,
+            "gained": 5
+          },
+          "Python": {
+            "correct": 23,
+            "lost": 11,
+            "gained": 14
+          },
+          "Arithmetic": {
+            "correct": 48,
+            "lost": 19,
+            "gained": 6
+          },
+          "Ordering": {
+            "correct": 61,
+            "lost": 17,
+            "gained": 10
+          }
+        },
+        "passed": "00000101000001100000001100100001100000001111000011101000111111000000111001000000001010010001100010000100000000000000000011010000010000110000000000001100000000101000001100001110001000101111000010100001101100000100100001000100000000000001000000001000001000101100010101000001100110010000101110010000010000000000000100010010000110000100011101110101001000001101010000010010000000001010001100100001011000110000001000010000000001000101000100000111100011100001000001010100110111001001001000010010001000000110101110001001",
+        "unfinished": 40,
+        "sha256": "da95786bc96db4dbbe81cbff6b79ff59e92ac1afdb4d6e3ea747f345434da4bd"
+      }
+    }
+  }
+}

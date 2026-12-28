@@ -18,7 +18,7 @@ from .planner import (APW_WORKSPACE, DOMAINS, HERE, PACKET_OVERHEAD, RUNS, SIZES
                       allocate, plan, read, settings)
 
 SUBJECTS = {s["id"]:s for s in read(HERE / "subjects.json")}
-SHARED = {"saving", "format", "vram_mb", "max_lost", "tests"}
+SHARED = {"saving", "format", "vram_mb", "max_lost", "tests", "min_bits"}
 
 
 def inventory():

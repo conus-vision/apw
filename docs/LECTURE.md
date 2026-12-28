@@ -1,5 +1,20 @@
 # Adaptive Packed Weights · Lecture notes
 
+[Research film and transcript · 2:27](RESEARCH_UPDATE.md) · [Slides](../media/APW-comparison.pptx) · [PDF](../media/APW-comparison.pdf) · [Download the 16 results](../media/apw-comparison.csv)
+
+> [!IMPORTANT]
+> **Archive · v0.2 · 10:13. What changed after recording?**
+>
+> [v0.3](ITERATION_V03_CONTROLS.md) found a prefill bottleneck at small microbatches and much shorter math answers under the arithmetic profile. [v0.4](ITERATION_V04_IMATRIX_FA.md) tested importance-weighted FFN formats without T128 and enabled Flash Attention for Q8_0 KV.
+>
+> At `ctx=8192` the standalone GGUF used **5.159 GB** and mix850 **5.073 GB**. That saves **16.5% and 17.9%** against the matching Q8_0 baseline, or **32.5% and 33.6%** against the earlier F32 setup. The original video and transcript below retain their historical measurements.
+
+**After v0.4** · [Research update in six slides](../media/APW-comparison.pptx) · [Full benchmark tables](COMPARISON.md)
+
+The unmodified public BF16 file reached 50.4 tok/s at a peak of 17.346 GB. With the position factors aligned to Q4, the same weights reached 50.7 tok/s. Exact short answers rose from 199 to 201 out of 512. The BF16 rows keep the same Q8_0 cache as the main comparison.
+
+The public IQ3_M file used 5.044 GB and returned 180 exact short answers versus 187 for APW GGUF. It led on multiple choice, 212 to 203. In the separate conversion test with the same Q4 source and cache, llama.cpp IQ3_M used 5.044 GB of GPU memory versus 5.159 GB for the standalone APW recipe. The two ran at 161.1 and 158.0 tok/s. APW scored four more answers on a 512-item choice test but lost more previously correct answers. The slides explain how to test specialization and what it would cost to load extra precision for one request.
+
 [Watch the lecture](https://apw.conus.vision/#demo) · [Download MP4](https://raw.githubusercontent.com/conus-vision/apw/main/media/apw-studio.mp4) · [English captions](../media/apw.vtt) · [Studio guide](STUDIO.md)
 
 First alpha by Volodymyr Moskvin, Conus Vision · [info@conus.vision](mailto:info@conus.vision). Experiments continue. Independent tests, feedback and collaboration are welcome.

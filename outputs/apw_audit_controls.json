@@ -1,0 +1,305 @@
+{
+  "scope": "Independent audit on one RTX 4090. One request per mode, fixed input, no adapters. DXGI local peak in bytes. GPU before = free MiB, utilization percent. Logits rescored in float64.",
+  "runner_sha256": "155d5d907f75059b3781d8464dd1729dc76c21f3eab11c603659c464f17f51b4",
+  "cuda_dll_sha256": "43ed1040bdb96a56d997b199efe93d0ce5356a6bbcf6c2cf8732990362a873fb",
+  "runs": {
+    "long_f32": {
+      "gpu_before": [
+        9438,
+        38
+      ],
+      "peak": 8082423808,
+      "ttft": 209.5839,
+      "tps": 108.06755805099904,
+      "steps": 127,
+      "config": {
+        "adapters": [],
+        "batch": 1536,
+        "context": 8192,
+        "flash_attn": "off",
+        "new_tokens": 128,
+        "stop_eos": false,
+        "teacher_force": false,
+        "type_k": "f32",
+        "type_v": "f32",
+        "ubatch": 512,
+        "warm_tokens": 8
+      },
+      "stage_peaks": {
+        "decode": 8082423808,
+        "load": 8004829184,
+        "prefill": 8082423808,
+        "switch": 8057257984,
+        "warmup": 8004829184
+      },
+      "input_tokens": 1024,
+      "raw_sha256": "5d50028ac58df651bfa44245100b7f53e5e2f95404bc9e7fd6208bfdf8ab03d3",
+      "kv_MiB": 2048.0,
+      "compute_MiB": 564.01,
+      "decode_s": 1.1751908
+    },
+    "long_q8": {
+      "gpu_before": [
+        10007,
+        8
+      ],
+      "peak": 6178209792,
+      "ttft": 120.5894,
+      "tps": 119.28350250927407,
+      "steps": 127,
+      "config": {
+        "adapters": [],
+        "batch": 1536,
+        "context": 8192,
+        "flash_attn": "on",
+        "new_tokens": 128,
+        "stop_eos": false,
+        "teacher_force": false,
+        "type_k": "q8_0",
+        "type_v": "q8_0",
+        "ubatch": 512,
+        "warm_tokens": 8
+      },
+      "stage_peaks": {
+        "decode": 6178209792,
+        "load": 6115295232,
+        "prefill": 6178209792,
+        "switch": 6167724032,
+        "warmup": 6115295232
+      },
+      "input_tokens": 1024,
+      "raw_sha256": "f4b80eb6b564db44e28b968503ee8a467e2ee8eed53c88d4973d5ed4a75a3c57",
+      "kv_MiB": 544.0,
+      "compute_MiB": 266.5,
+      "decode_s": 1.0646904
+    },
+    "long_f16": {
+      "gpu_before": [
+        10073,
+        8
+      ],
+      "peak": 6673137664,
+      "ttft": 117.1802,
+      "tps": 121.26215378580922,
+      "steps": 127,
+      "config": {
+        "adapters": [],
+        "batch": 1536,
+        "context": 8192,
+        "flash_attn": "on",
+        "new_tokens": 128,
+        "stop_eos": false,
+        "teacher_force": false,
+        "type_k": "f16",
+        "type_v": "f16",
+        "ubatch": 512,
+        "warm_tokens": 8
+      },
+      "stage_peaks": {
+        "decode": 6673137664,
+        "load": 6610223104,
+        "prefill": 6673137664,
+        "switch": 6662651904,
+        "warmup": 6610223104
+      },
+      "input_tokens": 1024,
+      "raw_sha256": "a630eb348a061bd3c8c62417f5df2685578d46b33332fac3ae9ef73bcecc851a",
+      "kv_MiB": 1024.0,
+      "compute_MiB": 258.5,
+      "decode_s": 1.0473177
+    },
+    "long_f16off": {
+      "gpu_before": [
+        10077,
+        9
+      ],
+      "peak": 7038042112,
+      "ttft": 247.15019999999998,
+      "tps": 114.47963686698621,
+      "steps": 127,
+      "config": {
+        "adapters": [],
+        "batch": 1536,
+        "context": 8192,
+        "flash_attn": "off",
+        "new_tokens": 128,
+        "stop_eos": false,
+        "teacher_force": false,
+        "type_k": "f16",
+        "type_v": "f16",
+        "ubatch": 512,
+        "warm_tokens": 8
+      },
+      "stage_peaks": {
+        "decode": 7038042112,
+        "load": 6931087360,
+        "prefill": 7038042112,
+        "switch": 6983516160,
+        "warmup": 6931087360
+      },
+      "input_tokens": 1024,
+      "raw_sha256": "8756875441f553490c0fad0ca1b2cbf5b9e5e6f3a1e2129bfa89fe892d9253a7",
+      "kv_MiB": 1024.0,
+      "compute_MiB": 564.01,
+      "decode_s": 1.1093676
+    },
+    "tf_f32": {
+      "gpu_before": [
+        10075,
+        9
+      ],
+      "peak": 5611978752,
+      "ttft": 80.4028,
+      "mean_nll": 4.315626709025563,
+      "mean_kl": 0.0,
+      "max_abs_err": 0.0,
+      "top1_match": 128,
+      "config": {
+        "adapters": [],
+        "batch": 512,
+        "context": 512,
+        "flash_attn": "off",
+        "new_tokens": 128,
+        "stop_eos": false,
+        "teacher_force": true,
+        "type_k": "f32",
+        "type_v": "f32",
+        "ubatch": 256,
+        "warm_tokens": 8
+      },
+      "stage_peaks": {
+        "decode": 5611978752,
+        "load": 5534384128,
+        "prefill": 5611978752,
+        "switch": 5586812928,
+        "warmup": 5534384128
+      },
+      "input_tokens": 256,
+      "raw_sha256": "968832133a8de5922f64df55c7a50e278830546916ccbcae88d85839aa64ea15",
+      "logits_sha256": "8dd3c78175306302dbe6f0e5e603968299780d29177d6357f705b75a69f05977"
+    },
+    "tf_q8": {
+      "gpu_before": [
+        10038,
+        10
+      ],
+      "peak": 5498732544,
+      "ttft": 48.818,
+      "mean_nll": 4.316457998197566,
+      "mean_kl": 0.0009424599993545936,
+      "max_abs_err": 0.6371685266494751,
+      "top1_match": 128,
+      "delta_vs_stored": {
+        "mean_nll": -8.881784197001252e-16,
+        "mean_kl": -1.0624097088185458e-15,
+        "max_abs_err": 0.0,
+        "top1_match": 0
+      },
+      "config": {
+        "adapters": [],
+        "batch": 512,
+        "context": 512,
+        "flash_attn": "on",
+        "new_tokens": 128,
+        "stop_eos": false,
+        "teacher_force": true,
+        "type_k": "q8_0",
+        "type_v": "q8_0",
+        "ubatch": 256,
+        "warm_tokens": 8
+      },
+      "stage_peaks": {
+        "decode": 5498732544,
+        "load": 5435817984,
+        "prefill": 5498732544,
+        "switch": 5488246784,
+        "warmup": 5435817984
+      },
+      "input_tokens": 256,
+      "raw_sha256": "061b4124419ebdb760ee4fa03b5d1d7ee193b85322c5dd233cb2ea47f0cdcb30",
+      "logits_sha256": "dbe47f4092d85ce1a50a1913a2bbe99f645367c30638c0094010658926cb69b3"
+    },
+    "tf_f16": {
+      "gpu_before": [
+        10038,
+        9
+      ],
+      "peak": 5530189824,
+      "ttft": 50.4552,
+      "mean_nll": 4.316583618746857,
+      "mean_kl": 0.0009143898095284294,
+      "max_abs_err": 0.5963461399078369,
+      "top1_match": 127,
+      "delta_vs_stored": {
+        "mean_nll": 2.6645352591003757e-15,
+        "mean_kl": 1.4319058092016057e-15,
+        "max_abs_err": 0.0,
+        "top1_match": 0
+      },
+      "config": {
+        "adapters": [],
+        "batch": 512,
+        "context": 512,
+        "flash_attn": "on",
+        "new_tokens": 128,
+        "stop_eos": false,
+        "teacher_force": true,
+        "type_k": "f16",
+        "type_v": "f16",
+        "ubatch": 256,
+        "warm_tokens": 8
+      },
+      "stage_peaks": {
+        "decode": 5530189824,
+        "load": 5467275264,
+        "prefill": 5530189824,
+        "switch": 5519704064,
+        "warmup": 5467275264
+      },
+      "input_tokens": 256,
+      "raw_sha256": "a63a48ecaaa4295a3eeb5578b4df0be47d93153e3024669bfc3b209d64965721",
+      "logits_sha256": "e83a8f3aa6624273dba5dd976e6edbbe8b9750c415be165b05053d0b7ebfe68d"
+    },
+    "tf_v02": {
+      "gpu_before": [
+        10075,
+        7
+      ],
+      "peak": 4389339136,
+      "ttft": 145.1929,
+      "mean_nll": 5.614268239125462,
+      "mean_kl": 1.3315170769818157,
+      "max_abs_err": 14.892545700073242,
+      "top1_match": 37,
+      "delta_vs_stored": {
+        "mean_nll": -2.6645352591003757e-15,
+        "mean_kl": 5.995204332975845e-15,
+        "max_abs_err": 0.0,
+        "top1_match": 0
+      },
+      "config": {
+        "adapters": [],
+        "batch": 512,
+        "context": 512,
+        "flash_attn": "on",
+        "new_tokens": 128,
+        "stop_eos": false,
+        "teacher_force": true,
+        "type_k": "q8_0",
+        "type_v": "q8_0",
+        "ubatch": 256,
+        "warm_tokens": 8
+      },
+      "stage_peaks": {
+        "decode": 4389339136,
+        "load": 4196401152,
+        "prefill": 4389339136,
+        "switch": 4362076160,
+        "warmup": 4196401152
+      },
+      "input_tokens": 256,
+      "raw_sha256": "5280482640ccc278dbe3b9791d314d43e5dc658bd7f76297e09d653b028d85b3",
+      "logits_sha256": "f06cfea33ab02ad5fac3edf76775ee215bc0736bbe6c05f347fc4d0b0365fa26"
+    }
+  }
+}

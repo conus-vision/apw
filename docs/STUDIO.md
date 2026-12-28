@@ -44,14 +44,22 @@ The live checks are small, two-choice probes. They cannot establish that a model
 
 ### Local measurements
 
-The following runs used a 5% reduction target, four checks per selected domain and a 512-token context. Each model kept the eight answers it originally got right.
+These Studio runs use a different planner from the [v0.4 backend experiments](ITERATION_V04_IMATRIX_FA.md). The following runs used a 5% reduction target, four checks per selected domain and a 512-token context. Each model kept the eight elementary two-choice answers it originally got right.
 
 | Model and output | Domains | Highest sampled VRAM, original | Candidate | Output size |
 |---|---|---:|---:|---:|
 | Qwen 3.5 4B GGUF | SQL and statistics | 3.530 GB | 3.397 GB | 2.516 GB file, down from 2.649 GB |
 | Llama 3.1 8B APW | HTML & CSS and UI & UX design, plus a form design request | 5.360 GB | 5.182 GB | 2.395 GB of additional packets |
 
-In the separate packaged profile at an 8% target, the Llama GGUF lost two previously correct Python answers and four arithmetic answers. That candidate failed the strict zero-loss threshold. The [earlier APW benchmarks](RESULTS.md) used different settings and workloads.
+In the separate packaged profile at an 8% target, the Llama GGUF reduced observed VRAM from 5.539 to 5.146 GB and lost two previously correct Python answers and four arithmetic answers. Two of the arithmetic answers gave the right value inside an expression and failed the strict format check. That candidate failed the strict zero-loss threshold. The [earlier APW benchmarks](RESULTS.md) used different settings and workloads.
+
+Note that `studio-probe.exe` (live table above) reported a **5.360 GB** baseline on Llama 3.1 8B, whereas `llama-vram-runner.exe` (packaged and backend benchmarks) reported **5.536–5.539 GB** (~178 MB higher). The two binaries allocate different context/batch/graph buffers (`batch=384`, no pinned `token_embd` override in `studio-probe` vs `batch=256/512` and explicit GPU embedding placement in `llama-vram-runner`), so compare each candidate only against its own runner's baseline.
+
+### Live calibration limits & the Q2 guardrail
+
+Each of the 57 domain templates in `studio/subjects.json` currently uses **one short example** (130–188 characters, median 157) for activation calibration and up to 4 elementary two-choice probes (167/228 expected answers are ≤8 characters). Those checks detect severe collapse, not regressions in real code generation, multi-step reasoning or long-context recall.
+
+The greedy knapsack planner can also assign low-sensitivity early layers directly to `Q2_K` even at a **1% target** (for example, run `20261227-231348` dropped two matrices to `Q2_K` and three to `Q3_K`, losing one Python and one arithmetic answer). Use `--min-bits 3` in `studio.control` (or `plan_alternatives()` in `studio/planner.py`) to compare a **Q3-only** guardrail (available up to ~12% on Llama 3.1 8B) against the default `Q2/Q3/Q4` allocation. `plan()` and `studio.control analyze` also emit explicit warnings whenever a plan drops matrices to `Q2_K` or relies on two-choice probes.
 
 ## Command line
 
@@ -80,7 +88,7 @@ Try asking “Plan a GGUF for SQL and statistics, aim for 5% smaller, keep zero 
 
 ```powershell
 python -m studio.control presets
-python -m studio.control suggest --model llama31 --preset code --saving 5 --max-lost 0
+python -m studio.control suggest --model llama31 --preset code --saving 5 --min-bits 3 --max-lost 0
 python -m studio.control current
 ```
 

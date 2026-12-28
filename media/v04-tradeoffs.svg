@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 425" width="560" height="425" role="img" aria-labelledby="title desc">
+  <title id="title">APW v0.4 · Peak VRAM and logit drift</title>
+  <desc id="desc">Lower left is better. With Q8_0 KV, the old T128 recipe used 5.077 GB with KL 1.3315. At about the same memory Q2im had KL 0.2753, mix850 had 0.2146. The standalone Q3im plus Q6 to Q4 file used 5.159 GB with KL 0.1193. The original used 6.178 GB with KL 0.0009. VRAM at context 8192, KL measured separately on 128 forced tokens.</desc>
+  <style>text{font:18px "Segoe UI",Arial,sans-serif;fill:#212426;font-variant-numeric:tabular-nums}.key{font-weight:600}.axis{fill:#4a5553;font-size:16px}.green{fill:#215e50;font-weight:600}</style>
+  <rect width="560" height="425" rx="18" fill="#f6f8f7"/>
+  <path d="M18 2v32M2 18h32M6.7 6.7l22.6 22.6M6.7 29.3 29.3 6.7" transform="translate(15 14) scale(.76)" stroke="#215e50" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="56" y="34" class="key">KL vs Q4_K_M</text>
+  <circle cx="300" cy="28" r="6" fill="#215e50"/><text x="315" y="34">GGUF</text>
+  <path d="M402 21h13v13h-13z" fill="#212426"/><text x="425" y="34">APW .lvw</text>
+  <path d="M54 63H524M54 163H524M54 263H524M54 363H524M54 63V363M242 63V363M430 63V363M524 63V363" fill="none" stroke="#ced7d4"/>
+  <g text-anchor="end"><text x="43" y="69" class="axis">1.5</text><text x="43" y="169" class="axis">1.0</text><text x="43" y="269" class="axis">0.5</text><text x="43" y="368" class="axis">0</text></g>
+  <text x="54" y="392" text-anchor="middle" class="axis">5.0</text><text x="242" y="392" text-anchor="middle" class="axis">5.5</text><text x="430" y="392" text-anchor="middle" class="axis">6.0</text>
+  <text x="525" y="412" text-anchor="end" class="axis">Peak GB · 8,192 context · Q8_0 KV</text>
+  <g fill="none" stroke="#677572" stroke-width="1.2">
+    <path d="M83 97H124M83 308V175H159M81.45 320H121L164 224H186M114 339H164L205 290H223M497 363V326"/>
+  </g>
+  <g fill="#212426"><rect x="77" y="90.7" width="12" height="12"/><rect x="75.45" y="314.08" width="12" height="12"/></g>
+  <g fill="#215e50"><circle cx="83.03" cy="307.94" r="6.5"/><circle cx="113.78" cy="339.15" r="6.5"/><circle cx="497.01" cy="362.81" r="6.5"/></g>
+  <text x="135" y="102" class="key">v0.2 base · T128</text><text x="135" y="125" class="axis">5.077 GB / 1.3315</text>
+  <text x="170" y="180" class="green">Uniform Q2im</text><text x="170" y="201" class="axis">5.077 GB / 0.2753</text>
+  <text x="196" y="230" class="key">mix850 · no T128</text><text x="196" y="251" class="axis">5.073 GB / 0.2146</text>
+  <text x="233" y="295" class="green">Q3im + Q6→Q4</text><text x="233" y="316" class="axis">5.159 GB / 0.1193</text>
+  <text x="522" y="293" class="green" text-anchor="end">Original</text><text x="522" y="315" class="axis" text-anchor="end">6.178 / 0.0009</text>
+</svg>

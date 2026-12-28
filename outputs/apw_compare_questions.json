@@ -1,0 +1,6146 @@
+[
+  {
+    "id": "Arithmetic_106",
+    "domain": "Arithmetic",
+    "question": "What is 35 minus 10 plus 8?",
+    "options": [
+      36,
+      32,
+      33,
+      31
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_047",
+    "domain": "Python",
+    "question": "In Python 3, v = [5, 14, 7, 6, 16, 4]. What is the value of sorted(v)[2]?",
+    "options": [
+      7,
+      6,
+      8,
+      9
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_033",
+    "domain": "Ordering",
+    "question": "Ivan finished before Anna. Finn finished before Ben. Chen finished before Ivan. Ben finished before Chen. Who finished second among these five?",
+    "options": [
+      "Chen",
+      "Ben",
+      "Finn",
+      "Anna"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_117",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 2, 13, 4, NULL, 2, 14, 9. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 13",
+    "options": [
+      28,
+      24,
+      25,
+      27
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_090",
+    "domain": "Arithmetic",
+    "question": "What is 167 minus 8 plus 14?",
+    "options": [
+      175,
+      176,
+      173,
+      171
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_050",
+    "domain": "Python",
+    "question": "In Python 3, v = [14, 13, 1, 3, 2, 8]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      4,
+      2,
+      3,
+      5
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_080",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 3, 1, 6, NULL, 3, 10, 9. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 16",
+    "options": [
+      5,
+      6,
+      4,
+      8
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_067",
+    "domain": "Ordering",
+    "question": "Jane finished before Ivan. Chen finished before Finn. Ivan finished before Chen. Finn finished before Anna. Who finished last among these five?",
+    "options": [
+      "Anna",
+      "Finn",
+      "Chen",
+      "Ivan"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_104",
+    "domain": "Python",
+    "question": "In Python 3, v = [11, 8, 13, 6, 1, 2]. What is the value of sum(v[1:4])?",
+    "options": [
+      25,
+      24,
+      26,
+      27
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_057",
+    "domain": "Python",
+    "question": "In Python 3, v = [14, 1, 16, 13, 6, 12]. What is the value of v[-2] + v[0]?",
+    "options": [
+      17,
+      23,
+      18,
+      20
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_039",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 23 divided by 9?",
+    "options": [
+      7,
+      3,
+      4,
+      5
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_116",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 1, 15, 2, NULL, 1, 10, 13. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 14",
+    "options": [
+      6,
+      1,
+      5,
+      4
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_071",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 152 divided by 7?",
+    "options": [
+      8,
+      3,
+      2,
+      5
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_043",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 12, 14, 15, NULL, 12, 2, 9. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 2",
+    "options": [
+      5,
+      3,
+      1,
+      2
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_111",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 128 divided by 12?",
+    "options": [
+      8,
+      11,
+      9,
+      6
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_024",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 4, 2, 12, NULL, 4, 11, 14. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 8",
+    "options": [
+      3,
+      2,
+      0,
+      5
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_010",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 2, 10, 9, NULL, 2, 4, 8. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 9",
+    "options": [
+      4,
+      0,
+      1,
+      2
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_094",
+    "domain": "Python",
+    "question": "In Python 3, v = [10, 15, 3, 5, 13, 9]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_099",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 16, 5, 14, NULL, 16, 4, 13. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 4",
+    "options": [
+      5,
+      4,
+      3,
+      6
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_106",
+    "domain": "Ordering",
+    "question": "Ivan finished before Hana. Mona finished before Finn. Greg finished before Mona. Hana finished before Greg. Who finished third among these five?",
+    "options": [
+      "Hana",
+      "Finn",
+      "Greg",
+      "Ivan"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_090",
+    "domain": "Ordering",
+    "question": "Noah finished before Jane. Chen finished before Noah. Mona finished before Ben. Ben finished before Chen. Who finished third among these five?",
+    "options": [
+      "Mona",
+      "Noah",
+      "Chen",
+      "Ben"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_009",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 12, 16, 15, NULL, 12, 11, 4. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 16",
+    "options": [
+      14,
+      13,
+      18,
+      16
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_014",
+    "domain": "Arithmetic",
+    "question": "What is 174 minus 15 plus 5?",
+    "options": [
+      162,
+      164,
+      167,
+      163
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_030",
+    "domain": "Python",
+    "question": "In Python 3, v = [5, 16, 15, 8, 1, 3]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      2,
+      5,
+      1,
+      0
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_019",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 1, 10, 2, NULL, 1, 13, 5. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 13",
+    "options": [
+      13,
+      14,
+      16,
+      12
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_110",
+    "domain": "Python",
+    "question": "In Python 3, v = [6, 2, 4, 8, 16, 14]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      9,
+      7,
+      8,
+      6
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_115",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 8, 12, 9, NULL, 8, 1, 15. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 1",
+    "options": [
+      1,
+      0,
+      4,
+      2
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_107",
+    "domain": "Python",
+    "question": "In Python 3, v = [15, 3, 6, 13, 9, 11]. What is the value of sorted(v)[2]?",
+    "options": [
+      6,
+      11,
+      10,
+      9
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_122",
+    "domain": "Ordering",
+    "question": "Dora finished before Hana. Hana finished before Jane. Kai finished before Eve. Jane finished before Kai. Who finished third among these five?",
+    "options": [
+      "Kai",
+      "Hana",
+      "Eve",
+      "Jane"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_065",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 16, 12, 4, NULL, 16, 13, 14. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 12",
+    "options": [
+      71,
+      70,
+      74,
+      72
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_030",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 4, 15, 9, NULL, 4, 3, 1. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 9",
+    "options": [
+      2,
+      4,
+      1,
+      3
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_028",
+    "domain": "Ordering",
+    "question": "Kai finished before Dora. Pia finished before Chen. Dora finished before Pia. Chen finished before Ivan. Who finished first among these five?",
+    "options": [
+      "Kai",
+      "Dora",
+      "Chen",
+      "Ivan"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_126",
+    "domain": "Ordering",
+    "question": "Ivan finished before Kai. Finn finished before Omar. Kai finished before Finn. Ben finished before Ivan. Who finished third among these five?",
+    "options": [
+      "Finn",
+      "Kai",
+      "Omar",
+      "Ivan"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_046",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 10, 1, 12, NULL, 10, 16, 14. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 12",
+    "options": [
+      5,
+      6,
+      3,
+      0
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_100",
+    "domain": "Python",
+    "question": "In Python 3, v = [3, 14, 8, 10, 15, 2]. What is the value of sum(v[1:4])?",
+    "options": [
+      34,
+      32,
+      35,
+      31
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_097",
+    "domain": "Arithmetic",
+    "question": "What is (6 + 5) * 4?",
+    "options": [
+      42,
+      44,
+      45,
+      46
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_087",
+    "domain": "Python",
+    "question": "In Python 3, v = [3, 14, 7, 11, 6, 4]. What is the value of sorted(v)[2]?",
+    "options": [
+      9,
+      8,
+      6,
+      4
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_037",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 16, 12, 11, NULL, 16, 10, 3. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 12",
+    "options": [
+      44,
+      47,
+      42,
+      41
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_077",
+    "domain": "Python",
+    "question": "In Python 3, v = [15, 5, 8, 16, 12, 10]. What is the value of v[-2] + v[0]?",
+    "options": [
+      30,
+      26,
+      28,
+      27
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_121",
+    "domain": "Ordering",
+    "question": "Mona finished before Ivan. Noah finished before Luis. Jane finished before Noah. Ivan finished before Jane. Who finished second among these five?",
+    "options": [
+      "Luis",
+      "Noah",
+      "Ivan",
+      "Mona"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_127",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 15, 9, 5, NULL, 15, 16, 1. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 16",
+    "options": [
+      13,
+      15,
+      19,
+      16
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_083",
+    "domain": "Ordering",
+    "question": "Dora finished before Ben. Jane finished before Luis. Luis finished before Dora. Hana finished before Jane. Who finished last among these five?",
+    "options": [
+      "Hana",
+      "Ben",
+      "Jane",
+      "Luis"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_039",
+    "domain": "Ordering",
+    "question": "Jane finished before Omar. Anna finished before Kai. Omar finished before Ben. Kai finished before Jane. Who finished last among these five?",
+    "options": [
+      "Anna",
+      "Jane",
+      "Ben",
+      "Kai"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_107",
+    "domain": "Ordering",
+    "question": "Anna finished before Dora. Dora finished before Eve. Finn finished before Anna. Pia finished before Finn. Who finished last among these five?",
+    "options": [
+      "Eve",
+      "Dora",
+      "Finn",
+      "Anna"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_002",
+    "domain": "Arithmetic",
+    "question": "What is 23 minus 12 plus 16?",
+    "options": [
+      26,
+      27,
+      24,
+      28
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_020",
+    "domain": "Arithmetic",
+    "question": "What is 14 + 2 * 9?",
+    "options": [
+      35,
+      32,
+      34,
+      33
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_021",
+    "domain": "Ordering",
+    "question": "Kai finished before Greg. Ivan finished before Chen. Ben finished before Kai. Greg finished before Ivan. Who finished second among these five?",
+    "options": [
+      "Kai",
+      "Chen",
+      "Greg",
+      "Ivan"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_012",
+    "domain": "Arithmetic",
+    "question": "What is 11 + 8 * 9?",
+    "options": [
+      83,
+      85,
+      80,
+      86
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_099",
+    "domain": "Ordering",
+    "question": "Mona finished before Greg. Jane finished before Mona. Ivan finished before Jane. Luis finished before Ivan. Who finished last among these five?",
+    "options": [
+      "Ivan",
+      "Mona",
+      "Greg",
+      "Jane"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_102",
+    "domain": "Python",
+    "question": "In Python 3, v = [13, 4, 1, 15, 12, 3]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      4,
+      2,
+      0,
+      1
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_120",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 15, 4, 10, NULL, 15, 2, 3. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 9",
+    "options": [
+      6,
+      5,
+      0,
+      3
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_067",
+    "domain": "Python",
+    "question": "In Python 3, v = [16, 1, 4, 9, 10, 3]. What is the value of sorted(v)[2]?",
+    "options": [
+      7,
+      3,
+      6,
+      4
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_003",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 12, 15, 7, NULL, 12, 5, 9. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 5",
+    "options": [
+      2,
+      5,
+      6,
+      7
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_043",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 112 divided by 16?",
+    "options": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_107",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 62 divided by 15?",
+    "options": [
+      2,
+      1,
+      3,
+      4
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_016",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 6, 9, 3, NULL, 6, 5, 14. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 13",
+    "options": [
+      7,
+      5,
+      4,
+      6
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_092",
+    "domain": "Python",
+    "question": "In Python 3, v = [14, 6, 3, 12, 7, 13]. What is the value of sum(v[1:4])?",
+    "options": [
+      20,
+      21,
+      24,
+      19
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_089",
+    "domain": "Ordering",
+    "question": "Eve finished before Noah. Noah finished before Jane. Jane finished before Kai. Kai finished before Omar. Who finished second among these five?",
+    "options": [
+      "Noah",
+      "Kai",
+      "Eve",
+      "Omar"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_124",
+    "domain": "Ordering",
+    "question": "Dora finished before Luis. Jane finished before Hana. Ben finished before Dora. Luis finished before Jane. Who finished first among these five?",
+    "options": [
+      "Dora",
+      "Luis",
+      "Hana",
+      "Ben"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_086",
+    "domain": "Python",
+    "question": "In Python 3, v = [16, 4, 5, 2, 13, 15]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      3,
+      5,
+      4,
+      2
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_084",
+    "domain": "Ordering",
+    "question": "Omar finished before Kai. Ben finished before Pia. Kai finished before Anna. Pia finished before Omar. Who finished first among these five?",
+    "options": [
+      "Kai",
+      "Pia",
+      "Anna",
+      "Ben"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_076",
+    "domain": "Ordering",
+    "question": "Luis finished before Anna. Finn finished before Chen. Anna finished before Pia. Pia finished before Finn. Who finished first among these five?",
+    "options": [
+      "Luis",
+      "Pia",
+      "Finn",
+      "Chen"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_075",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 2, 14, 1, NULL, 2, 8, 3. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 8",
+    "options": [
+      6,
+      8,
+      10,
+      9
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_032",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 8, 6, 15, NULL, 8, 9, 2. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 7",
+    "options": [
+      5,
+      1,
+      3,
+      2
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_001",
+    "domain": "Arithmetic",
+    "question": "What is (1 + 8) * 14?",
+    "options": [
+      124,
+      129,
+      125,
+      126
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_087",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 8, 11, 3, NULL, 8, 7, 1. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 7",
+    "options": [
+      5,
+      6,
+      8,
+      7
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_062",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 15, 10, 7, NULL, 15, 13, 11. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 7",
+    "options": [
+      7,
+      5,
+      6,
+      3
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_000",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 16, 8, 12, NULL, 16, 3, 6. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 1",
+    "options": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_115",
+    "domain": "Ordering",
+    "question": "Greg finished before Anna. Jane finished before Finn. Ben finished before Greg. Anna finished before Jane. Who finished last among these five?",
+    "options": [
+      "Ben",
+      "Finn",
+      "Anna",
+      "Jane"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_031",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 14, 3, 16, NULL, 14, 2, 8. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 2",
+    "options": [
+      0,
+      2,
+      4,
+      3
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_031",
+    "domain": "Ordering",
+    "question": "Greg finished before Ben. Mona finished before Greg. Omar finished before Mona. Ben finished before Dora. Who finished last among these five?",
+    "options": [
+      "Mona",
+      "Dora",
+      "Omar",
+      "Greg"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_108",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 12, 16, 14, NULL, 12, 10, 9. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 2",
+    "options": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_125",
+    "domain": "Ordering",
+    "question": "Noah finished before Omar. Chen finished before Noah. Omar finished before Hana. Dora finished before Chen. Who finished second among these five?",
+    "options": [
+      "Hana",
+      "Chen",
+      "Noah",
+      "Omar"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_051",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 12 divided by 5?",
+    "options": [
+      2,
+      0,
+      4,
+      1
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_033",
+    "domain": "Arithmetic",
+    "question": "What is (10 + 11) * 2?",
+    "options": [
+      40,
+      43,
+      41,
+      42
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_037",
+    "domain": "Ordering",
+    "question": "Finn finished before Jane. Greg finished before Finn. Luis finished before Greg. Kai finished before Luis. Who finished second among these five?",
+    "options": [
+      "Finn",
+      "Jane",
+      "Luis",
+      "Greg"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_078",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 9, 16, 13, NULL, 9, 5, 12. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 13",
+    "options": [
+      1,
+      4,
+      3,
+      2
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_060",
+    "domain": "Python",
+    "question": "In Python 3, v = [4, 6, 15, 16, 2, 13]. What is the value of sum(v[1:4])?",
+    "options": [
+      37,
+      34,
+      36,
+      38
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_067",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 11, 15, 7, NULL, 11, 13, 8. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 13",
+    "options": [
+      11,
+      16,
+      13,
+      15
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_073",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 1, 11, 15, NULL, 1, 8, 3. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 11",
+    "options": [
+      25,
+      26,
+      23,
+      24
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_049",
+    "domain": "Python",
+    "question": "In Python 3, v = [3, 13, 10, 14, 8, 1]. What is the value of v[-2] + v[0]?",
+    "options": [
+      10,
+      9,
+      11,
+      8
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_049",
+    "domain": "Arithmetic",
+    "question": "What is (2 + 15) * 13?",
+    "options": [
+      218,
+      221,
+      224,
+      223
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_074",
+    "domain": "Ordering",
+    "question": "Omar finished before Ben. Ben finished before Finn. Finn finished before Greg. Dora finished before Omar. Who finished third among these five?",
+    "options": [
+      "Omar",
+      "Greg",
+      "Ben",
+      "Finn"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_108",
+    "domain": "Python",
+    "question": "In Python 3, v = [6, 4, 7, 9, 1, 8]. What is the value of sum(v[1:4])?",
+    "options": [
+      17,
+      23,
+      20,
+      18
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_079",
+    "domain": "Ordering",
+    "question": "Kai finished before Jane. Ivan finished before Chen. Chen finished before Kai. Jane finished before Finn. Who finished last among these five?",
+    "options": [
+      "Ivan",
+      "Kai",
+      "Jane",
+      "Finn"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_022",
+    "domain": "Python",
+    "question": "In Python 3, v = [5, 8, 7, 4, 12, 10]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      4,
+      3,
+      5,
+      7
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_116",
+    "domain": "Arithmetic",
+    "question": "What is 9 + 6 * 8?",
+    "options": [
+      59,
+      57,
+      56,
+      58
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_122",
+    "domain": "Arithmetic",
+    "question": "What is 20 minus 14 plus 13?",
+    "options": [
+      19,
+      22,
+      16,
+      17
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_009",
+    "domain": "Python",
+    "question": "In Python 3, v = [16, 8, 9, 6, 11, 10]. What is the value of v[-2] + v[0]?",
+    "options": [
+      30,
+      26,
+      27,
+      29
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_112",
+    "domain": "Python",
+    "question": "In Python 3, v = [12, 15, 11, 4, 14, 1]. What is the value of sum(v[1:4])?",
+    "options": [
+      32,
+      27,
+      33,
+      30
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_054",
+    "domain": "Python",
+    "question": "In Python 3, v = [1, 4, 8, 13, 6, 11]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      6,
+      2,
+      1,
+      3
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_102",
+    "domain": "Arithmetic",
+    "question": "What is 36 minus 15 plus 13?",
+    "options": [
+      37,
+      33,
+      31,
+      34
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_095",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 10, 9, 16, NULL, 10, 1, 14. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 1",
+    "options": [
+      4,
+      2,
+      1,
+      0
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_076",
+    "domain": "Arithmetic",
+    "question": "What is 1 + 6 * 14?",
+    "options": [
+      84,
+      85,
+      86,
+      88
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_023",
+    "domain": "Python",
+    "question": "In Python 3, v = [2, 13, 12, 6, 8, 15]. What is the value of sorted(v)[2]?",
+    "options": [
+      10,
+      5,
+      8,
+      7
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_058",
+    "domain": "Python",
+    "question": "In Python 3, v = [15, 16, 8, 14, 4, 7]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      5,
+      4,
+      2,
+      3
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_107",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 13, 15, 2, NULL, 13, 1, 5. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 1",
+    "options": [
+      0,
+      3,
+      4,
+      1
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_079",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 11, 3, 13, NULL, 11, 15, 10. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 15",
+    "options": [
+      13,
+      15,
+      12,
+      18
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_003",
+    "domain": "Ordering",
+    "question": "Luis finished before Greg. Dora finished before Luis. Ivan finished before Finn. Finn finished before Dora. Who finished last among these five?",
+    "options": [
+      "Dora",
+      "Finn",
+      "Luis",
+      "Greg"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_036",
+    "domain": "Arithmetic",
+    "question": "What is 11 + 10 * 14?",
+    "options": [
+      150,
+      152,
+      151,
+      148
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_088",
+    "domain": "Ordering",
+    "question": "Jane finished before Noah. Kai finished before Ben. Dora finished before Kai. Noah finished before Dora. Who finished first among these five?",
+    "options": [
+      "Jane",
+      "Ben",
+      "Kai",
+      "Dora"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_099",
+    "domain": "Python",
+    "question": "In Python 3, v = [12, 1, 8, 13, 9, 16]. What is the value of sorted(v)[2]?",
+    "options": [
+      9,
+      6,
+      10,
+      7
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_095",
+    "domain": "Python",
+    "question": "In Python 3, v = [5, 14, 8, 12, 3, 11]. What is the value of sorted(v)[2]?",
+    "options": [
+      6,
+      10,
+      8,
+      7
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_105",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 10, 1, 2, NULL, 10, 15, 11. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 1",
+    "options": [
+      47,
+      50,
+      48,
+      49
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_035",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 73 divided by 3?",
+    "options": [
+      2,
+      4,
+      3,
+      1
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_071",
+    "domain": "Python",
+    "question": "In Python 3, v = [14, 7, 2, 13, 8, 6]. What is the value of sorted(v)[2]?",
+    "options": [
+      4,
+      6,
+      10,
+      7
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_120",
+    "domain": "Arithmetic",
+    "question": "What is 8 + 16 * 12?",
+    "options": [
+      197,
+      200,
+      201,
+      202
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_112",
+    "domain": "Arithmetic",
+    "question": "What is 1 + 12 * 10?",
+    "options": [
+      122,
+      123,
+      121,
+      119
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_073",
+    "domain": "Python",
+    "question": "In Python 3, v = [16, 14, 8, 15, 5, 6]. What is the value of v[-2] + v[0]?",
+    "options": [
+      18,
+      24,
+      21,
+      23
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_070",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 11, 9, 5, NULL, 11, 1, 13. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 5",
+    "options": [
+      7,
+      6,
+      5,
+      2
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_117",
+    "domain": "Arithmetic",
+    "question": "What is (12 + 4) * 16?",
+    "options": [
+      255,
+      253,
+      257,
+      256
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_025",
+    "domain": "Python",
+    "question": "In Python 3, v = [12, 5, 3, 9, 6, 2]. What is the value of v[-2] + v[0]?",
+    "options": [
+      18,
+      21,
+      16,
+      20
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_035",
+    "domain": "Python",
+    "question": "In Python 3, v = [14, 3, 15, 12, 10, 8]. What is the value of sorted(v)[2]?",
+    "options": [
+      11,
+      8,
+      9,
+      10
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_064",
+    "domain": "Ordering",
+    "question": "Ben finished before Noah. Noah finished before Greg. Kai finished before Pia. Greg finished before Kai. Who finished first among these five?",
+    "options": [
+      "Greg",
+      "Kai",
+      "Noah",
+      "Ben"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_073",
+    "domain": "Arithmetic",
+    "question": "What is (15 + 16) * 10?",
+    "options": [
+      310,
+      311,
+      309,
+      307
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_012",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 8, 13, 11, NULL, 8, 7, 5. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 14",
+    "options": [
+      8,
+      2,
+      4,
+      5
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_023",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 9, 2, 5, NULL, 9, 14, 16. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 14",
+    "options": [
+      14,
+      13,
+      15,
+      12
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_007",
+    "domain": "Python",
+    "question": "In Python 3, v = [14, 1, 3, 7, 16, 13]. What is the value of sorted(v)[2]?",
+    "options": [
+      6,
+      7,
+      10,
+      9
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_009",
+    "domain": "Ordering",
+    "question": "Anna finished before Pia. Pia finished before Finn. Eve finished before Dora. Dora finished before Anna. Who finished second among these five?",
+    "options": [
+      "Finn",
+      "Pia",
+      "Dora",
+      "Eve"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_096",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 6, 5, 2, NULL, 6, 15, 8. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 12",
+    "options": [
+      3,
+      7,
+      6,
+      4
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_092",
+    "domain": "Ordering",
+    "question": "Pia finished before Eve. Jane finished before Mona. Eve finished before Jane. Chen finished before Pia. Who finished first among these five?",
+    "options": [
+      "Eve",
+      "Jane",
+      "Chen",
+      "Mona"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_023",
+    "domain": "Ordering",
+    "question": "Mona finished before Noah. Noah finished before Omar. Omar finished before Jane. Jane finished before Luis. Who finished last among these five?",
+    "options": [
+      "Mona",
+      "Omar",
+      "Luis",
+      "Jane"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_041",
+    "domain": "Arithmetic",
+    "question": "What is (3 + 4) * 11?",
+    "options": [
+      80,
+      76,
+      78,
+      77
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_011",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 5, 3, 14, NULL, 5, 9, 4. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 9",
+    "options": [
+      10,
+      12,
+      9,
+      11
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_017",
+    "domain": "Python",
+    "question": "In Python 3, v = [8, 1, 14, 10, 2, 12]. What is the value of v[-2] + v[0]?",
+    "options": [
+      8,
+      9,
+      12,
+      10
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_061",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 15, 9, 13, NULL, 15, 7, 2. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 9",
+    "options": [
+      52,
+      54,
+      50,
+      49
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_019",
+    "domain": "Python",
+    "question": "In Python 3, v = [4, 10, 1, 9, 3, 5]. What is the value of sorted(v)[2]?",
+    "options": [
+      2,
+      7,
+      4,
+      1
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_041",
+    "domain": "Python",
+    "question": "In Python 3, v = [15, 1, 12, 10, 8, 6]. What is the value of v[-2] + v[0]?",
+    "options": [
+      23,
+      21,
+      24,
+      20
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_115",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 74 divided by 14?",
+    "options": [
+      5,
+      3,
+      7,
+      4
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_110",
+    "domain": "Ordering",
+    "question": "Dora finished before Mona. Mona finished before Greg. Ben finished before Dora. Greg finished before Anna. Who finished third among these five?",
+    "options": [
+      "Greg",
+      "Mona",
+      "Dora",
+      "Anna"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_089",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 7, 3, 16, NULL, 7, 14, 9. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 3",
+    "options": [
+      56,
+      57,
+      55,
+      58
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_028",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 1, 10, 14, NULL, 1, 11, 5. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 9",
+    "options": [
+      4,
+      5,
+      3,
+      2
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_120",
+    "domain": "Python",
+    "question": "In Python 3, v = [1, 15, 7, 3, 9, 12]. What is the value of sum(v[1:4])?",
+    "options": [
+      28,
+      25,
+      24,
+      23
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_057",
+    "domain": "Ordering",
+    "question": "Anna finished before Ivan. Ben finished before Anna. Ivan finished before Dora. Dora finished before Omar. Who finished second among these five?",
+    "options": [
+      "Omar",
+      "Anna",
+      "Dora",
+      "Ivan"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_111",
+    "domain": "Ordering",
+    "question": "Kai finished before Dora. Dora finished before Luis. Hana finished before Kai. Mona finished before Hana. Who finished last among these five?",
+    "options": [
+      "Mona",
+      "Hana",
+      "Dora",
+      "Luis"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_063",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 45 divided by 12?",
+    "options": [
+      9,
+      12,
+      7,
+      10
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_060",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 6, 5, 10, NULL, 6, 4, 9. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 11",
+    "options": [
+      8,
+      2,
+      5,
+      7
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_014",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 8, 15, 4, NULL, 8, 9, 13. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 4",
+    "options": [
+      4,
+      6,
+      8,
+      5
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_105",
+    "domain": "Python",
+    "question": "In Python 3, v = [6, 13, 11, 1, 14, 3]. What is the value of v[-2] + v[0]?",
+    "options": [
+      17,
+      21,
+      20,
+      18
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_113",
+    "domain": "Python",
+    "question": "In Python 3, v = [1, 13, 11, 12, 15, 5]. What is the value of v[-2] + v[0]?",
+    "options": [
+      19,
+      17,
+      18,
+      16
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_052",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 4, 2, 13, NULL, 4, 16, 11. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 10",
+    "options": [
+      1,
+      4,
+      2,
+      0
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_074",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 7, 11, 13, NULL, 7, 9, 14. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 13",
+    "options": [
+      3,
+      2,
+      0,
+      4
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_053",
+    "domain": "Python",
+    "question": "In Python 3, v = [4, 8, 9, 2, 10, 16]. What is the value of v[-2] + v[0]?",
+    "options": [
+      15,
+      16,
+      12,
+      14
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_086",
+    "domain": "Ordering",
+    "question": "Eve finished before Jane. Hana finished before Dora. Dora finished before Eve. Luis finished before Hana. Who finished third among these five?",
+    "options": [
+      "Eve",
+      "Luis",
+      "Hana",
+      "Dora"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_085",
+    "domain": "Ordering",
+    "question": "Anna finished before Hana. Kai finished before Anna. Hana finished before Luis. Omar finished before Kai. Who finished second among these five?",
+    "options": [
+      "Hana",
+      "Omar",
+      "Anna",
+      "Kai"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_044",
+    "domain": "Arithmetic",
+    "question": "What is 6 + 13 * 16?",
+    "options": [
+      215,
+      214,
+      217,
+      216
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_120",
+    "domain": "Ordering",
+    "question": "Jane finished before Luis. Ben finished before Finn. Eve finished before Ben. Luis finished before Eve. Who finished first among these five?",
+    "options": [
+      "Eve",
+      "Finn",
+      "Luis",
+      "Jane"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_055",
+    "domain": "Ordering",
+    "question": "Ben finished before Pia. Kai finished before Noah. Noah finished before Ben. Chen finished before Kai. Who finished last among these five?",
+    "options": [
+      "Chen",
+      "Noah",
+      "Kai",
+      "Pia"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_087",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 21 divided by 17?",
+    "options": [
+      3,
+      4,
+      5,
+      7
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_063",
+    "domain": "Python",
+    "question": "In Python 3, v = [15, 13, 3, 6, 4, 10]. What is the value of sorted(v)[2]?",
+    "options": [
+      6,
+      7,
+      3,
+      4
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_015",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 9, 1, 7, NULL, 9, 12, 16. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 12",
+    "options": [
+      13,
+      12,
+      15,
+      9
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_029",
+    "domain": "Ordering",
+    "question": "Ben finished before Anna. Chen finished before Jane. Anna finished before Chen. Finn finished before Ben. Who finished second among these five?",
+    "options": [
+      "Chen",
+      "Jane",
+      "Finn",
+      "Ben"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_114",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 2, 11, 16, NULL, 2, 12, 9. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 16",
+    "options": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_020",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 8, 4, 5, NULL, 8, 1, 12. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 7",
+    "options": [
+      3,
+      6,
+      0,
+      1
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_002",
+    "domain": "Python",
+    "question": "In Python 3, v = [3, 7, 13, 2, 1, 5]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_124",
+    "domain": "Arithmetic",
+    "question": "What is 1 + 6 * 2?",
+    "options": [
+      14,
+      13,
+      16,
+      11
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_043",
+    "domain": "Ordering",
+    "question": "Jane finished before Luis. Chen finished before Anna. Luis finished before Ben. Ben finished before Chen. Who finished last among these five?",
+    "options": [
+      "Anna",
+      "Luis",
+      "Jane",
+      "Chen"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_063",
+    "domain": "Ordering",
+    "question": "Omar finished before Eve. Luis finished before Noah. Eve finished before Luis. Jane finished before Omar. Who finished last among these five?",
+    "options": [
+      "Jane",
+      "Eve",
+      "Noah",
+      "Luis"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_047",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 30 divided by 3?",
+    "options": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_045",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 1, 15, 12, NULL, 1, 7, 8. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 15",
+    "options": [
+      17,
+      13,
+      16,
+      15
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_002",
+    "domain": "Ordering",
+    "question": "Chen finished before Luis. Luis finished before Omar. Omar finished before Mona. Pia finished before Chen. Who finished third among these five?",
+    "options": [
+      "Chen",
+      "Mona",
+      "Omar",
+      "Luis"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_056",
+    "domain": "Ordering",
+    "question": "Luis finished before Kai. Kai finished before Jane. Anna finished before Noah. Jane finished before Anna. Who finished first among these five?",
+    "options": [
+      "Noah",
+      "Jane",
+      "Luis",
+      "Anna"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_061",
+    "domain": "Ordering",
+    "question": "Finn finished before Pia. Pia finished before Ben. Greg finished before Hana. Hana finished before Finn. Who finished second among these five?",
+    "options": [
+      "Pia",
+      "Finn",
+      "Hana",
+      "Ben"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_004",
+    "domain": "Python",
+    "question": "In Python 3, v = [1, 2, 13, 10, 4, 6]. What is the value of sum(v[1:4])?",
+    "options": [
+      28,
+      27,
+      25,
+      26
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_058",
+    "domain": "Ordering",
+    "question": "Ivan finished before Kai. Luis finished before Ivan. Ben finished before Luis. Kai finished before Finn. Who finished third among these five?",
+    "options": [
+      "Finn",
+      "Luis",
+      "Kai",
+      "Ivan"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_046",
+    "domain": "Ordering",
+    "question": "Eve finished before Chen. Pia finished before Luis. Chen finished before Finn. Luis finished before Eve. Who finished third among these five?",
+    "options": [
+      "Eve",
+      "Chen",
+      "Luis",
+      "Pia"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_044",
+    "domain": "Ordering",
+    "question": "Noah finished before Chen. Chen finished before Pia. Pia finished before Ben. Mona finished before Noah. Who finished first among these five?",
+    "options": [
+      "Chen",
+      "Pia",
+      "Ben",
+      "Mona"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_119",
+    "domain": "Python",
+    "question": "In Python 3, v = [3, 15, 5, 1, 6, 10]. What is the value of sorted(v)[2]?",
+    "options": [
+      3,
+      5,
+      4,
+      8
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_100",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 12, 14, 13, NULL, 12, 7, 9. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 11",
+    "options": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_036",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 16, 6, 1, NULL, 16, 5, 14. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 7",
+    "options": [
+      3,
+      6,
+      1,
+      4
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_092",
+    "domain": "Arithmetic",
+    "question": "What is 8 + 7 * 14?",
+    "options": [
+      103,
+      107,
+      106,
+      108
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_116",
+    "domain": "Python",
+    "question": "In Python 3, v = [4, 1, 10, 2, 5, 13]. What is the value of sum(v[1:4])?",
+    "options": [
+      12,
+      10,
+      11,
+      13
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_043",
+    "domain": "Python",
+    "question": "In Python 3, v = [13, 10, 1, 12, 15, 11]. What is the value of sorted(v)[2]?",
+    "options": [
+      11,
+      9,
+      12,
+      14
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_081",
+    "domain": "Arithmetic",
+    "question": "What is (8 + 12) * 1?",
+    "options": [
+      22,
+      19,
+      20,
+      17
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_021",
+    "domain": "Arithmetic",
+    "question": "What is (2 + 14) * 1?",
+    "options": [
+      16,
+      13,
+      15,
+      14
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_013",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 8, 7, 2, NULL, 8, 14, 15. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 7",
+    "options": [
+      51,
+      50,
+      54,
+      52
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_076",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 14, 7, 5, NULL, 14, 2, 1. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 13",
+    "options": [
+      2,
+      4,
+      3,
+      6
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_101",
+    "domain": "Python",
+    "question": "In Python 3, v = [14, 3, 13, 15, 8, 1]. What is the value of v[-2] + v[0]?",
+    "options": [
+      22,
+      23,
+      19,
+      21
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_056",
+    "domain": "Arithmetic",
+    "question": "What is 11 + 2 * 3?",
+    "options": [
+      20,
+      16,
+      19,
+      17
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_006",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 14, 8, 12, NULL, 14, 2, 11. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 12",
+    "options": [
+      5,
+      0,
+      3,
+      1
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_038",
+    "domain": "Python",
+    "question": "In Python 3, v = [1, 13, 8, 9, 6, 5]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      1,
+      0,
+      2,
+      5
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_017",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 12, 16, 5, NULL, 12, 4, 2. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 16",
+    "options": [
+      14,
+      16,
+      18,
+      17
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_106",
+    "domain": "Python",
+    "question": "In Python 3, v = [16, 7, 2, 14, 8, 15]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      4,
+      2,
+      7,
+      6
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_001",
+    "domain": "Python",
+    "question": "In Python 3, v = [12, 3, 15, 1, 5, 7]. What is the value of v[-2] + v[0]?",
+    "options": [
+      17,
+      20,
+      15,
+      14
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_087",
+    "domain": "Ordering",
+    "question": "Kai finished before Omar. Mona finished before Luis. Eve finished before Kai. Omar finished before Mona. Who finished last among these five?",
+    "options": [
+      "Kai",
+      "Omar",
+      "Luis",
+      "Mona"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_074",
+    "domain": "Python",
+    "question": "In Python 3, v = [2, 7, 15, 13, 10, 11]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      2,
+      0,
+      1,
+      4
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_039",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 8, 10, 11, NULL, 8, 6, 13. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 6",
+    "options": [
+      7,
+      6,
+      3,
+      5
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_051",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 14, 2, 9, NULL, 14, 3, 12. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 3",
+    "options": [
+      5,
+      3,
+      0,
+      1
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_098",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 14, 7, 16, NULL, 14, 15, 9. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 16",
+    "options": [
+      2,
+      0,
+      1,
+      4
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_032",
+    "domain": "Arithmetic",
+    "question": "What is 8 + 1 * 10?",
+    "options": [
+      18,
+      16,
+      15,
+      21
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_097",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 10, 9, 13, NULL, 10, 7, 6. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 9",
+    "options": [
+      41,
+      42,
+      40,
+      39
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_077",
+    "domain": "Ordering",
+    "question": "Dora finished before Pia. Chen finished before Luis. Pia finished before Omar. Omar finished before Chen. Who finished second among these five?",
+    "options": [
+      "Pia",
+      "Omar",
+      "Luis",
+      "Dora"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_017",
+    "domain": "Arithmetic",
+    "question": "What is (8 + 11) * 1?",
+    "options": [
+      18,
+      19,
+      22,
+      17
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_117",
+    "domain": "Ordering",
+    "question": "Finn finished before Ivan. Noah finished before Chen. Eve finished before Finn. Ivan finished before Noah. Who finished second among these five?",
+    "options": [
+      "Chen",
+      "Noah",
+      "Eve",
+      "Finn"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_090",
+    "domain": "Python",
+    "question": "In Python 3, v = [12, 11, 1, 8, 16, 10]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      4,
+      3,
+      1,
+      5
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_058",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 13, 2, 11, NULL, 13, 3, 5. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 11",
+    "options": [
+      5,
+      4,
+      0,
+      3
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_009",
+    "domain": "Arithmetic",
+    "question": "What is (2 + 11) * 14?",
+    "options": [
+      183,
+      185,
+      181,
+      182
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_025",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 1, 16, 2, NULL, 1, 15, 13. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 16",
+    "options": [
+      18,
+      16,
+      14,
+      15
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_060",
+    "domain": "Ordering",
+    "question": "Eve finished before Omar. Dora finished before Noah. Noah finished before Ivan. Omar finished before Dora. Who finished first among these five?",
+    "options": [
+      "Eve",
+      "Ivan",
+      "Noah",
+      "Omar"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_067",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 153 divided by 4?",
+    "options": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_119",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 100 divided by 5?",
+    "options": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_076",
+    "domain": "Python",
+    "question": "In Python 3, v = [8, 11, 12, 10, 13, 9]. What is the value of sum(v[1:4])?",
+    "options": [
+      33,
+      31,
+      32,
+      35
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_017",
+    "domain": "Ordering",
+    "question": "Anna finished before Finn. Hana finished before Greg. Finn finished before Hana. Greg finished before Mona. Who finished second among these five?",
+    "options": [
+      "Anna",
+      "Finn",
+      "Hana",
+      "Mona"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_126",
+    "domain": "Python",
+    "question": "In Python 3, v = [2, 9, 14, 5, 13, 3]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      1,
+      5,
+      0,
+      2
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_119",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 2, 15, 10, NULL, 2, 11, 9. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 11",
+    "options": [
+      11,
+      13,
+      8,
+      9
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_065",
+    "domain": "Ordering",
+    "question": "Hana finished before Jane. Dora finished before Noah. Noah finished before Hana. Ben finished before Dora. Who finished second among these five?",
+    "options": [
+      "Noah",
+      "Ben",
+      "Dora",
+      "Hana"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_013",
+    "domain": "Python",
+    "question": "In Python 3, v = [1, 15, 6, 11, 13, 2]. What is the value of v[-2] + v[0]?",
+    "options": [
+      17,
+      16,
+      14,
+      13
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_010",
+    "domain": "Python",
+    "question": "In Python 3, v = [6, 2, 14, 15, 5, 9]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      6,
+      2,
+      0,
+      3
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_042",
+    "domain": "Ordering",
+    "question": "Kai finished before Luis. Luis finished before Jane. Jane finished before Chen. Chen finished before Anna. Who finished third among these five?",
+    "options": [
+      "Luis",
+      "Chen",
+      "Anna",
+      "Jane"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_062",
+    "domain": "Python",
+    "question": "In Python 3, v = [7, 15, 12, 6, 13, 8]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      1,
+      3,
+      6,
+      0
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_004",
+    "domain": "Arithmetic",
+    "question": "What is 3 + 10 * 14?",
+    "options": [
+      144,
+      143,
+      146,
+      142
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_061",
+    "domain": "Arithmetic",
+    "question": "What is (7 + 6) * 13?",
+    "options": [
+      172,
+      169,
+      168,
+      171
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_003",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 136 divided by 10?",
+    "options": [
+      7,
+      6,
+      8,
+      4
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_027",
+    "domain": "Python",
+    "question": "In Python 3, v = [16, 1, 2, 14, 13, 9]. What is the value of sorted(v)[2]?",
+    "options": [
+      8,
+      9,
+      6,
+      7
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_121",
+    "domain": "Arithmetic",
+    "question": "What is (5 + 12) * 15?",
+    "options": [
+      255,
+      256,
+      252,
+      258
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_091",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 16, 7, 6, NULL, 16, 2, 4. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 2",
+    "options": [
+      2,
+      4,
+      3,
+      5
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_114",
+    "domain": "Ordering",
+    "question": "Eve finished before Anna. Ivan finished before Jane. Finn finished before Eve. Jane finished before Finn. Who finished third among these five?",
+    "options": [
+      "Eve",
+      "Ivan",
+      "Anna",
+      "Finn"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_037",
+    "domain": "Arithmetic",
+    "question": "What is (4 + 3) * 1?",
+    "options": [
+      7,
+      4,
+      5,
+      9
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_068",
+    "domain": "Arithmetic",
+    "question": "What is 13 + 10 * 14?",
+    "options": [
+      155,
+      154,
+      150,
+      153
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_011",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 145 divided by 7?",
+    "options": [
+      5,
+      8,
+      7,
+      3
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_094",
+    "domain": "Ordering",
+    "question": "Mona finished before Hana. Hana finished before Ben. Finn finished before Noah. Noah finished before Mona. Who finished third among these five?",
+    "options": [
+      "Hana",
+      "Mona",
+      "Finn",
+      "Noah"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_018",
+    "domain": "Arithmetic",
+    "question": "What is 43 minus 14 plus 2?",
+    "options": [
+      32,
+      29,
+      31,
+      30
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_101",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 1, 4, 13, NULL, 1, 3, 6. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 4",
+    "options": [
+      23,
+      22,
+      21,
+      25
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_006",
+    "domain": "Python",
+    "question": "In Python 3, v = [14, 6, 3, 11, 10, 12]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      1,
+      4,
+      5,
+      7
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_123",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 1, 3, 4, NULL, 1, 11, 10. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 11",
+    "options": [
+      13,
+      11,
+      12,
+      8
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_084",
+    "domain": "Arithmetic",
+    "question": "What is 6 + 8 * 2?",
+    "options": [
+      21,
+      23,
+      25,
+      22
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_086",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 1, 6, 12, NULL, 1, 15, 2. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 12",
+    "options": [
+      3,
+      5,
+      2,
+      0
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_127",
+    "domain": "Ordering",
+    "question": "Greg finished before Ivan. Dora finished before Finn. Jane finished before Greg. Ivan finished before Dora. Who finished last among these five?",
+    "options": [
+      "Jane",
+      "Ivan",
+      "Finn",
+      "Greg"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_088",
+    "domain": "Python",
+    "question": "In Python 3, v = [16, 4, 10, 3, 11, 13]. What is the value of sum(v[1:4])?",
+    "options": [
+      19,
+      17,
+      18,
+      20
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_098",
+    "domain": "Arithmetic",
+    "question": "What is 166 minus 11 plus 4?",
+    "options": [
+      161,
+      157,
+      159,
+      162
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_005",
+    "domain": "Ordering",
+    "question": "Kai finished before Pia. Pia finished before Greg. Ivan finished before Ben. Ben finished before Kai. Who finished second among these five?",
+    "options": [
+      "Ben",
+      "Ivan",
+      "Kai",
+      "Pia"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_054",
+    "domain": "Arithmetic",
+    "question": "What is 53 minus 6 plus 4?",
+    "options": [
+      52,
+      50,
+      51,
+      53
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_117",
+    "domain": "Python",
+    "question": "In Python 3, v = [4, 5, 3, 7, 6, 15]. What is the value of v[-2] + v[0]?",
+    "options": [
+      7,
+      11,
+      10,
+      12
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_059",
+    "domain": "Python",
+    "question": "In Python 3, v = [6, 15, 11, 7, 9, 12]. What is the value of sorted(v)[2]?",
+    "options": [
+      9,
+      7,
+      11,
+      8
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_069",
+    "domain": "Python",
+    "question": "In Python 3, v = [14, 10, 15, 2, 5, 7]. What is the value of v[-2] + v[0]?",
+    "options": [
+      19,
+      20,
+      18,
+      22
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_049",
+    "domain": "Ordering",
+    "question": "Finn finished before Kai. Kai finished before Ivan. Hana finished before Jane. Ivan finished before Hana. Who finished second among these five?",
+    "options": [
+      "Jane",
+      "Finn",
+      "Kai",
+      "Hana"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_001",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 8, 10, 6, NULL, 8, 14, 1. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 10",
+    "options": [
+      24,
+      25,
+      26,
+      21
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_123",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 44 divided by 13?",
+    "options": [
+      2,
+      4,
+      5,
+      3
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_022",
+    "domain": "Ordering",
+    "question": "Omar finished before Pia. Kai finished before Luis. Finn finished before Omar. Pia finished before Kai. Who finished third among these five?",
+    "options": [
+      "Finn",
+      "Omar",
+      "Pia",
+      "Luis"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_090",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 11, 14, 8, NULL, 11, 2, 5. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 8",
+    "options": [
+      3,
+      5,
+      1,
+      4
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_109",
+    "domain": "Python",
+    "question": "In Python 3, v = [3, 14, 13, 16, 9, 7]. What is the value of v[-2] + v[0]?",
+    "options": [
+      13,
+      12,
+      10,
+      15
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_121",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 14, 5, 7, NULL, 14, 3, 6. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 5",
+    "options": [
+      49,
+      43,
+      48,
+      46
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_013",
+    "domain": "Arithmetic",
+    "question": "What is (7 + 9) * 4?",
+    "options": [
+      64,
+      63,
+      65,
+      67
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_036",
+    "domain": "Python",
+    "question": "In Python 3, v = [4, 8, 10, 13, 3, 14]. What is the value of sum(v[1:4])?",
+    "options": [
+      34,
+      31,
+      28,
+      32
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_103",
+    "domain": "Python",
+    "question": "In Python 3, v = [15, 3, 10, 1, 16, 8]. What is the value of sorted(v)[2]?",
+    "options": [
+      8,
+      10,
+      9,
+      11
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_103",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 82 divided by 14?",
+    "options": [
+      13,
+      12,
+      10,
+      14
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_048",
+    "domain": "Arithmetic",
+    "question": "What is 2 + 5 * 11?",
+    "options": [
+      58,
+      56,
+      57,
+      55
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_104",
+    "domain": "Arithmetic",
+    "question": "What is 8 + 6 * 11?",
+    "options": [
+      77,
+      73,
+      74,
+      75
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_097",
+    "domain": "Python",
+    "question": "In Python 3, v = [3, 6, 14, 8, 4, 13]. What is the value of v[-2] + v[0]?",
+    "options": [
+      4,
+      7,
+      10,
+      5
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_024",
+    "domain": "Arithmetic",
+    "question": "What is 14 + 5 * 11?",
+    "options": [
+      70,
+      66,
+      72,
+      69
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_119",
+    "domain": "Ordering",
+    "question": "Eve finished before Dora. Pia finished before Eve. Dora finished before Mona. Mona finished before Kai. Who finished last among these five?",
+    "options": [
+      "Kai",
+      "Eve",
+      "Mona",
+      "Dora"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_115",
+    "domain": "Python",
+    "question": "In Python 3, v = [13, 8, 9, 2, 4, 15]. What is the value of sorted(v)[2]?",
+    "options": [
+      9,
+      6,
+      8,
+      7
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_089",
+    "domain": "Arithmetic",
+    "question": "What is (10 + 6) * 5?",
+    "options": [
+      80,
+      77,
+      78,
+      81
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_055",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 55 divided by 13?",
+    "options": [
+      5,
+      6,
+      2,
+      3
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_011",
+    "domain": "Ordering",
+    "question": "Omar finished before Noah. Noah finished before Luis. Hana finished before Omar. Luis finished before Eve. Who finished last among these five?",
+    "options": [
+      "Hana",
+      "Omar",
+      "Eve",
+      "Noah"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_069",
+    "domain": "Ordering",
+    "question": "Pia finished before Eve. Ivan finished before Jane. Eve finished before Hana. Hana finished before Ivan. Who finished second among these five?",
+    "options": [
+      "Pia",
+      "Ivan",
+      "Hana",
+      "Eve"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_032",
+    "domain": "Ordering",
+    "question": "Noah finished before Pia. Finn finished before Omar. Omar finished before Noah. Jane finished before Finn. Who finished first among these five?",
+    "options": [
+      "Jane",
+      "Finn",
+      "Omar",
+      "Pia"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_111",
+    "domain": "Python",
+    "question": "In Python 3, v = [2, 8, 6, 12, 7, 3]. What is the value of sorted(v)[2]?",
+    "options": [
+      5,
+      6,
+      7,
+      4
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_040",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 7, 15, 9, NULL, 7, 5, 14. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 1",
+    "options": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_047",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 10, 1, 16, NULL, 10, 6, 15. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 6",
+    "options": [
+      6,
+      9,
+      5,
+      3
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_026",
+    "domain": "Arithmetic",
+    "question": "What is 123 minus 11 plus 4?",
+    "options": [
+      118,
+      115,
+      116,
+      119
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_108",
+    "domain": "Ordering",
+    "question": "Finn finished before Hana. Kai finished before Finn. Noah finished before Kai. Anna finished before Noah. Who finished first among these five?",
+    "options": [
+      "Kai",
+      "Noah",
+      "Anna",
+      "Hana"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_053",
+    "domain": "Ordering",
+    "question": "Eve finished before Anna. Finn finished before Eve. Hana finished before Finn. Kai finished before Hana. Who finished second among these five?",
+    "options": [
+      "Hana",
+      "Kai",
+      "Eve",
+      "Anna"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_091",
+    "domain": "Ordering",
+    "question": "Anna finished before Ben. Hana finished before Noah. Ben finished before Eve. Eve finished before Hana. Who finished last among these five?",
+    "options": [
+      "Noah",
+      "Hana",
+      "Eve",
+      "Anna"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_097",
+    "domain": "Ordering",
+    "question": "Ben finished before Anna. Hana finished before Ben. Dora finished before Hana. Chen finished before Dora. Who finished second among these five?",
+    "options": [
+      "Anna",
+      "Hana",
+      "Dora",
+      "Ben"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_088",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 3, 16, 15, NULL, 3, 10, 6. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 1",
+    "options": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_052",
+    "domain": "Python",
+    "question": "In Python 3, v = [8, 5, 4, 6, 15, 11]. What is the value of sum(v[1:4])?",
+    "options": [
+      12,
+      17,
+      13,
+      15
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_083",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 127 divided by 15?",
+    "options": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_102",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 3, 13, 11, NULL, 3, 9, 14. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 11",
+    "options": [
+      2,
+      6,
+      0,
+      3
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_036",
+    "domain": "Ordering",
+    "question": "Omar finished before Dora. Eve finished before Pia. Pia finished before Anna. Anna finished before Omar. Who finished first among these five?",
+    "options": [
+      "Omar",
+      "Pia",
+      "Anna",
+      "Eve"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_085",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 2, 15, 11, NULL, 2, 4, 14. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 15",
+    "options": [
+      15,
+      13,
+      16,
+      17
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_072",
+    "domain": "Arithmetic",
+    "question": "What is 11 + 5 * 2?",
+    "options": [
+      21,
+      18,
+      23,
+      20
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_050",
+    "domain": "Arithmetic",
+    "question": "What is 51 minus 14 plus 6?",
+    "options": [
+      46,
+      43,
+      40,
+      42
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_021",
+    "domain": "Python",
+    "question": "In Python 3, v = [4, 3, 13, 12, 2, 14]. What is the value of v[-2] + v[0]?",
+    "options": [
+      7,
+      4,
+      9,
+      6
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_040",
+    "domain": "Arithmetic",
+    "question": "What is 4 + 8 * 12?",
+    "options": [
+      97,
+      99,
+      100,
+      98
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_066",
+    "domain": "Python",
+    "question": "In Python 3, v = [15, 10, 4, 1, 11, 8]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      3,
+      5,
+      6,
+      0
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_103",
+    "domain": "Ordering",
+    "question": "Hana finished before Omar. Ben finished before Kai. Greg finished before Hana. Omar finished before Ben. Who finished last among these five?",
+    "options": [
+      "Kai",
+      "Ben",
+      "Omar",
+      "Greg"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_123",
+    "domain": "Python",
+    "question": "In Python 3, v = [10, 2, 9, 14, 7, 5]. What is the value of sorted(v)[2]?",
+    "options": [
+      4,
+      5,
+      10,
+      7
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_123",
+    "domain": "Ordering",
+    "question": "Finn finished before Ben. Anna finished before Jane. Kai finished before Anna. Jane finished before Finn. Who finished last among these five?",
+    "options": [
+      "Kai",
+      "Ben",
+      "Anna",
+      "Finn"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_071",
+    "domain": "Ordering",
+    "question": "Ben finished before Mona. Dora finished before Hana. Mona finished before Greg. Hana finished before Ben. Who finished last among these five?",
+    "options": [
+      "Greg",
+      "Mona",
+      "Dora",
+      "Ben"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_116",
+    "domain": "Ordering",
+    "question": "Luis finished before Omar. Ivan finished before Noah. Omar finished before Hana. Noah finished before Luis. Who finished first among these five?",
+    "options": [
+      "Ivan",
+      "Hana",
+      "Omar",
+      "Noah"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_034",
+    "domain": "Ordering",
+    "question": "Chen finished before Eve. Luis finished before Chen. Eve finished before Pia. Pia finished before Greg. Who finished third among these five?",
+    "options": [
+      "Luis",
+      "Eve",
+      "Greg",
+      "Pia"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_010",
+    "domain": "Ordering",
+    "question": "Pia finished before Jane. Finn finished before Kai. Kai finished before Pia. Hana finished before Finn. Who finished third among these five?",
+    "options": [
+      "Finn",
+      "Kai",
+      "Pia",
+      "Jane"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_038",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 15, 8, 16, NULL, 15, 11, 14. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 16",
+    "options": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_038",
+    "domain": "Arithmetic",
+    "question": "What is 151 minus 16 plus 15?",
+    "options": [
+      151,
+      148,
+      150,
+      149
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_013",
+    "domain": "Ordering",
+    "question": "Ivan finished before Jane. Jane finished before Chen. Eve finished before Kai. Kai finished before Ivan. Who finished second among these five?",
+    "options": [
+      "Eve",
+      "Chen",
+      "Jane",
+      "Kai"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_099",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 20 divided by 6?",
+    "options": [
+      5,
+      1,
+      2,
+      3
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_012",
+    "domain": "Ordering",
+    "question": "Eve finished before Omar. Pia finished before Ivan. Mona finished before Eve. Omar finished before Pia. Who finished first among these five?",
+    "options": [
+      "Ivan",
+      "Mona",
+      "Pia",
+      "Omar"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_025",
+    "domain": "Ordering",
+    "question": "Hana finished before Dora. Dora finished before Noah. Noah finished before Luis. Luis finished before Jane. Who finished second among these five?",
+    "options": [
+      "Noah",
+      "Dora",
+      "Luis",
+      "Jane"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_065",
+    "domain": "Python",
+    "question": "In Python 3, v = [15, 11, 13, 2, 9, 14]. What is the value of v[-2] + v[0]?",
+    "options": [
+      27,
+      24,
+      26,
+      25
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_079",
+    "domain": "Python",
+    "question": "In Python 3, v = [2, 11, 16, 8, 12, 6]. What is the value of sorted(v)[2]?",
+    "options": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_112",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 15, 7, 9, NULL, 15, 3, 16. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 1",
+    "options": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_037",
+    "domain": "Python",
+    "question": "In Python 3, v = [4, 13, 1, 11, 6, 14]. What is the value of v[-2] + v[0]?",
+    "options": [
+      10,
+      12,
+      9,
+      8
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_024",
+    "domain": "Python",
+    "question": "In Python 3, v = [6, 16, 12, 2, 4, 9]. What is the value of sum(v[1:4])?",
+    "options": [
+      30,
+      27,
+      28,
+      31
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_029",
+    "domain": "Python",
+    "question": "In Python 3, v = [2, 3, 15, 5, 4, 13]. What is the value of v[-2] + v[0]?",
+    "options": [
+      6,
+      4,
+      5,
+      3
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_105",
+    "domain": "Ordering",
+    "question": "Hana finished before Omar. Omar finished before Dora. Chen finished before Kai. Kai finished before Hana. Who finished second among these five?",
+    "options": [
+      "Chen",
+      "Kai",
+      "Dora",
+      "Hana"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_008",
+    "domain": "Python",
+    "question": "In Python 3, v = [4, 6, 5, 15, 14, 1]. What is the value of sum(v[1:4])?",
+    "options": [
+      24,
+      26,
+      27,
+      28
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_078",
+    "domain": "Arithmetic",
+    "question": "What is 89 minus 12 plus 15?",
+    "options": [
+      94,
+      93,
+      92,
+      90
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_125",
+    "domain": "Arithmetic",
+    "question": "What is (16 + 3) * 7?",
+    "options": [
+      131,
+      136,
+      133,
+      134
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_032",
+    "domain": "Python",
+    "question": "In Python 3, v = [1, 8, 15, 2, 5, 3]. What is the value of sum(v[1:4])?",
+    "options": [
+      26,
+      23,
+      25,
+      27
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_104",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 15, 4, 13, NULL, 15, 11, 16. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 2",
+    "options": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_118",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 3, 12, 9, NULL, 3, 10, 14. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 9",
+    "options": [
+      1,
+      4,
+      2,
+      3
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_095",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 63 divided by 12?",
+    "options": [
+      0,
+      4,
+      3,
+      2
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_007",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 15, 8, 11, NULL, 15, 13, 12. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 13",
+    "options": [
+      12,
+      15,
+      14,
+      13
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_031",
+    "domain": "Python",
+    "question": "In Python 3, v = [3, 5, 14, 15, 1, 6]. What is the value of sorted(v)[2]?",
+    "options": [
+      2,
+      6,
+      5,
+      7
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_085",
+    "domain": "Python",
+    "question": "In Python 3, v = [8, 7, 16, 1, 4, 14]. What is the value of v[-2] + v[0]?",
+    "options": [
+      15,
+      13,
+      9,
+      12
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_054",
+    "domain": "Ordering",
+    "question": "Ivan finished before Hana. Omar finished before Pia. Pia finished before Ivan. Hana finished before Finn. Who finished third among these five?",
+    "options": [
+      "Omar",
+      "Ivan",
+      "Finn",
+      "Pia"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_084",
+    "domain": "Python",
+    "question": "In Python 3, v = [1, 3, 11, 15, 16, 4]. What is the value of sum(v[1:4])?",
+    "options": [
+      27,
+      31,
+      28,
+      29
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_038",
+    "domain": "Ordering",
+    "question": "Anna finished before Omar. Finn finished before Anna. Ben finished before Finn. Omar finished before Dora. Who finished third among these five?",
+    "options": [
+      "Ben",
+      "Anna",
+      "Omar",
+      "Finn"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_124",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 5, 11, 4, NULL, 5, 12, 8. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 14",
+    "options": [
+      3,
+      4,
+      5,
+      8
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_063",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 2, 16, 8, NULL, 2, 11, 13. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 11",
+    "options": [
+      13,
+      8,
+      11,
+      10
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_109",
+    "domain": "Ordering",
+    "question": "Pia finished before Eve. Luis finished before Greg. Eve finished before Luis. Greg finished before Noah. Who finished second among these five?",
+    "options": [
+      "Luis",
+      "Eve",
+      "Noah",
+      "Pia"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_064",
+    "domain": "Arithmetic",
+    "question": "What is 2 + 4 * 7?",
+    "options": [
+      30,
+      29,
+      27,
+      31
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_014",
+    "domain": "Python",
+    "question": "In Python 3, v = [12, 11, 8, 5, 14, 3]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      3,
+      6,
+      1,
+      5
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_056",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 3, 8, 13, NULL, 3, 14, 10. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 15",
+    "options": [
+      5,
+      4,
+      8,
+      6
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_059",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 9, 10, 2, NULL, 9, 1, 3. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 1",
+    "options": [
+      2,
+      0,
+      4,
+      1
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_109",
+    "domain": "Arithmetic",
+    "question": "What is (7 + 4) * 5?",
+    "options": [
+      57,
+      56,
+      55,
+      53
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_000",
+    "domain": "Python",
+    "question": "In Python 3, v = [10, 14, 12, 13, 15, 16]. What is the value of sum(v[1:4])?",
+    "options": [
+      41,
+      36,
+      39,
+      38
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_070",
+    "domain": "Arithmetic",
+    "question": "What is 25 minus 7 plus 1?",
+    "options": [
+      16,
+      22,
+      19,
+      18
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_085",
+    "domain": "Arithmetic",
+    "question": "What is (8 + 3) * 7?",
+    "options": [
+      79,
+      78,
+      75,
+      77
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_093",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 15, 1, 16, NULL, 15, 13, 6. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 1",
+    "options": [
+      68,
+      65,
+      67,
+      66
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_118",
+    "domain": "Ordering",
+    "question": "Eve finished before Hana. Anna finished before Noah. Finn finished before Eve. Hana finished before Anna. Who finished third among these five?",
+    "options": [
+      "Hana",
+      "Finn",
+      "Noah",
+      "Anna"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_045",
+    "domain": "Ordering",
+    "question": "Dora finished before Greg. Luis finished before Ivan. Noah finished before Dora. Ivan finished before Noah. Who finished second among these five?",
+    "options": [
+      "Luis",
+      "Greg",
+      "Ivan",
+      "Dora"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_114",
+    "domain": "Python",
+    "question": "In Python 3, v = [9, 16, 7, 3, 12, 6]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_114",
+    "domain": "Arithmetic",
+    "question": "What is 106 minus 14 plus 12?",
+    "options": [
+      107,
+      106,
+      103,
+      104
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_105",
+    "domain": "Arithmetic",
+    "question": "What is (2 + 14) * 15?",
+    "options": [
+      240,
+      239,
+      242,
+      243
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_015",
+    "domain": "Ordering",
+    "question": "Noah finished before Greg. Greg finished before Eve. Eve finished before Mona. Mona finished before Chen. Who finished last among these five?",
+    "options": [
+      "Greg",
+      "Chen",
+      "Noah",
+      "Eve"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_050",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 16, 8, 9, NULL, 16, 5, 15. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 9",
+    "options": [
+      1,
+      7,
+      4,
+      5
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_065",
+    "domain": "Arithmetic",
+    "question": "What is (3 + 11) * 10?",
+    "options": [
+      142,
+      139,
+      140,
+      138
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_001",
+    "domain": "Ordering",
+    "question": "Hana finished before Noah. Mona finished before Anna. Noah finished before Mona. Anna finished before Dora. Who finished second among these five?",
+    "options": [
+      "Noah",
+      "Anna",
+      "Dora",
+      "Mona"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_048",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 13, 9, 4, NULL, 13, 5, 2. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 10",
+    "options": [
+      6,
+      5,
+      4,
+      7
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_012",
+    "domain": "Python",
+    "question": "In Python 3, v = [2, 14, 10, 6, 15, 3]. What is the value of sum(v[1:4])?",
+    "options": [
+      28,
+      31,
+      30,
+      33
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_126",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 9, 1, 5, NULL, 9, 13, 16. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 5",
+    "options": [
+      5,
+      8,
+      2,
+      4
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_052",
+    "domain": "Ordering",
+    "question": "Mona finished before Jane. Eve finished before Mona. Hana finished before Anna. Jane finished before Hana. Who finished first among these five?",
+    "options": [
+      "Mona",
+      "Eve",
+      "Hana",
+      "Anna"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_071",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 4, 14, 13, NULL, 4, 8, 15. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 8",
+    "options": [
+      7,
+      8,
+      10,
+      11
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_127",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 22 divided by 5?",
+    "options": [
+      0,
+      1,
+      4,
+      2
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_054",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 8, 16, 11, NULL, 8, 12, 9. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 11",
+    "options": [
+      2,
+      5,
+      1,
+      3
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_040",
+    "domain": "Ordering",
+    "question": "Kai finished before Anna. Luis finished before Kai. Chen finished before Greg. Greg finished before Luis. Who finished first among these five?",
+    "options": [
+      "Greg",
+      "Anna",
+      "Chen",
+      "Kai"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_070",
+    "domain": "Ordering",
+    "question": "Finn finished before Jane. Jane finished before Kai. Kai finished before Eve. Anna finished before Finn. Who finished third among these five?",
+    "options": [
+      "Kai",
+      "Jane",
+      "Anna",
+      "Finn"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_026",
+    "domain": "Python",
+    "question": "In Python 3, v = [6, 5, 16, 1, 9, 3]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      3,
+      1,
+      5,
+      2
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_015",
+    "domain": "Python",
+    "question": "In Python 3, v = [13, 2, 14, 15, 7, 4]. What is the value of sorted(v)[2]?",
+    "options": [
+      6,
+      8,
+      7,
+      10
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_094",
+    "domain": "Arithmetic",
+    "question": "What is 91 minus 5 plus 16?",
+    "options": [
+      105,
+      102,
+      104,
+      101
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_081",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 9, 13, 11, NULL, 9, 1, 12. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 13",
+    "options": [
+      12,
+      16,
+      13,
+      14
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_047",
+    "domain": "Ordering",
+    "question": "Omar finished before Kai. Finn finished before Luis. Kai finished before Ben. Luis finished before Omar. Who finished last among these five?",
+    "options": [
+      "Finn",
+      "Kai",
+      "Ben",
+      "Luis"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_089",
+    "domain": "Python",
+    "question": "In Python 3, v = [11, 10, 16, 12, 2, 3]. What is the value of v[-2] + v[0]?",
+    "options": [
+      13,
+      16,
+      10,
+      12
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_053",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 13, 16, 10, NULL, 13, 6, 9. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 16",
+    "options": [
+      17,
+      13,
+      14,
+      16
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_008",
+    "domain": "Ordering",
+    "question": "Noah finished before Kai. Anna finished before Greg. Kai finished before Anna. Greg finished before Chen. Who finished first among these five?",
+    "options": [
+      "Kai",
+      "Greg",
+      "Anna",
+      "Noah"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_021",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 7, 13, 16, NULL, 7, 2, 9. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 13",
+    "options": [
+      31,
+      26,
+      29,
+      27
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_079",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 109 divided by 6?",
+    "options": [
+      3,
+      1,
+      2,
+      4
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_033",
+    "domain": "Python",
+    "question": "In Python 3, v = [15, 3, 13, 12, 4, 8]. What is the value of v[-2] + v[0]?",
+    "options": [
+      19,
+      22,
+      20,
+      18
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_026",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 6, 15, 8, NULL, 6, 4, 11. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 8",
+    "options": [
+      4,
+      2,
+      3,
+      0
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_018",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 11, 13, 16, NULL, 11, 6, 3. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 16",
+    "options": [
+      2,
+      1,
+      4,
+      0
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_113",
+    "domain": "Ordering",
+    "question": "Jane finished before Luis. Hana finished before Ben. Ben finished before Noah. Luis finished before Hana. Who finished second among these five?",
+    "options": [
+      "Ben",
+      "Hana",
+      "Jane",
+      "Luis"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_093",
+    "domain": "Ordering",
+    "question": "Hana finished before Ben. Luis finished before Mona. Greg finished before Luis. Ben finished before Greg. Who finished second among these five?",
+    "options": [
+      "Ben",
+      "Greg",
+      "Luis",
+      "Mona"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_057",
+    "domain": "Arithmetic",
+    "question": "What is (15 + 6) * 2?",
+    "options": [
+      43,
+      40,
+      44,
+      42
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_004",
+    "domain": "Ordering",
+    "question": "Anna finished before Hana. Hana finished before Eve. Eve finished before Kai. Ivan finished before Anna. Who finished first among these five?",
+    "options": [
+      "Hana",
+      "Ivan",
+      "Eve",
+      "Anna"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_069",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 8, 5, 14, NULL, 8, 12, 1. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 5",
+    "options": [
+      49,
+      47,
+      48,
+      50
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_118",
+    "domain": "Python",
+    "question": "In Python 3, v = [16, 5, 2, 9, 3, 8]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      1,
+      4,
+      2,
+      3
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_125",
+    "domain": "Python",
+    "question": "In Python 3, v = [3, 16, 8, 12, 14, 10]. What is the value of v[-2] + v[0]?",
+    "options": [
+      17,
+      18,
+      14,
+      16
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_106",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 10, 13, 16, NULL, 10, 14, 6. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 16",
+    "options": [
+      0,
+      2,
+      1,
+      4
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_094",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 15, 3, 9, NULL, 15, 6, 5. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 9",
+    "options": [
+      6,
+      0,
+      4,
+      3
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_096",
+    "domain": "Arithmetic",
+    "question": "What is 4 + 15 * 6?",
+    "options": [
+      94,
+      93,
+      96,
+      97
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_078",
+    "domain": "Python",
+    "question": "In Python 3, v = [11, 13, 10, 7, 14, 12]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      5,
+      6,
+      3,
+      4
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_081",
+    "domain": "Ordering",
+    "question": "Jane finished before Dora. Eve finished before Hana. Dora finished before Eve. Hana finished before Anna. Who finished second among these five?",
+    "options": [
+      "Hana",
+      "Jane",
+      "Eve",
+      "Dora"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_035",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 2, 1, 8, NULL, 2, 16, 14. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 16",
+    "options": [
+      16,
+      14,
+      13,
+      19
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_055",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 5, 16, 12, NULL, 5, 13, 7. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 13",
+    "options": [
+      13,
+      14,
+      12,
+      15
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_000",
+    "domain": "Ordering",
+    "question": "Luis finished before Omar. Omar finished before Mona. Eve finished before Pia. Pia finished before Luis. Who finished first among these five?",
+    "options": [
+      "Eve",
+      "Luis",
+      "Pia",
+      "Mona"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_072",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 8, 16, 5, NULL, 8, 12, 6. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 11",
+    "options": [
+      5,
+      1,
+      4,
+      3
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_070",
+    "domain": "Python",
+    "question": "In Python 3, v = [10, 3, 8, 4, 14, 9]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      1,
+      4,
+      2,
+      5
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_075",
+    "domain": "Python",
+    "question": "In Python 3, v = [8, 1, 9, 16, 4, 14]. What is the value of sorted(v)[2]?",
+    "options": [
+      8,
+      5,
+      6,
+      10
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_019",
+    "domain": "Ordering",
+    "question": "Dora finished before Omar. Kai finished before Eve. Eve finished before Dora. Ivan finished before Kai. Who finished last among these five?",
+    "options": [
+      "Dora",
+      "Omar",
+      "Kai",
+      "Eve"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_083",
+    "domain": "Python",
+    "question": "In Python 3, v = [1, 10, 14, 9, 6, 7]. What is the value of sorted(v)[2]?",
+    "options": [
+      6,
+      4,
+      8,
+      7
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_005",
+    "domain": "Arithmetic",
+    "question": "What is (6 + 8) * 12?",
+    "options": [
+      169,
+      165,
+      166,
+      168
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_006",
+    "domain": "Ordering",
+    "question": "Chen finished before Noah. Hana finished before Chen. Ivan finished before Hana. Mona finished before Ivan. Who finished third among these five?",
+    "options": [
+      "Ivan",
+      "Mona",
+      "Chen",
+      "Hana"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_108",
+    "domain": "Arithmetic",
+    "question": "What is 2 + 7 * 5?",
+    "options": [
+      36,
+      39,
+      38,
+      37
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_050",
+    "domain": "Ordering",
+    "question": "Anna finished before Omar. Jane finished before Anna. Kai finished before Noah. Omar finished before Kai. Who finished third among these five?",
+    "options": [
+      "Jane",
+      "Omar",
+      "Kai",
+      "Noah"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_046",
+    "domain": "Arithmetic",
+    "question": "What is 58 minus 2 plus 13?",
+    "options": [
+      69,
+      72,
+      71,
+      66
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_039",
+    "domain": "Python",
+    "question": "In Python 3, v = [12, 3, 5, 16, 8, 13]. What is the value of sorted(v)[2]?",
+    "options": [
+      7,
+      11,
+      8,
+      9
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_042",
+    "domain": "Arithmetic",
+    "question": "What is 81 minus 3 plus 10?",
+    "options": [
+      88,
+      86,
+      87,
+      89
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_082",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 12, 3, 14, NULL, 12, 13, 2. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 14",
+    "options": [
+      0,
+      2,
+      1,
+      4
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_072",
+    "domain": "Python",
+    "question": "In Python 3, v = [8, 10, 7, 5, 6, 15]. What is the value of sum(v[1:4])?",
+    "options": [
+      23,
+      20,
+      25,
+      22
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_093",
+    "domain": "Python",
+    "question": "In Python 3, v = [14, 15, 3, 5, 13, 10]. What is the value of v[-2] + v[0]?",
+    "options": [
+      29,
+      30,
+      27,
+      26
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_126",
+    "domain": "Arithmetic",
+    "question": "What is 85 minus 6 plus 10?",
+    "options": [
+      92,
+      89,
+      86,
+      88
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_035",
+    "domain": "Ordering",
+    "question": "Anna finished before Omar. Noah finished before Anna. Omar finished before Chen. Chen finished before Kai. Who finished last among these five?",
+    "options": [
+      "Anna",
+      "Kai",
+      "Omar",
+      "Chen"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_083",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 16, 11, 13, NULL, 16, 10, 3. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 10",
+    "options": [
+      7,
+      11,
+      10,
+      12
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_027",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 10, 12, 4, NULL, 10, 14, 6. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 14",
+    "options": [
+      15,
+      14,
+      12,
+      13
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_027",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 116 divided by 15?",
+    "options": [
+      13,
+      14,
+      11,
+      10
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_046",
+    "domain": "Python",
+    "question": "In Python 3, v = [6, 9, 8, 14, 4, 16]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      4,
+      2,
+      3,
+      5
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_088",
+    "domain": "Arithmetic",
+    "question": "What is 8 + 2 * 14?",
+    "options": [
+      39,
+      36,
+      38,
+      37
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_042",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 14, 13, 12, NULL, 14, 2, 6. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 12",
+    "options": [
+      4,
+      3,
+      7,
+      5
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_078",
+    "domain": "Ordering",
+    "question": "Jane finished before Kai. Chen finished before Hana. Omar finished before Chen. Kai finished before Omar. Who finished third among these five?",
+    "options": [
+      "Hana",
+      "Jane",
+      "Omar",
+      "Chen"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_034",
+    "domain": "Python",
+    "question": "In Python 3, v = [11, 16, 5, 8, 9, 12]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      1,
+      5,
+      3,
+      6
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_093",
+    "domain": "Arithmetic",
+    "question": "What is (4 + 1) * 14?",
+    "options": [
+      71,
+      70,
+      67,
+      72
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_095",
+    "domain": "Ordering",
+    "question": "Ben finished before Kai. Chen finished before Jane. Pia finished before Chen. Kai finished before Pia. Who finished last among these five?",
+    "options": [
+      "Pia",
+      "Jane",
+      "Kai",
+      "Chen"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_000",
+    "domain": "Arithmetic",
+    "question": "What is 13 + 16 * 11?",
+    "options": [
+      189,
+      191,
+      192,
+      190
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_016",
+    "domain": "Python",
+    "question": "In Python 3, v = [11, 13, 12, 9, 6, 7]. What is the value of sum(v[1:4])?",
+    "options": [
+      33,
+      34,
+      32,
+      37
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_057",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 5, 13, 6, NULL, 5, 11, 7. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 13",
+    "options": [
+      10,
+      13,
+      11,
+      15
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_011",
+    "domain": "Python",
+    "question": "In Python 3, v = [5, 11, 14, 3, 16, 7]. What is the value of sorted(v)[2]?",
+    "options": [
+      6,
+      8,
+      4,
+      7
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_042",
+    "domain": "Python",
+    "question": "In Python 3, v = [11, 14, 4, 5, 7, 12]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      6,
+      3,
+      5,
+      4
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_091",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 27 divided by 18?",
+    "options": [
+      7,
+      9,
+      12,
+      11
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_002",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 1, 15, 3, NULL, 1, 11, 4. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 3",
+    "options": [
+      4,
+      5,
+      1,
+      2
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_082",
+    "domain": "Arithmetic",
+    "question": "What is 107 minus 1 plus 13?",
+    "options": [
+      119,
+      121,
+      116,
+      118
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_023",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 41 divided by 8?",
+    "options": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_060",
+    "domain": "Arithmetic",
+    "question": "What is 2 + 7 * 8?",
+    "options": [
+      60,
+      58,
+      57,
+      61
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_082",
+    "domain": "Python",
+    "question": "In Python 3, v = [8, 12, 16, 14, 5, 1]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      3,
+      6,
+      1,
+      4
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_049",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 13, 14, 11, NULL, 13, 7, 3. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 14",
+    "options": [
+      14,
+      12,
+      11,
+      13
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_068",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 14, 9, 13, NULL, 14, 1, 12. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 3",
+    "options": [
+      4,
+      2,
+      1,
+      0
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_072",
+    "domain": "Ordering",
+    "question": "Mona finished before Pia. Pia finished before Ivan. Jane finished before Mona. Ivan finished before Dora. Who finished first among these five?",
+    "options": [
+      "Mona",
+      "Pia",
+      "Jane",
+      "Ivan"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_061",
+    "domain": "Python",
+    "question": "In Python 3, v = [8, 14, 10, 7, 13, 4]. What is the value of v[-2] + v[0]?",
+    "options": [
+      22,
+      21,
+      20,
+      24
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_028",
+    "domain": "Python",
+    "question": "In Python 3, v = [9, 12, 14, 7, 13, 10]. What is the value of sum(v[1:4])?",
+    "options": [
+      31,
+      33,
+      34,
+      30
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_058",
+    "domain": "Arithmetic",
+    "question": "What is 98 minus 3 plus 2?",
+    "options": [
+      94,
+      97,
+      96,
+      100
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_104",
+    "domain": "Ordering",
+    "question": "Greg finished before Noah. Anna finished before Ivan. Noah finished before Finn. Finn finished before Anna. Who finished first among these five?",
+    "options": [
+      "Greg",
+      "Ivan",
+      "Anna",
+      "Noah"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_125",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 11, 9, 15, NULL, 11, 4, 13. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 9",
+    "options": [
+      59,
+      56,
+      62,
+      57
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_034",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 5, 11, 1, NULL, 5, 14, 2. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 1",
+    "options": [
+      9,
+      6,
+      3,
+      7
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_109",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 14, 8, 4, NULL, 14, 9, 11. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 8",
+    "options": [
+      57,
+      55,
+      56,
+      53
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_041",
+    "domain": "Ordering",
+    "question": "Finn finished before Anna. Kai finished before Finn. Greg finished before Jane. Anna finished before Greg. Who finished second among these five?",
+    "options": [
+      "Kai",
+      "Anna",
+      "Jane",
+      "Finn"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_068",
+    "domain": "Python",
+    "question": "In Python 3, v = [15, 4, 13, 12, 5, 7]. What is the value of sum(v[1:4])?",
+    "options": [
+      31,
+      28,
+      29,
+      27
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_029",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 12, 14, 11, NULL, 12, 10, 7. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 14",
+    "options": [
+      11,
+      14,
+      17,
+      16
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_096",
+    "domain": "Ordering",
+    "question": "Chen finished before Pia. Pia finished before Ivan. Ivan finished before Hana. Hana finished before Greg. Who finished first among these five?",
+    "options": [
+      "Pia",
+      "Ivan",
+      "Chen",
+      "Hana"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_026",
+    "domain": "Ordering",
+    "question": "Hana finished before Eve. Eve finished before Mona. Pia finished before Hana. Mona finished before Noah. Who finished third among these five?",
+    "options": [
+      "Hana",
+      "Pia",
+      "Mona",
+      "Eve"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_008",
+    "domain": "Arithmetic",
+    "question": "What is 15 + 11 * 7?",
+    "options": [
+      92,
+      93,
+      89,
+      95
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_059",
+    "domain": "Ordering",
+    "question": "Omar finished before Jane. Jane finished before Ivan. Dora finished before Omar. Ivan finished before Luis. Who finished last among these five?",
+    "options": [
+      "Luis",
+      "Omar",
+      "Ivan",
+      "Dora"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_102",
+    "domain": "Ordering",
+    "question": "Ivan finished before Luis. Eve finished before Omar. Luis finished before Finn. Omar finished before Ivan. Who finished third among these five?",
+    "options": [
+      "Ivan",
+      "Luis",
+      "Omar",
+      "Eve"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_122",
+    "domain": "Python",
+    "question": "In Python 3, v = [14, 1, 6, 2, 3, 8]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      7,
+      4,
+      3,
+      5
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_080",
+    "domain": "Arithmetic",
+    "question": "What is 11 + 13 * 16?",
+    "options": [
+      220,
+      217,
+      218,
+      219
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_029",
+    "domain": "Arithmetic",
+    "question": "What is (16 + 6) * 1?",
+    "options": [
+      19,
+      20,
+      23,
+      22
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_101",
+    "domain": "Arithmetic",
+    "question": "What is (16 + 5) * 14?",
+    "options": [
+      291,
+      296,
+      297,
+      294
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_014",
+    "domain": "Ordering",
+    "question": "Finn finished before Luis. Eve finished before Ben. Kai finished before Finn. Luis finished before Eve. Who finished third among these five?",
+    "options": [
+      "Luis",
+      "Finn",
+      "Kai",
+      "Eve"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_098",
+    "domain": "Ordering",
+    "question": "Eve finished before Finn. Dora finished before Eve. Hana finished before Dora. Finn finished before Noah. Who finished third among these five?",
+    "options": [
+      "Dora",
+      "Eve",
+      "Finn",
+      "Noah"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_041",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 15, 14, 4, NULL, 15, 8, 2. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 14",
+    "options": [
+      41,
+      44,
+      42,
+      43
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_010",
+    "domain": "Arithmetic",
+    "question": "What is 162 minus 3 plus 7?",
+    "options": [
+      166,
+      167,
+      169,
+      165
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_007",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 175 divided by 13?",
+    "options": [
+      5,
+      4,
+      6,
+      7
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_055",
+    "domain": "Python",
+    "question": "In Python 3, v = [8, 6, 16, 11, 4, 3]. What is the value of sorted(v)[2]?",
+    "options": [
+      8,
+      9,
+      6,
+      7
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_086",
+    "domain": "Arithmetic",
+    "question": "What is 150 minus 6 plus 12?",
+    "options": [
+      156,
+      154,
+      158,
+      157
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_113",
+    "domain": "Arithmetic",
+    "question": "What is (3 + 12) * 15?",
+    "options": [
+      224,
+      227,
+      222,
+      225
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_074",
+    "domain": "Arithmetic",
+    "question": "What is 153 minus 4 plus 7?",
+    "options": [
+      156,
+      157,
+      154,
+      153
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_121",
+    "domain": "Python",
+    "question": "In Python 3, v = [10, 7, 9, 12, 2, 16]. What is the value of v[-2] + v[0]?",
+    "options": [
+      14,
+      15,
+      9,
+      12
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_062",
+    "domain": "Ordering",
+    "question": "Omar finished before Finn. Kai finished before Hana. Noah finished before Omar. Finn finished before Kai. Who finished third among these five?",
+    "options": [
+      "Finn",
+      "Kai",
+      "Hana",
+      "Noah"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_062",
+    "domain": "Arithmetic",
+    "question": "What is 35 minus 1 plus 9?",
+    "options": [
+      43,
+      46,
+      40,
+      45
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_080",
+    "domain": "Ordering",
+    "question": "Chen finished before Greg. Greg finished before Anna. Ivan finished before Luis. Anna finished before Ivan. Who finished first among these five?",
+    "options": [
+      "Anna",
+      "Chen",
+      "Greg",
+      "Ivan"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_024",
+    "domain": "Ordering",
+    "question": "Ben finished before Finn. Dora finished before Greg. Greg finished before Ben. Eve finished before Dora. Who finished first among these five?",
+    "options": [
+      "Eve",
+      "Finn",
+      "Ben",
+      "Greg"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_098",
+    "domain": "Python",
+    "question": "In Python 3, v = [9, 16, 2, 11, 5, 7]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      3,
+      2,
+      0,
+      5
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_081",
+    "domain": "Python",
+    "question": "In Python 3, v = [14, 1, 3, 13, 10, 11]. What is the value of v[-2] + v[0]?",
+    "options": [
+      22,
+      24,
+      26,
+      23
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_082",
+    "domain": "Ordering",
+    "question": "Ivan finished before Luis. Luis finished before Mona. Mona finished before Eve. Eve finished before Dora. Who finished third among these five?",
+    "options": [
+      "Eve",
+      "Dora",
+      "Ivan",
+      "Mona"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_075",
+    "domain": "Ordering",
+    "question": "Anna finished before Omar. Kai finished before Anna. Omar finished before Dora. Finn finished before Kai. Who finished last among these five?",
+    "options": [
+      "Omar",
+      "Finn",
+      "Dora",
+      "Anna"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_053",
+    "domain": "Arithmetic",
+    "question": "What is (3 + 2) * 10?",
+    "options": [
+      48,
+      53,
+      50,
+      49
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_006",
+    "domain": "Arithmetic",
+    "question": "What is 12 minus 6 plus 10?",
+    "options": [
+      15,
+      16,
+      14,
+      18
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_040",
+    "domain": "Python",
+    "question": "In Python 3, v = [4, 1, 15, 9, 8, 3]. What is the value of sum(v[1:4])?",
+    "options": [
+      25,
+      28,
+      22,
+      23
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_003",
+    "domain": "Python",
+    "question": "In Python 3, v = [2, 1, 11, 14, 6, 12]. What is the value of sorted(v)[2]?",
+    "options": [
+      3,
+      8,
+      4,
+      6
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_092",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 9, 15, 12, NULL, 9, 2, 5. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 10",
+    "options": [
+      5,
+      1,
+      2,
+      3
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_028",
+    "domain": "Arithmetic",
+    "question": "What is 13 + 15 * 11?",
+    "options": [
+      180,
+      176,
+      175,
+      178
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_066",
+    "domain": "Arithmetic",
+    "question": "What is 60 minus 2 plus 11?",
+    "options": [
+      69,
+      70,
+      68,
+      72
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_045",
+    "domain": "Python",
+    "question": "In Python 3, v = [1, 11, 6, 5, 9, 10]. What is the value of v[-2] + v[0]?",
+    "options": [
+      8,
+      10,
+      7,
+      12
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_052",
+    "domain": "Arithmetic",
+    "question": "What is 3 + 14 * 15?",
+    "options": [
+      213,
+      210,
+      211,
+      214
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_100",
+    "domain": "Arithmetic",
+    "question": "What is 15 + 10 * 9?",
+    "options": [
+      105,
+      103,
+      102,
+      106
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_027",
+    "domain": "Ordering",
+    "question": "Ivan finished before Anna. Anna finished before Kai. Hana finished before Eve. Eve finished before Ivan. Who finished last among these five?",
+    "options": [
+      "Eve",
+      "Hana",
+      "Ivan",
+      "Kai"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_004",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 16, 12, 2, NULL, 16, 1, 11. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 4",
+    "options": [
+      5,
+      1,
+      2,
+      0
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_059",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 96 divided by 12?",
+    "options": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_080",
+    "domain": "Python",
+    "question": "In Python 3, v = [3, 16, 6, 7, 11, 9]. What is the value of sum(v[1:4])?",
+    "options": [
+      31,
+      30,
+      32,
+      29
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_018",
+    "domain": "Python",
+    "question": "In Python 3, v = [3, 5, 7, 6, 1, 2]. What is the value of len([x for x in v if x % 2 == 0])?",
+    "options": [
+      4,
+      1,
+      2,
+      5
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_066",
+    "domain": "Ordering",
+    "question": "Mona finished before Ivan. Ivan finished before Greg. Jane finished before Mona. Hana finished before Jane. Who finished third among these five?",
+    "options": [
+      "Hana",
+      "Greg",
+      "Mona",
+      "Ivan"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_030",
+    "domain": "Arithmetic",
+    "question": "What is 27 minus 13 plus 6?",
+    "options": [
+      22,
+      20,
+      21,
+      17
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_066",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 1, 13, 2, NULL, 1, 16, 15. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 2",
+    "options": [
+      4,
+      7,
+      1,
+      5
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_008",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 13, 9, 7, NULL, 13, 2, 16. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 5",
+    "options": [
+      3,
+      1,
+      0,
+      4
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_069",
+    "domain": "Arithmetic",
+    "question": "What is (12 + 10) * 1?",
+    "options": [
+      19,
+      20,
+      22,
+      25
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_084",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 1, 4, 12, NULL, 1, 9, 3. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 2",
+    "options": [
+      3,
+      4,
+      1,
+      0
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_005",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 9, 4, 6, NULL, 9, 8, 10. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 4",
+    "options": [
+      45,
+      46,
+      43,
+      47
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_100",
+    "domain": "Ordering",
+    "question": "Luis finished before Greg. Noah finished before Jane. Greg finished before Noah. Jane finished before Anna. Who finished first among these five?",
+    "options": [
+      "Noah",
+      "Anna",
+      "Luis",
+      "Jane"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_112",
+    "domain": "Ordering",
+    "question": "Luis finished before Anna. Kai finished before Luis. Anna finished before Mona. Mona finished before Greg. Who finished first among these five?",
+    "options": [
+      "Anna",
+      "Mona",
+      "Kai",
+      "Greg"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_044",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 2, 5, 4, NULL, 2, 11, 14. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 8",
+    "options": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_073",
+    "domain": "Ordering",
+    "question": "Ben finished before Pia. Mona finished before Ben. Anna finished before Eve. Eve finished before Mona. Who finished second among these five?",
+    "options": [
+      "Pia",
+      "Mona",
+      "Ben",
+      "Eve"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_045",
+    "domain": "Arithmetic",
+    "question": "What is (14 + 3) * 11?",
+    "options": [
+      184,
+      189,
+      187,
+      188
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_075",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 15 divided by 4?",
+    "options": [
+      1,
+      6,
+      3,
+      2
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_030",
+    "domain": "Ordering",
+    "question": "Dora finished before Anna. Luis finished before Ben. Noah finished before Luis. Anna finished before Noah. Who finished third among these five?",
+    "options": [
+      "Noah",
+      "Anna",
+      "Luis",
+      "Ben"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_077",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 8, 2, 6, NULL, 8, 7, 10. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 2",
+    "options": [
+      39,
+      43,
+      41,
+      44
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_051",
+    "domain": "Ordering",
+    "question": "Hana finished before Dora. Anna finished before Hana. Pia finished before Anna. Dora finished before Eve. Who finished last among these five?",
+    "options": [
+      "Anna",
+      "Dora",
+      "Eve",
+      "Pia"
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Ordering_018",
+    "domain": "Ordering",
+    "question": "Kai finished before Dora. Dora finished before Chen. Mona finished before Finn. Chen finished before Mona. Who finished third among these five?",
+    "options": [
+      "Kai",
+      "Dora",
+      "Mona",
+      "Chen"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_020",
+    "domain": "Python",
+    "question": "In Python 3, v = [14, 3, 15, 13, 12, 4]. What is the value of sum(v[1:4])?",
+    "options": [
+      32,
+      31,
+      33,
+      30
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_103",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 10, 6, 12, NULL, 10, 11, 5. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 11",
+    "options": [
+      10,
+      13,
+      11,
+      14
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_064",
+    "domain": "Python",
+    "question": "In Python 3, v = [8, 14, 10, 1, 6, 9]. What is the value of sum(v[1:4])?",
+    "options": [
+      25,
+      28,
+      24,
+      23
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_077",
+    "domain": "Arithmetic",
+    "question": "What is (14 + 5) * 16?",
+    "options": [
+      301,
+      304,
+      307,
+      305
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_124",
+    "domain": "Python",
+    "question": "In Python 3, v = [7, 11, 4, 3, 15, 14]. What is the value of sum(v[1:4])?",
+    "options": [
+      21,
+      18,
+      15,
+      20
+    ],
+    "key": "B"
+  },
+  {
+    "id": "SQL_110",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 10, 14, 5, NULL, 10, 9, 15. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 5",
+    "options": [
+      6,
+      8,
+      4,
+      5
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_007",
+    "domain": "Ordering",
+    "question": "Anna finished before Jane. Jane finished before Mona. Mona finished before Dora. Dora finished before Ben. Who finished last among these five?",
+    "options": [
+      "Dora",
+      "Jane",
+      "Anna",
+      "Ben"
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_031",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 124 divided by 9?",
+    "options": [
+      4,
+      7,
+      5,
+      8
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_015",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 47 divided by 16?",
+    "options": [
+      12,
+      18,
+      15,
+      13
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Arithmetic_118",
+    "domain": "Arithmetic",
+    "question": "What is 171 minus 13 plus 9?",
+    "options": [
+      167,
+      168,
+      170,
+      165
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_122",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 12, 14, 2, NULL, 12, 8, 3. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 2",
+    "options": [
+      9,
+      8,
+      5,
+      6
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_022",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 14, 3, 10, NULL, 14, 4, 15. What does this SQL return?\nSELECT COUNT(*) FROM t WHERE x IS NULL OR x > 10",
+    "options": [
+      4,
+      5,
+      2,
+      1
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_051",
+    "domain": "Python",
+    "question": "In Python 3, v = [12, 15, 16, 2, 9, 14]. What is the value of sorted(v)[2]?",
+    "options": [
+      15,
+      10,
+      11,
+      12
+    ],
+    "key": "D"
+  },
+  {
+    "id": "SQL_111",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 9, 5, 4, NULL, 9, 6, 12. What does this SQL return?\nSELECT MAX(x) FROM t WHERE x <= 6",
+    "options": [
+      8,
+      4,
+      6,
+      7
+    ],
+    "key": "C"
+  },
+  {
+    "id": "SQL_113",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 14, 15, 7, NULL, 14, 10, 5. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 15",
+    "options": [
+      15,
+      16,
+      14,
+      13
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_020",
+    "domain": "Ordering",
+    "question": "Anna finished before Ben. Hana finished before Kai. Finn finished before Hana. Ben finished before Finn. Who finished first among these five?",
+    "options": [
+      "Kai",
+      "Anna",
+      "Finn",
+      "Ben"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_091",
+    "domain": "Python",
+    "question": "In Python 3, v = [8, 5, 15, 3, 16, 10]. What is the value of sorted(v)[2]?",
+    "options": [
+      7,
+      6,
+      8,
+      11
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_096",
+    "domain": "Python",
+    "question": "In Python 3, v = [1, 5, 14, 10, 4, 2]. What is the value of sum(v[1:4])?",
+    "options": [
+      27,
+      30,
+      29,
+      28
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_056",
+    "domain": "Python",
+    "question": "In Python 3, v = [15, 9, 12, 1, 8, 10]. What is the value of sum(v[1:4])?",
+    "options": [
+      22,
+      20,
+      21,
+      24
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_064",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 14, 9, 5, NULL, 14, 2, 7. What does this SQL return?\nSELECT COUNT(DISTINCT x) FROM t WHERE x < 1",
+    "options": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_016",
+    "domain": "Ordering",
+    "question": "Luis finished before Ben. Ben finished before Chen. Chen finished before Finn. Finn finished before Dora. Who finished first among these five?",
+    "options": [
+      "Dora",
+      "Luis",
+      "Chen",
+      "Finn"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Ordering_068",
+    "domain": "Ordering",
+    "question": "Noah finished before Finn. Eve finished before Chen. Finn finished before Dora. Dora finished before Eve. Who finished first among these five?",
+    "options": [
+      "Noah",
+      "Dora",
+      "Eve",
+      "Finn"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Python_044",
+    "domain": "Python",
+    "question": "In Python 3, v = [9, 5, 7, 3, 12, 2]. What is the value of sum(v[1:4])?",
+    "options": [
+      15,
+      13,
+      16,
+      12
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_034",
+    "domain": "Arithmetic",
+    "question": "What is 69 minus 3 plus 14?",
+    "options": [
+      79,
+      81,
+      78,
+      80
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Python_005",
+    "domain": "Python",
+    "question": "In Python 3, v = [7, 8, 15, 3, 11, 5]. What is the value of v[-2] + v[0]?",
+    "options": [
+      21,
+      18,
+      17,
+      15
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_110",
+    "domain": "Arithmetic",
+    "question": "What is 28 minus 15 plus 5?",
+    "options": [
+      21,
+      17,
+      19,
+      18
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_025",
+    "domain": "Arithmetic",
+    "question": "What is (16 + 1) * 15?",
+    "options": [
+      255,
+      257,
+      256,
+      254
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Ordering_048",
+    "domain": "Ordering",
+    "question": "Hana finished before Jane. Noah finished before Hana. Jane finished before Luis. Pia finished before Noah. Who finished first among these five?",
+    "options": [
+      "Noah",
+      "Pia",
+      "Jane",
+      "Luis"
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Python_048",
+    "domain": "Python",
+    "question": "In Python 3, v = [8, 10, 9, 1, 11, 6]. What is the value of sum(v[1:4])?",
+    "options": [
+      21,
+      19,
+      20,
+      22
+    ],
+    "key": "C"
+  },
+  {
+    "id": "Python_127",
+    "domain": "Python",
+    "question": "In Python 3, v = [8, 7, 5, 16, 12, 4]. What is the value of sorted(v)[2]?",
+    "options": [
+      10,
+      7,
+      8,
+      4
+    ],
+    "key": "B"
+  },
+  {
+    "id": "Arithmetic_016",
+    "domain": "Arithmetic",
+    "question": "What is 13 + 8 * 12?",
+    "options": [
+      110,
+      112,
+      111,
+      109
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Arithmetic_022",
+    "domain": "Arithmetic",
+    "question": "What is 21 minus 2 plus 7?",
+    "options": [
+      29,
+      27,
+      24,
+      26
+    ],
+    "key": "D"
+  },
+  {
+    "id": "Ordering_101",
+    "domain": "Ordering",
+    "question": "Kai finished before Pia. Pia finished before Dora. Chen finished before Mona. Mona finished before Kai. Who finished second among these five?",
+    "options": [
+      "Mona",
+      "Pia",
+      "Dora",
+      "Chen"
+    ],
+    "key": "A"
+  },
+  {
+    "id": "SQL_033",
+    "domain": "SQL",
+    "question": "The only column of t is x (integer). Its rows are 13, 15, 6, NULL, 13, 2, 1. What does this SQL return?\nSELECT SUM(x) FROM t WHERE x >= 15",
+    "options": [
+      15,
+      12,
+      16,
+      17
+    ],
+    "key": "A"
+  },
+  {
+    "id": "Arithmetic_019",
+    "domain": "Arithmetic",
+    "question": "What is the remainder of 106 divided by 12?",
+    "options": [
+      7,
+      9,
+      12,
+      10
+    ],
+    "key": "D"
+  }
+]

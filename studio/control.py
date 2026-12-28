@@ -38,13 +38,21 @@ class Session:
 
 def summarize(report):
     result={k:report.get(k) for k in ("status","model_name","config","mode","domains","reasons",
-                                     "before_vram","after_vram","path","error")}
+                                     "before_vram","after_vram","path","error","warnings")}
     result["config"]={k:v for k,v in (report.get("config") or {}).items() if k!="example"}
     if report.get("domains"):
         result["saved_mb"]=round((report["before_vram"]-report["after_vram"])/1e6,2)
         result["lost_ids"]=[r["id"] for r in report["details"] if r["was_correct"] and not r["correct"]]
         result["weak_baselines"]=[r["domain"] for r in report["domains"] if r["weight"] and not r["before"]]
         result["mode"]=report.get("mode","packaged")
+        warnings=list(result.get("warnings") or [])
+        if result["mode"]=="live":
+            warnings.append("Live calibration uses short examples and elementary two-choice probes; verify on real tasks.")
+        counts=(report.get("artifact") or {}).get("counts") or {}
+        if counts.get("2",0):
+            warnings.append(f"Artifact assigns {counts['2']} matrices/groups to Q2_K.")
+        if warnings:
+            result["warnings"]=warnings
         result["next_step"]=("Reduce compression and retest without relaxing loss limits."
             if set(report["reasons"])-{"vram"} else "Try a smaller model or increase compression."
             if report["reasons"] else "Validate on independent tasks before relying on this candidate.")
@@ -69,7 +77,7 @@ def configure(args,library,base):
     cfg.setdefault("subjects",dict(programming=3,arithmetic=3))
     if args.model or args.preset or args.subjects or args.example is not None:
         cfg.pop("tests",None)
-    for name in ("tests","format","max_lost","example","saving","vram_mb"):
+    for name in ("tests","format","max_lost","example","saving","vram_mb","min_bits"):
         if getattr(args,name) is not None:
             cfg[name]=getattr(args,name)
     if args.no_limit:
@@ -97,6 +105,7 @@ def main():
         p.add_argument("--example")
         for field in ["saving","tests","max-lost","vram-mb"]:
             p.add_argument("--"+field,type=int)
+        p.add_argument("--min-bits",type=int,choices=[2,3])
         p.add_argument("--no-limit",action="store_true")
         if name=="apply":
             p.add_argument("--version",type=int,required=True)

@@ -1,6 +1,6 @@
 # Experiment history
 
-Start with the [v0.2 results](RESULTS.md) for the current full-model comparison. Earlier studies measured different quantities. The table follows the work from single-matrix tests through working inference.
+Start with [v0.4](ITERATION_V04_IMATRIX_FA.md) for the latest backend measurements and [v0.2](RESULTS.md#short-prompts) for the lecture. Earlier studies measured different quantities. The table follows the work from single-matrix tests through working inference.
 
 | Experiment | What the test showed |
 |---|---|
@@ -23,6 +23,8 @@ Start with the [v0.2 results](RESULTS.md) for the current full-model comparison.
 | [Standalone CUDA runtime](../outputs/vram_dynamic_unpacking_report.md) | Weights stayed resident and profiles switched on the GPU, but full-model generation was slow. |
 | [llama.cpp v1](../outputs/llama_cpp_vram_report.md) | The fast path reached 124.8 tok/s with 20.4% observed savings. A longer prompt exposed numerical differences. |
 | [APW v0.2](../outputs/llama_cpp_vram_v2_report.md) | Stock prefill and fused exact MMVF matched seven reference responses. Additional Q6 to Q3 conversion reached 30% savings with regressions. |
+| [APW v0.3 controls](ITERATION_V03_CONTROLS.md) | At 1,024 input tokens, raising the microbatch from 128 to 1,024 cut packed TTFT by a factor of 3.07. The arithmetic profile suppressed long answers. |
+| [APW v0.4](ITERATION_V04_IMATRIX_FA.md) | At 8,192 allocated tokens with Q8_0 KV and FA on, the GGUF saved 16.5% and mix850 saved 17.9%. Relative to the older F32 setup, savings were 32.5% and 33.6%. The tests used separate protocols for memory, drift and task scores. |
 
 ## Comparing historical runs
 
