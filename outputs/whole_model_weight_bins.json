@@ -1,0 +1,18 @@
+{
+  "gguf_sha256": "667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29",
+  "parameters": 8030261312,
+  "tensors": 292,
+  "source_bytes": 4920738944,
+  "fp32_bytes": 32121045248,
+  "distinct_fp32_patterns": 2645306,
+  "subnormal_patterns": 0,
+  "nonfinite_patterns": 0,
+  "bin_rule": "Same FP32 sign, exponent and ten most significant fraction bits",
+  "occupied_bins": 28462,
+  "bins_with_multiple_patterns": 23313,
+  "max_distinct_patterns_in_bin": 907,
+  "dictionary_bits_per_index": 22,
+  "fp32_dictionary_and_packed_indices_bytes": 22093799832,
+  "saving_vs_fp32_percent": 31.217058282449074,
+  "scope": "Reference GGUF dequantization. Fixed-width ordered indices and 32-bit dictionary entries. Excludes container metadata and runtime buffers."
+}

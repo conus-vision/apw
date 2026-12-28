@@ -1,343 +1,630 @@
 WEBVTT
 
-00:00:00.490 --> 00:00:04.796
-Imagine you have five gigabytes
-of free memory on your graphics card,
+00:00:00.490 --> 00:00:02.689
+In one eight billion parameter model,
 
-00:00:04.796 --> 00:00:08.853
-and you want to run Llama 3.1,
-the eight billion parameter model.
+00:00:02.689 --> 00:00:05.544
+we found fewer than
+three million distinct values.
 
-00:00:09.153 --> 00:00:12.417
-The file is just under five
-gigabytes. So, will it fit?
+00:00:05.694 --> 00:00:07.727
+If you wrote each value down once,
 
-00:00:12.977 --> 00:00:17.594
-On our test machine, the running
-model used about 5.54 gigabytes,
+00:00:07.727 --> 00:00:10.876
+the list would occupy
+about 10.6 megabytes.
 
-00:00:17.594 --> 00:00:19.441
-even with a short context.
+00:00:11.026 --> 00:00:13.264
+So what takes up the other five gigabytes?
 
-00:00:19.741 --> 00:00:23.636
-The extra space goes to things like
-temporary buffers and the cache
+00:00:13.634 --> 00:00:16.960
+Take this row of six weights.
+Now swap the first two.
 
-00:00:23.636 --> 00:00:25.671
-that keeps track of earlier tokens.
+00:00:16.960 --> 00:00:19.093
+Our list of values hasn't changed.
 
-00:00:25.971 --> 00:00:29.200
-We could squeeze the weights further.
-But how do we decide where
+00:00:19.243 --> 00:00:22.217
+Those two weights now
+multiply different inputs.
 
-00:00:29.200 --> 00:00:30.814
-we can afford to lose precision?
+00:00:22.217 --> 00:00:24.045
+To preserve the calculation,
 
-00:00:32.114 --> 00:00:36.741
-Let's try a very small example. Take
-two weights, three and one, and multiply
+00:00:24.045 --> 00:00:27.391
+we have to know which value
+belongs at every position.
 
-00:00:36.741 --> 00:00:38.663
-them by two inputs, ten and one.
+00:00:27.541 --> 00:00:32.006
+That tension between storing a value
+and finding it again led to APW.
 
-00:00:38.963 --> 00:00:42.697
-Three times ten, plus one times one.
-That gives us thirty-one.
+00:00:32.006 --> 00:00:35.048
+The initials stand
+for Adaptive Packed Weights.
 
-00:00:42.997 --> 00:00:45.552
-Sorting weights puts
-similar values together,
+00:00:36.158 --> 00:00:41.676
+We counted all 292 tensors
+in one Llama 3.1 8B checkpoint.
 
-00:00:45.552 --> 00:00:50.037
-which makes them easier to compress.
-Watch what happens when we swap these two.
+00:00:41.676 --> 00:00:43.772
+It had already been quantized.
 
-00:00:50.337 --> 00:00:55.435
-Now we get ten plus three. Thirteen. We've
-changed which input each weight acts on.
+00:00:43.922 --> 00:00:48.336
+We decoded each weight to a 32-bit number
+and compared the actual bits.
 
-00:00:55.735 --> 00:00:59.810
-So we tried keeping a map of the original
-positions in system memory.
+00:00:48.486 --> 00:00:51.650
+Of the 2.65 million distinct patterns,
 
-00:01:00.110 --> 00:01:04.845
-On one matrix test, reading that map
-across the bus made the calculation
+00:00:51.650 --> 00:00:56.441
+2.35 million appeared more than once.
+The rest appeared just once.
 
-00:01:04.845 --> 00:01:09.646
-almost thirteen times slower than keeping
-the original values on the GPU.
+00:00:56.591 --> 00:00:59.276
+What if we group values
+that are almost equal?
 
-00:01:09.946 --> 00:01:12.918
-We dropped that approach.
-The order matters, and so does
+00:00:59.276 --> 00:01:01.027
+Here's one precise definition.
 
-00:01:12.918 --> 00:01:14.298
-the cost of recovering it.
+00:01:01.177 --> 00:01:05.088
+Keep the sign, the exponent,
+and the first ten fraction bits.
 
-00:01:15.598 --> 00:01:18.304
-Here's the idea behind
-Adaptive Packed Weights.
+00:01:05.088 --> 00:01:10.007
+Within each group, nonzero values differ
+by less than one tenth of one percent.
 
-00:01:18.304 --> 00:01:22.681
-Leave the connections in place. Change
-how many bits we spend on each group.
+00:01:10.157 --> 00:01:13.824
+That gives us 28,462 occupied groups.
 
-00:01:22.981 --> 00:01:27.042
-In the Llama experiment,
-we divided eighty feed-forward
+00:01:13.824 --> 00:01:18.432
+But keeping only one number per group
+would change some of the weights.
 
-00:01:27.042 --> 00:01:29.701
-matrices into groups of 256 weights.
+00:01:18.582 --> 00:01:21.908
+For exact recovery, we'd also
+have to store the differences.
 
-00:01:30.001 --> 00:01:34.459
-For each group, we estimated how much
-error different formats would introduce
+00:01:23.018 --> 00:01:25.045
+Let's price an exact dictionary.
 
-00:01:34.459 --> 00:01:36.891
-on examples of programming and arithmetic.
+00:01:25.045 --> 00:01:28.591
+Start with a hypothetical
+array of 32-bit weights.
 
-00:01:37.191 --> 00:01:41.691
-Suppose one group barely changes
-the calculation when we round its weights.
+00:01:28.591 --> 00:01:31.315
+It would take just over 32 gigabytes.
 
-00:01:41.691 --> 00:01:43.911
-Another group is much more sensitive.
+00:01:31.465 --> 00:01:33.943
+The dictionary takes very little space.
 
-00:01:44.211 --> 00:01:49.822
-We can spend 84 bytes on the first group
-and keep all 144 bytes for the second.
+00:01:33.943 --> 00:01:37.534
+But to choose between
+2.65 million entries,
 
-00:01:50.122 --> 00:01:54.197
-That's sixty bytes saved on just these two
-groups, before we count the index.
+00:01:37.534 --> 00:01:42.300
+each position needs a 22-bit index
+if all indices are the same width.
 
-00:01:54.497 --> 00:01:58.265
-Both tasks still use the same network.
-A choice of subject guides
+00:01:42.450 --> 00:01:45.764
+Pack those indices together,
+add the dictionary,
 
-00:01:58.265 --> 00:01:59.830
-where we spend those bytes.
+00:01:45.764 --> 00:01:48.948
+and we're down to 22.09 gigabytes.
 
-00:02:00.130 --> 00:02:04.808
-The GPU keeps the groups packed.
-As it generates each token, it unpacks
+00:01:48.948 --> 00:01:52.588
+That's a theoretical
+saving of 31.2 percent.
 
-00:02:04.808 --> 00:02:07.575
-the values right where it multiplies them.
+00:01:52.588 --> 00:01:54.992
+Every decoded weight stays identical.
 
-00:02:08.875 --> 00:02:13.569
-Why stop there? We tried another layer of
-compression, with a separate decoding step.
+00:01:55.142 --> 00:01:59.653
+Now put the actual checkpoint beside it.
+It's already under five gigabytes.
 
-00:02:13.869 --> 00:02:18.391
-In that earlier test, it saved about
-thirty-two more megabytes of video memory.
+00:01:59.653 --> 00:02:02.841
+Small blocks share a scale
+and use short local codes.
 
-00:02:18.691 --> 00:02:23.511
-But generation fell from about
-125 tokens a second to just 31.
+00:02:02.991 --> 00:02:05.564
+Switching to that global
+dictionary would make
 
-00:02:23.511 --> 00:02:26.777
-So we kept the simpler, fused calculation.
+00:02:05.564 --> 00:02:08.024
+the file about four
+and a half times larger.
 
-00:02:28.077 --> 00:02:32.181
-Let's put the current modes on one graph.
-Moving left saves memory.
+00:02:09.134 --> 00:02:12.951
+We can see the cost of order
+directly in a single attention matrix.
 
-00:02:32.181 --> 00:02:34.263
-Moving up means faster generation.
+00:02:13.101 --> 00:02:18.866
+After expanding it to half precision,
+we had nearly seventeen million positions,
 
-00:02:34.563 --> 00:02:39.497
-These are six short requests per mode,
-on a single RTX 4090,
+00:02:18.866 --> 00:02:22.443
+but only 24,781 distinct values.
 
-00:02:39.497 --> 00:02:42.457
-with room for 512 tokens of context.
+00:02:22.593 --> 00:02:25.894
+Sort them. Now each run
+needs just a value and a count.
 
-00:02:42.757 --> 00:02:47.813
-The original four-bit model
-generated about 127 tokens a second.
+00:02:25.894 --> 00:02:29.375
+Thirty-two mebibytes collapse
+to less than a tenth of one.
 
-00:02:48.113 --> 00:02:53.850
-Fast brought memory down to 4.465
-gigabytes. That's a saving of just over
+00:02:29.525 --> 00:02:31.733
+That's a factor of 374.
 
-00:02:53.850 --> 00:02:57.073
-nineteen percent, at 119 tokens a second.
+00:02:31.733 --> 00:02:36.435
+We recovered the sorted numbers exactly,
+but the connections are missing.
 
-00:02:57.373 --> 00:03:02.751
-So now we fit inside our five gigabyte
-budget. There is a catch. The first
+00:02:36.585 --> 00:02:41.568
+One simple way to restore them uses
+a 24-bit address for each position.
 
-00:03:02.751 --> 00:03:05.586
-token took 74 milliseconds, up from 23.
+00:02:41.568 --> 00:02:44.092
+The map alone takes 48 mebibytes.
 
-00:03:05.886 --> 00:03:10.398
+00:02:44.242 --> 00:02:48.969
+We tried moving a position map
+to system memory in a separate experiment.
+
+00:02:48.969 --> 00:02:51.429
+The GPU had to read it across the bus.
+
+00:02:51.579 --> 00:02:57.074
+One matrix operation went from 79
+microseconds to just over a millisecond.
+
+00:02:57.074 --> 00:02:59.065
+Almost thirteen times slower.
+
+00:03:00.175 --> 00:03:03.422
+There's a way around that map.
+Instead of moving one weight,
+
+00:03:03.422 --> 00:03:06.616
+move a whole hidden channel,
+including all its connections.
+
+00:03:06.766 --> 00:03:08.352
+Watch channels A and C.
+
+00:03:08.352 --> 00:03:12.524
+Swap their rows in both input
+matrices, called gate and up.
+
+00:03:12.674 --> 00:03:17.027
+Now swap the corresponding columns
+in the output matrix, called down.
+
+00:03:17.027 --> 00:03:20.053
+Each signal still meets
+its own outgoing weights.
+
+00:03:20.203 --> 00:03:23.033
+In exact arithmetic,
+the result is unchanged.
+
+00:03:23.033 --> 00:03:27.689
+We can store this order permanently,
+with no extra lookup during inference.
+
+00:03:27.839 --> 00:03:31.206
+The catch is that one order
+has to work for every row.
+
+00:03:31.206 --> 00:03:34.323
+Neighbors in one row can
+be far apart in the next.
+
+00:03:34.473 --> 00:03:37.750
+We tested this on three
+matrices in layer fifteen,
+
+00:03:37.750 --> 00:03:40.295
+using the same lossless codec each time.
+
+00:03:40.445 --> 00:03:44.189
+Sorting in small groups
+saved another 606 bytes.
+
+00:03:44.189 --> 00:03:47.803
+Clustering and reordering
+blocks saved 802.
+
+00:03:47.953 --> 00:03:51.773
+That's 802 bytes out
+of more than 92 million.
+
+00:03:51.773 --> 00:03:56.548
+An optional map to undo the change
+would cost over 28 thousand bytes.
+
+00:03:56.698 --> 00:04:00.082
+The trick works mathematically,
+but the saving was tiny.
+
+00:04:00.082 --> 00:04:03.437
+We didn't benchmark
+generation speed for this experiment.
+
+00:04:04.547 --> 00:04:08.191
+Could a mask do better?
+Mark the positions of a frequent value
+
+00:04:08.191 --> 00:04:10.924
+with zeros, then encode
+the remaining values.
+
+00:04:11.074 --> 00:04:12.928
+On one feed-forward matrix,
+
+00:04:12.928 --> 00:04:16.896
+a direct entropy decoder took
+about half a second on the CPU.
+
+00:04:17.046 --> 00:04:19.594
+With 32 masks for repeated numbers,
+
+00:04:19.594 --> 00:04:23.551
+decoding took over three seconds
+and the file was slightly larger.
+
+00:04:23.701 --> 00:04:25.740
+Across the complete checkpoint,
+
+00:04:25.740 --> 00:04:28.877
+ordinary compression saved
+just under two percent.
+
+00:04:28.877 --> 00:04:32.829
+Rearranging bytes by significance
+brought that to four percent.
+
+00:04:32.979 --> 00:04:35.785
+The best of these three, contextual rANS,
+
+00:04:35.785 --> 00:04:39.484
+saved about five and a half percent.
+Every byte came back.
+
+00:04:39.634 --> 00:04:41.432
+On the tested four-bit data,
+
+00:04:41.432 --> 00:04:45.882
+that last decoder delivered about
+a ninth of the throughput of the first.
+
+00:04:45.882 --> 00:04:50.149
+And those are CPU decoding rates.
+We still need to measure generation.
+
+00:04:51.259 --> 00:04:54.413
+So far we've insisted
+on preserving every weight.
+
+00:04:54.413 --> 00:04:58.468
+Now suppose you use the model
+mainly for Python and arithmetic.
+
+00:04:58.618 --> 00:05:00.953
+Would you accept weaker factual recall
+
+00:05:00.953 --> 00:05:03.779
+if your calculations
+and code stayed reliable?
+
+00:05:04.149 --> 00:05:08.281
+We allowed the factual score
+to fall by 25 percentage points.
+
+00:05:08.281 --> 00:05:11.581
+For code and arithmetic,
+even one previously correct
+
+00:05:11.581 --> 00:05:14.109
+answer turning wrong would fail the test.
+
+00:05:14.259 --> 00:05:19.385
+We sampled over 327,000 groups
+and ranked them by how much error
+
+00:05:19.385 --> 00:05:22.556
+we expected from rounding,
+separately for each task.
+
+00:05:22.706 --> 00:05:25.537
+If different subjects
+depended on disjoint groups,
+
+00:05:25.537 --> 00:05:27.461
+we might find a clean place to cut.
+
+00:05:27.611 --> 00:05:30.765
+Instead, the rankings
+tracked each other closely.
+
+00:05:30.765 --> 00:05:35.823
+Even code and factual recall
+had a rank correlation of about 0.89.
+
+00:05:35.973 --> 00:05:39.309
+That makes it hard to steer
+losses into just one subject.
+
+00:05:39.309 --> 00:05:41.240
+Let's see what actually happened.
+
+00:05:42.350 --> 00:05:45.001
+We split eighty feed-forward matrices into
+
+00:05:45.001 --> 00:05:48.663
+more than eighteen million
+groups of 256 weights.
+
+00:05:48.813 --> 00:05:51.799
+Each group could keep
+its original four-bit format,
+
+00:05:51.799 --> 00:05:56.320
+drop to three or two bits, or use only
+three possible levels within each half.
+
+00:05:56.470 --> 00:06:00.488
+On 48 prompts, we measured
+how strongly each input was used.
+
+00:06:00.488 --> 00:06:03.286
+We then gave more bits
+to groups where rounding
+
+00:06:03.286 --> 00:06:05.727
+was likely to hurt either protected task.
+
+00:06:05.877 --> 00:06:09.788
+Here's the result on 32 held-out
+questions per subject.
+
+00:06:09.788 --> 00:06:11.327
+Look at the last column.
+
+00:06:11.327 --> 00:06:16.008
+It counts previously correct answers
+lost across the two protected tasks.
+
+00:06:16.158 --> 00:06:18.718
+Uniform two-bit compression saved about
+
+00:06:18.718 --> 00:06:22.919
+28 percent in storage
+and lost 25 protected answers.
+
+00:06:23.069 --> 00:06:27.285
+The task-aware plan saved almost
+30 percent and lost eighteen.
+
+00:06:27.285 --> 00:06:32.091
+Arithmetic improved overall,
+but the Python score fell from 22 to six.
+
+00:06:32.241 --> 00:06:34.248
+Factual recall barely changed.
+
+00:06:34.248 --> 00:06:38.063
+The damage landed in the very
+skill we wanted to protect.
+
+00:06:38.213 --> 00:06:40.710
+Even the milder plan lost eight answers.
+
+00:06:40.710 --> 00:06:43.395
+All of these figures
+describe stored files.
+
+00:06:43.395 --> 00:06:45.955
+We hadn't solved the runtime problem yet.
+
+00:06:47.065 --> 00:06:49.396
+That failure led to a different question.
+
+00:06:49.396 --> 00:06:52.297
+Could we keep one packed
+model on the graphics card
+
+00:06:52.297 --> 00:06:54.572
+and change how it runs for each request?
+
+00:06:54.942 --> 00:06:58.545
+For Python, we used a small
+correction called an adapter,
+
+00:06:58.545 --> 00:07:01.127
+trained on examples
+of code and arithmetic.
+
+00:07:01.277 --> 00:07:04.846
+For arithmetic, we switched
+to a different adapter and restored
+
+00:07:04.846 --> 00:07:08.720
+eight selected ranges of weights
+to their original four-bit precision.
+
+00:07:08.870 --> 00:07:11.113
+Both corrections stay on the GPU.
+
+00:07:11.113 --> 00:07:16.484
+A manual choice or a simple keyword rule
+selects the profile before generation.
+
+00:07:16.634 --> 00:07:19.417
+Watch one group move
+through the calculation.
+
+00:07:19.417 --> 00:07:23.437
+Two bits identify its format.
+An index points to the packed data.
+
+00:07:23.587 --> 00:07:25.585
+As each token is generated,
+
+00:07:25.585 --> 00:07:29.790
+the GPU decodes the values
+inside the multiplication kernel.
+
+00:07:29.790 --> 00:07:33.505
+The full expanded model
+never needs to sit in memory.
+
+00:07:33.655 --> 00:07:37.652
+The task selects the corrections.
+Every dense layer still runs.
+
+00:07:37.652 --> 00:07:41.077
+Switching profiles also
+clears the conversation cache.
+
+00:07:42.187 --> 00:07:45.451
+We tested a way to compress
+those packets even further.
+
+00:07:45.451 --> 00:07:47.647
+It required a separate decoding pass.
+
+00:07:47.797 --> 00:07:51.974
+On an earlier build,
+that freed about 31 more megabytes.
+
+00:07:51.974 --> 00:07:56.776
+Generation fell from about
+125 tokens per second to 31.
+
+00:07:56.926 --> 00:07:59.040
+Three quarters of the speed, gone.
+
+00:07:59.040 --> 00:08:01.959
+So we kept unpacking
+and multiplication together.
+
+00:08:02.109 --> 00:08:07.598
+Our goal is thirty percent less working
+memory at about 125 tokens per second.
+
+00:08:07.598 --> 00:08:11.825
+We also want the packed calculation
+to match the expanded reference
+
+00:08:11.825 --> 00:08:14.096
+and preserve every protected answer.
+
+00:08:15.206 --> 00:08:18.332
+These runs used one RTX 4090,
+
+00:08:18.332 --> 00:08:22.969
+six short requests per mode,
+and a context of 512 tokens.
+
+00:08:23.119 --> 00:08:26.343
+The original used 5.536 gigabytes.
+
+00:08:26.343 --> 00:08:32.035
+Fast brought that down to 4.465,
+saving just over nineteen percent.
+
+00:08:32.185 --> 00:08:34.716
+Generation slowed by about six percent.
+
+00:08:34.716 --> 00:08:38.967
+The first token took
+74 milliseconds, up from 23.
+
+00:08:39.117 --> 00:08:43.467
 Exact used the same memory,
-but slowed to about 93 tokens a second.
+at about 93 tokens per second.
 
-00:03:10.398 --> 00:03:12.755
-What do we get for that extra time?
+00:08:43.467 --> 00:08:45.792
+Its job is to check the arithmetic.
 
-00:03:13.315 --> 00:03:17.494
-It follows the arithmetic of a reference
-that expands the same compressed
+00:08:45.942 --> 00:08:49.690
+On seven prompts,
+all 128 output tokens matched
 
-00:03:17.494 --> 00:03:19.097
-weights to higher precision.
+00:08:49.690 --> 00:08:52.884
+a reference that expanded
+the same mixed weights.
 
-00:03:19.397 --> 00:03:24.815
-Across seven test prompts, all 128 output
-tokens matched each time. The original
+00:08:52.884 --> 00:08:56.991
+That's a check on the decoder.
+The weights had already changed.
 
-00:03:24.815 --> 00:03:27.525
-model can still give a different answer.
+00:08:57.141 --> 00:09:01.509
+Budget 3 cut another 33 matrices
+from six bits to three.
 
-00:03:27.825 --> 00:03:32.539
-For Budget 3, we also cut thirty-three
-more matrices from six bits to three.
+00:09:01.509 --> 00:09:04.264
+It met both the memory and speed targets.
 
-00:03:32.839 --> 00:03:38.295
-That saved thirty percent at about 129
-tokens a second. It looks like the winner,
+00:09:04.414 --> 00:09:07.556
+But look at the answers.
+These are separate tests,
 
-00:03:38.295 --> 00:03:40.114
-until we check the answers.
+00:09:07.556 --> 00:09:12.497
+with 64 short questions per subject.
+The adapters trained on similar tasks.
 
-00:03:41.414 --> 00:03:44.686
-Each square here is one
-of sixty-four Python questions.
+00:09:12.647 --> 00:09:15.928
+Fast improved the Python
+total from forty to fifty-one.
 
-00:03:44.686 --> 00:03:46.769
-The original model got forty right.
+00:09:15.928 --> 00:09:19.835
+Fourteen answers became correct,
+while three went the other way.
 
-00:03:47.069 --> 00:03:51.939
-Fast and Exact both scored fifty-one.
-The task profiles used adapters trained
+00:09:19.985 --> 00:09:24.908
+Budget 3 lost five original Python
+answers and seven arithmetic answers.
 
-00:03:51.939 --> 00:03:56.114
-on similar problems, so these scores
-cover a narrow set of skills.
+00:09:24.908 --> 00:09:27.599
+None of the modes met all of these goals.
 
-00:03:56.414 --> 00:04:00.369
-Look at the changes in Fast.
-Fourteen new answers were right, but three
+00:09:28.709 --> 00:09:32.386
+So where did we land?
+We kept Fast for everyday generation
 
-00:04:00.369 --> 00:04:02.430
-that used to be right were now wrong.
+00:09:32.386 --> 00:09:35.810
+on this machine and Exact
+to check the implementation.
 
-00:04:02.730 --> 00:04:05.732
-Let's open one of those three.
-What does Python print
+00:09:35.810 --> 00:09:37.965
+Budget 3 remains an experiment.
 
-00:04:05.732 --> 00:04:07.658
-for thirty-two plus six times six?
+00:09:38.115 --> 00:09:43.955
+Context length changes the result.
+With 8,192 tokens allocated,
 
-00:04:08.218 --> 00:04:12.811
-Multiplication comes first. Six times
-six is thirty-six. Add thirty-two,
+00:09:43.955 --> 00:09:48.353
+the memory saving fell
+to fourteen percent as the cache grew.
 
-00:04:12.811 --> 00:04:14.725
-and the answer is sixty-eight.
+00:09:48.503 --> 00:09:52.771
+The next experiments will keep more
+precision in the most sensitive groups,
 
-00:04:15.025 --> 00:04:19.432
-The original got it right. Fast returned
-fifty-two. If this were your test,
+00:09:52.771 --> 00:09:57.205
+test fresh questions, and measure the cost
+of longer conversations separately.
 
-00:04:19.432 --> 00:04:21.723
-the higher overall score wouldn't help.
+00:09:57.355 --> 00:10:01.283
+The question for a new task is simple.
+Which answers must survive,
 
-00:04:22.023 --> 00:04:26.491
-Budget 3 scored forty-nine on Python
-and forty-nine on arithmetic,
-
-00:04:26.491 --> 00:04:31.026
-down from fifty-one and fifty-two in Fast.
-It remains experimental.
-
-00:04:32.326 --> 00:04:36.197
-So how would you use this
-on your own model? In APW Studio,
-
-00:04:36.197 --> 00:04:38.427
-choose the tasks you actually run.
-
-00:04:38.727 --> 00:04:43.177
-For example, we selected SQL
-and statistics for Qwen 3.5,
-
-00:04:43.177 --> 00:04:45.597
-a four billion parameter model.
-
-00:04:45.897 --> 00:04:50.790
-Studio measured how the model responded
-to examples. For this standalone file,
-
-00:04:50.790 --> 00:04:53.299
-it chose precision one matrix at a time.
-
-00:04:53.599 --> 00:04:58.270
-We asked for a file five percent
-smaller. The measured saving
-
-00:04:58.270 --> 00:05:00.490
-on the GPU was 132 megabytes.
-
-00:05:00.790 --> 00:05:04.861
-Both versions passed eight short,
-two-choice checks. That's a reason
-
-00:05:04.861 --> 00:05:06.657
-to try your real queries next.
-
-00:05:06.957 --> 00:05:10.509
-In a separate Llama build,
-we asked for eight percent off
-
-00:05:10.509 --> 00:05:14.871
-the file size. It lost two Python
-answers and four arithmetic answers.
-
-00:05:15.171 --> 00:05:18.475
-With zero losses allowed,
-Studio rejected that build.
-
-00:05:18.475 --> 00:05:20.782
-That's exactly what the limit is for.
-
-00:05:22.082 --> 00:05:26.683
-One last wrinkle. Remember our five
-gigabyte budget? Watch what happens when
-
-00:05:26.683 --> 00:05:29.165
-we give Llama more room for conversation.
-
-00:05:29.465 --> 00:05:35.468
-With 8,192 tokens of context allocated,
-the cache grows. The packed model now
-
-00:05:35.468 --> 00:05:38.275
-needs over six and a half gigabytes.
-
-00:05:38.575 --> 00:05:42.785
-We still save about one gigabyte.
-But that's only fourteen percent of the new
-
-00:05:42.785 --> 00:05:44.698
-total, and we're over budget again.
-
-00:05:44.998 --> 00:05:49.197
-The next experiments will look at the cache
-separately, and test several levels
-
-00:05:49.197 --> 00:05:51.057
-of compression against fresh tasks.
-
-00:05:51.357 --> 00:05:55.514
-Here's the question we'd like testers
-to answer. At the context length
-
-00:05:55.514 --> 00:06:00.146
-you actually use, which answer breaks
-first, and how much memory did you save?
+00:10:01.283 --> 00:10:04.948
+and how much memory can we recover
+before the first one breaks?

@@ -2,17 +2,19 @@
 
 **Which answers would your local model lose if you made it smaller?** Pick the tasks you care about, set a size target and compare the original model with the compressed one, question by question.
 
-[Website](https://apw.conus.vision/) · [Studio guide](docs/STUDIO.md) · [Watch the six-minute lecture](https://raw.githubusercontent.com/conus-vision/apw/main/media/apw-studio.mp4) · [Report a test](https://github.com/conus-vision/apw/issues/new?template=alpha-test.md)
+[Website](https://apw.conus.vision/) · [Studio guide](docs/STUDIO.md) · [Watch the research lecture (10:13)](https://raw.githubusercontent.com/conus-vision/apw/main/media/apw-studio.mp4) · [Report a test](https://github.com/conus-vision/apw/issues/new?template=alpha-test.md)
 
 [![APW Studio selects a local model and domains, forecasts memory use and checks a smaller build](media/walkthrough.gif)](https://apw.conus.vision/#demo)
 
 **First alpha** by **Volodymyr Moskvin, Conus Vision** · [info@conus.vision](mailto:info@conus.vision). I’m looking for testers and collaborators. Experiments are ongoing. I’d especially like to hear about workloads where a smaller model passed the built-in checks and still failed a real task.
 
-### Can Llama 3.1 8B fit in 5 GB?
+### Eight billion weights, 2.65 million distinct values
 
-The model file takes up 4.921 GB. Even with a short context, the running model used 5.536 GB of GPU memory. The lecture follows the experiments that brought that figure below 5 GB, then shows what changed when we extended the context.
+We found **2,645,306 distinct FP32 patterns** across 8,030,261,312 parameters after decoding the Llama 3.1 8B Q4_K_M checkpoint. A list of those patterns takes just 10.58 MB. Preserving their positions with fixed-width indices would bring the total to **22.09 GB**. The original file already fits in **4.92 GB**.
 
-[Why sorting failed (00:32)](https://apw.conus.vision/?t=32#demo) · [How APW works (01:15)](https://apw.conus.vision/?t=75#demo) · [Compare the modes (02:28)](https://apw.conus.vision/?t=148#demo) · [Inspect a lost answer (03:41)](https://apw.conus.vision/?t=221#demo) · [Next experiments (05:22)](https://apw.conus.vision/?t=322#demo) · [English captions](media/apw.vtt)
+The [lecture and research notes](docs/LECTURE.md) follow two experiments. How far can we get while preserving every value? What changes if we allow some answers to degrade and protect the tasks we care about?
+
+[Channel permutations (03:00)](https://apw.conus.vision/?t=180#demo) · [Task priorities (04:51)](https://apw.conus.vision/?t=291#demo) · [Dynamic unpacking (06:47)](https://apw.conus.vision/?t=407#demo) · [Compare modes (08:15)](https://apw.conus.vision/?t=495#demo) · [English captions](media/apw.vtt)
 
 ## Try a plan
 
